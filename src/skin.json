@@ -1,0 +1,1797 @@
+{
+ "source": "Z-Anatomy (CC BY-SA 4.0), derived from BodyParts3D: the collection \"9: Regions of human body\" and the eyeballs",
+ "parts": [
+  {
+   "id": "s0000",
+   "name": "Anal region.l",
+   "kind": "s",
+   "tris": 14,
+   "parent": "Regions of perineum.g"
+  },
+  {
+   "id": "s0001",
+   "name": "Anal region.r",
+   "kind": "s",
+   "tris": 14,
+   "parent": "Regions of perineum.g"
+  },
+  {
+   "id": "s0002",
+   "name": "Angle of mouth.l",
+   "kind": "s",
+   "tris": 25,
+   "parent": "Oral region.l"
+  },
+  {
+   "id": "s0003",
+   "name": "Angle of mouth.r",
+   "kind": "s",
+   "tris": 25,
+   "parent": "Oral region.r"
+  },
+  {
+   "id": "s0004",
+   "name": "Anterior notch of auricle.l",
+   "kind": "s",
+   "tris": 49,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0005",
+   "name": "Anterior notch of auricle.r",
+   "kind": "s",
+   "tris": 49,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0006",
+   "name": "Anterior region of ankle.l",
+   "kind": "s",
+   "tris": 206,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0007",
+   "name": "Anterior region of ankle.r",
+   "kind": "s",
+   "tris": 206,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0008",
+   "name": "Anterior region of arm.l",
+   "kind": "s",
+   "tris": 412,
+   "parent": "Brachial region.g"
+  },
+  {
+   "id": "s0009",
+   "name": "Anterior region of arm.r",
+   "kind": "s",
+   "tris": 412,
+   "parent": "Brachial region.g"
+  },
+  {
+   "id": "s0010",
+   "name": "Anterior region of elbow.l",
+   "kind": "s",
+   "tris": 170,
+   "parent": "Cubital region.g"
+  },
+  {
+   "id": "s0011",
+   "name": "Anterior region of elbow.r",
+   "kind": "s",
+   "tris": 170,
+   "parent": "Cubital region.g"
+  },
+  {
+   "id": "s0012",
+   "name": "Anterior region of forearm.l",
+   "kind": "s",
+   "tris": 520,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0013",
+   "name": "Anterior region of forearm.r",
+   "kind": "s",
+   "tris": 520,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0014",
+   "name": "Anterior region of knee.l",
+   "kind": "s",
+   "tris": 322,
+   "parent": "Knee region.g"
+  },
+  {
+   "id": "s0015",
+   "name": "Anterior region of knee.r",
+   "kind": "s",
+   "tris": 322,
+   "parent": "Knee region.g"
+  },
+  {
+   "id": "s0016",
+   "name": "Anterior region of leg.l",
+   "kind": "s",
+   "tris": 560,
+   "parent": "Leg region.g"
+  },
+  {
+   "id": "s0017",
+   "name": "Anterior region of leg.r",
+   "kind": "s",
+   "tris": 560,
+   "parent": "Leg region.g"
+  },
+  {
+   "id": "s0018",
+   "name": "Anterior region of thigh.l",
+   "kind": "s",
+   "tris": 844,
+   "parent": "Anterior region of thigh.g"
+  },
+  {
+   "id": "s0019",
+   "name": "Anterior region of thigh.r",
+   "kind": "s",
+   "tris": 844,
+   "parent": "Anterior region of thigh.g"
+  },
+  {
+   "id": "s0020",
+   "name": "Anterior region of wrist.l",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "s0021",
+   "name": "Anterior region of wrist.r",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "e0022",
+   "name": "Anterior segment of eyeball.l",
+   "kind": "e",
+   "tris": 832,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "e0023",
+   "name": "Anterior segment of eyeball.r",
+   "kind": "e",
+   "tris": 832,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "s0024",
+   "name": "Antihelix.l",
+   "kind": "s",
+   "tris": 88,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0025",
+   "name": "Antihelix.r",
+   "kind": "s",
+   "tris": 88,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0026",
+   "name": "Antitragus.l",
+   "kind": "s",
+   "tris": 39,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0027",
+   "name": "Antitragus.r",
+   "kind": "s",
+   "tris": 39,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0028",
+   "name": "Apex of auricle.l",
+   "kind": "s",
+   "tris": 36,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0029",
+   "name": "Apex of auricle.r",
+   "kind": "s",
+   "tris": 36,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0030",
+   "name": "Auricular region.l",
+   "kind": "s",
+   "tris": 90,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0031",
+   "name": "Auricular region.r",
+   "kind": "s",
+   "tris": 90,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0032",
+   "name": "Auricular tubercle.l",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0033",
+   "name": "Auricular tubercle.r",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0034",
+   "name": "Buccal region.l",
+   "kind": "s",
+   "tris": 172,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0035",
+   "name": "Buccal region.r",
+   "kind": "s",
+   "tris": 172,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0036",
+   "name": "Carotid triangle.l",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Infrahyoid region.g"
+  },
+  {
+   "id": "s0037",
+   "name": "Carotid triangle.r",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Infrahyoid region.g"
+  },
+  {
+   "id": "s0038",
+   "name": "Cavity of concha.l",
+   "kind": "s",
+   "tris": 215,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0039",
+   "name": "Cavity of concha.r",
+   "kind": "s",
+   "tris": 215,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0040",
+   "name": "Concha of auricle.l",
+   "kind": "s",
+   "tris": 64,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0041",
+   "name": "Concha of auricle.r",
+   "kind": "s",
+   "tris": 64,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "e0042",
+   "name": "Cornea.l",
+   "kind": "e",
+   "tris": 640,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "e0043",
+   "name": "Cornea.r",
+   "kind": "e",
+   "tris": 640,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "s0044",
+   "name": "Crura of antihelix.l",
+   "kind": "s",
+   "tris": 92,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0045",
+   "name": "Crura of antihelix.r",
+   "kind": "s",
+   "tris": 92,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0046",
+   "name": "Cubital fossa.l",
+   "kind": "s",
+   "tris": 50,
+   "parent": "Anterior region of elbow.l"
+  },
+  {
+   "id": "s0047",
+   "name": "Cubital fossa.r",
+   "kind": "s",
+   "tris": 50,
+   "parent": "Anterior region of elbow.r"
+  },
+  {
+   "id": "s0048",
+   "name": "Cymba conchae.l",
+   "kind": "s",
+   "tris": 89,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0049",
+   "name": "Cymba conchae.r",
+   "kind": "s",
+   "tris": 89,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0050",
+   "name": "Deltoid region.l",
+   "kind": "s",
+   "tris": 268,
+   "parent": "Regions of upper limb.g"
+  },
+  {
+   "id": "s0051",
+   "name": "Deltoid region.r",
+   "kind": "s",
+   "tris": 268,
+   "parent": "Regions of upper limb.g"
+  },
+  {
+   "id": "s0052",
+   "name": "Deltopectoral triangle.l",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0053",
+   "name": "Deltopectoral triangle.r",
+   "kind": "s",
+   "tris": 26,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0054",
+   "name": "Distal transverse arch of foot.l",
+   "kind": "s",
+   "tris": 24,
+   "parent": "Sole.l"
+  },
+  {
+   "id": "s0055",
+   "name": "Distal transverse arch of foot.r",
+   "kind": "s",
+   "tris": 24,
+   "parent": "Sole.r"
+  },
+  {
+   "id": "s0056",
+   "name": "Dorsal surfaces of digits of foot.l",
+   "kind": "s",
+   "tris": 1157,
+   "parent": "Regions of digits of foot.g"
+  },
+  {
+   "id": "s0057",
+   "name": "Dorsal surfaces of digits of foot.r",
+   "kind": "s",
+   "tris": 1157,
+   "parent": "Regions of digits of foot.g"
+  },
+  {
+   "id": "s0058",
+   "name": "Dorsal surfaces of digits of hand.l",
+   "kind": "s",
+   "tris": 1905,
+   "parent": "Regions of digits of hand.g"
+  },
+  {
+   "id": "s0059",
+   "name": "Dorsal surfaces of digits of hand.r",
+   "kind": "s",
+   "tris": 1905,
+   "parent": "Regions of digits of hand.g"
+  },
+  {
+   "id": "s0060",
+   "name": "Dorsum of foot.l",
+   "kind": "s",
+   "tris": 131,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0061",
+   "name": "Dorsum of foot.r",
+   "kind": "s",
+   "tris": 131,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0062",
+   "name": "Dorsum of hand.l",
+   "kind": "s",
+   "tris": 301,
+   "parent": "Regions of hand.g"
+  },
+  {
+   "id": "s0063",
+   "name": "Dorsum of hand.r",
+   "kind": "s",
+   "tris": 301,
+   "parent": "Regions of hand.g"
+  },
+  {
+   "id": "s0064",
+   "name": "Eminentia conchae.l",
+   "kind": "s",
+   "tris": 61,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0065",
+   "name": "Eminentia conchae.r",
+   "kind": "s",
+   "tris": 61,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0066",
+   "name": "Eminentia fossae triangularis.l",
+   "kind": "s",
+   "tris": 51,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0067",
+   "name": "Eminentia fossae triangularis.r",
+   "kind": "s",
+   "tris": 51,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0068",
+   "name": "Eminentia scaphae.l",
+   "kind": "s",
+   "tris": 103,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0069",
+   "name": "Eminentia scaphae.r",
+   "kind": "s",
+   "tris": 103,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0070",
+   "name": "Epigastric region.l",
+   "kind": "s",
+   "tris": 68,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0071",
+   "name": "Epigastric region.r",
+   "kind": "s",
+   "tris": 68,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0072",
+   "name": "Eyebrow.l",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Frontal region.l"
+  },
+  {
+   "id": "s0073",
+   "name": "Eyebrow.r",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Frontal region.r"
+  },
+  {
+   "id": "s0074",
+   "name": "Femoral triangle.l",
+   "kind": "s",
+   "tris": 78,
+   "parent": "Anterior region of thigh.l"
+  },
+  {
+   "id": "s0075",
+   "name": "Femoral triangle.r",
+   "kind": "s",
+   "tris": 78,
+   "parent": "Anterior region of thigh.r"
+  },
+  {
+   "id": "s0076",
+   "name": "Fossa antihelica.l",
+   "kind": "s",
+   "tris": 61,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0077",
+   "name": "Fossa antihelica.r",
+   "kind": "s",
+   "tris": 61,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0078",
+   "name": "Frontal region.l",
+   "kind": "s",
+   "tris": 227,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0079",
+   "name": "Frontal region.r",
+   "kind": "s",
+   "tris": 227,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0080",
+   "name": "Gluteal fold.l",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Gluteal region.l"
+  },
+  {
+   "id": "s0081",
+   "name": "Gluteal fold.r",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Gluteal region.r"
+  },
+  {
+   "id": "s0082",
+   "name": "Gluteal region.l",
+   "kind": "s",
+   "tris": 356,
+   "parent": "Gluteal region.g"
+  },
+  {
+   "id": "s0083",
+   "name": "Gluteal region.r",
+   "kind": "s",
+   "tris": 356,
+   "parent": "Gluteal region.g"
+  },
+  {
+   "id": "s0084",
+   "name": "Greater supraclavicular fossa.l",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Lateral region of neck.g"
+  },
+  {
+   "id": "s0085",
+   "name": "Greater supraclavicular fossa.r",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Lateral region of neck.g"
+  },
+  {
+   "id": "s0086",
+   "name": "Hallucial eminence.l",
+   "kind": "s",
+   "tris": 106,
+   "parent": "Metatarsal region.l"
+  },
+  {
+   "id": "s0087",
+   "name": "Hallucial eminence.r",
+   "kind": "s",
+   "tris": 106,
+   "parent": "Metatarsal region.r"
+  },
+  {
+   "id": "s0088",
+   "name": "Heel region.l",
+   "kind": "s",
+   "tris": 279,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0089",
+   "name": "Heel region.r",
+   "kind": "s",
+   "tris": 279,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0090",
+   "name": "Helix.l",
+   "kind": "s",
+   "tris": 473,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0091",
+   "name": "Helix.r",
+   "kind": "s",
+   "tris": 473,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0092",
+   "name": "Hypochondriac region.l",
+   "kind": "s",
+   "tris": 94,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0093",
+   "name": "Hypochondriac region.r",
+   "kind": "s",
+   "tris": 94,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0094",
+   "name": "Hypogastric region.l",
+   "kind": "s",
+   "tris": 117,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0095",
+   "name": "Hypogastric region.r",
+   "kind": "s",
+   "tris": 117,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0096",
+   "name": "Infra-orbital region.l",
+   "kind": "s",
+   "tris": 48,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0097",
+   "name": "Infra-orbital region.r",
+   "kind": "s",
+   "tris": 48,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0098",
+   "name": "Infraclavicular fossa.l",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0099",
+   "name": "Infraclavicular fossa.r",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0100",
+   "name": "Inframammary region.l",
+   "kind": "s",
+   "tris": 30,
+   "parent": "Pectoral region.l"
+  },
+  {
+   "id": "s0101",
+   "name": "Inframammary region.r",
+   "kind": "s",
+   "tris": 30,
+   "parent": "Pectoral region.r"
+  },
+  {
+   "id": "s0102",
+   "name": "Infrascapular region.l",
+   "kind": "s",
+   "tris": 196,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0103",
+   "name": "Infrascapular region.r",
+   "kind": "s",
+   "tris": 196,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0104",
+   "name": "Inguinal region.l",
+   "kind": "s",
+   "tris": 60,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0105",
+   "name": "Inguinal region.r",
+   "kind": "s",
+   "tris": 60,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0106",
+   "name": "Interscapular region.l",
+   "kind": "s",
+   "tris": 96,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0107",
+   "name": "Interscapular region.r",
+   "kind": "s",
+   "tris": 96,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0108",
+   "name": "Intertragic incisure.l",
+   "kind": "s",
+   "tris": 71,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0109",
+   "name": "Intertragic incisure.r",
+   "kind": "s",
+   "tris": 71,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0110",
+   "name": "Labial commissure.l",
+   "kind": "s",
+   "tris": 44,
+   "parent": "Oral region.l"
+  },
+  {
+   "id": "s0111",
+   "name": "Labial commissure.r",
+   "kind": "s",
+   "tris": 44,
+   "parent": "Oral region.r"
+  },
+  {
+   "id": "s0112",
+   "name": "Lateral bicipital groove.l",
+   "kind": "s",
+   "tris": 24,
+   "parent": "Anterior region of arm.l"
+  },
+  {
+   "id": "s0113",
+   "name": "Lateral bicipital groove.r",
+   "kind": "s",
+   "tris": 24,
+   "parent": "Anterior region of arm.r"
+  },
+  {
+   "id": "s0114",
+   "name": "Lateral border of foot.l",
+   "kind": "s",
+   "tris": 113,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0115",
+   "name": "Lateral border of foot.r",
+   "kind": "s",
+   "tris": 113,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0116",
+   "name": "Lateral border of forearm.l",
+   "kind": "s",
+   "tris": 38,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0117",
+   "name": "Lateral border of forearm.r",
+   "kind": "s",
+   "tris": 38,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0118",
+   "name": "Lateral malleolus.l",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0119",
+   "name": "Lateral malleolus.r",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0120",
+   "name": "Lateral region of abdomen.l",
+   "kind": "s",
+   "tris": 144,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0121",
+   "name": "Lateral region of abdomen.r",
+   "kind": "s",
+   "tris": 144,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0122",
+   "name": "Lateral region of neck.l",
+   "kind": "s",
+   "tris": 164,
+   "parent": "Lateral region of neck.g"
+  },
+  {
+   "id": "s0123",
+   "name": "Lateral region of neck.r",
+   "kind": "s",
+   "tris": 164,
+   "parent": "Lateral region of neck.g"
+  },
+  {
+   "id": "s0124",
+   "name": "Lateral region of thorax.l",
+   "kind": "s",
+   "tris": 324,
+   "parent": "Regions of thorax.g"
+  },
+  {
+   "id": "s0125",
+   "name": "Lateral region of thorax.r",
+   "kind": "s",
+   "tris": 324,
+   "parent": "Regions of thorax.g"
+  },
+  {
+   "id": "s0126",
+   "name": "Lateral retromalleolar region.l",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Posterior region of ankle.g"
+  },
+  {
+   "id": "s0127",
+   "name": "Lateral retromalleolar region.r",
+   "kind": "s",
+   "tris": 74,
+   "parent": "Posterior region of ankle.g"
+  },
+  {
+   "id": "s0128",
+   "name": "Lesser supraclavicular fossa.l",
+   "kind": "s",
+   "tris": 14,
+   "parent": "Sternocleidomastoid region.l"
+  },
+  {
+   "id": "s0129",
+   "name": "Lesser supraclavicular fossa.r",
+   "kind": "s",
+   "tris": 14,
+   "parent": "Sternocleidomastoid region.r"
+  },
+  {
+   "id": "s0130",
+   "name": "Lobule of auricle.l",
+   "kind": "s",
+   "tris": 219,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0131",
+   "name": "Lobule of auricle.r",
+   "kind": "s",
+   "tris": 219,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0132",
+   "name": "Lumbar region.l",
+   "kind": "s",
+   "tris": 155,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0133",
+   "name": "Lumbar region.r",
+   "kind": "s",
+   "tris": 155,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0134",
+   "name": "Mammary region.l",
+   "kind": "s",
+   "tris": 136,
+   "parent": "Pectoral region.l"
+  },
+  {
+   "id": "s0135",
+   "name": "Mammary region.r",
+   "kind": "s",
+   "tris": 136,
+   "parent": "Pectoral region.r"
+  },
+  {
+   "id": "s0136",
+   "name": "Mastoid region.l",
+   "kind": "s",
+   "tris": 40,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0137",
+   "name": "Mastoid region.r",
+   "kind": "s",
+   "tris": 40,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0138",
+   "name": "Medial bicipital groove.l",
+   "kind": "s",
+   "tris": 18,
+   "parent": "Anterior region of arm.l"
+  },
+  {
+   "id": "s0139",
+   "name": "Medial bicipital groove.r",
+   "kind": "s",
+   "tris": 18,
+   "parent": "Anterior region of arm.r"
+  },
+  {
+   "id": "s0140",
+   "name": "Medial border of foot.l",
+   "kind": "s",
+   "tris": 116,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0141",
+   "name": "Medial border of foot.r",
+   "kind": "s",
+   "tris": 116,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0142",
+   "name": "Medial malleolus.l",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0143",
+   "name": "Medial malleolus.r",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Talocrural region.g"
+  },
+  {
+   "id": "s0144",
+   "name": "Medial part of longitudinal arch of foot.l",
+   "kind": "s",
+   "tris": 32,
+   "parent": "Sole.l"
+  },
+  {
+   "id": "s0145",
+   "name": "Medial part of longitudinal arch of foot.r",
+   "kind": "s",
+   "tris": 32,
+   "parent": "Sole.r"
+  },
+  {
+   "id": "s0146",
+   "name": "Medial retromalleolar region.l",
+   "kind": "s",
+   "tris": 84,
+   "parent": "Posterior region of ankle.g"
+  },
+  {
+   "id": "s0147",
+   "name": "Medial retromalleolar region.r",
+   "kind": "s",
+   "tris": 84,
+   "parent": "Posterior region of ankle.g"
+  },
+  {
+   "id": "s0148",
+   "name": "Mental region.l",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0149",
+   "name": "Mental region.r",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0150",
+   "name": "Metatarsal region.l",
+   "kind": "s",
+   "tris": 203,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0151",
+   "name": "Metatarsal region.r",
+   "kind": "s",
+   "tris": 203,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0152",
+   "name": "Muscular triangle.l",
+   "kind": "s",
+   "tris": 97,
+   "parent": "Infrahyoid region.g"
+  },
+  {
+   "id": "s0153",
+   "name": "Muscular triangle.r",
+   "kind": "s",
+   "tris": 97,
+   "parent": "Infrahyoid region.g"
+  },
+  {
+   "id": "s0154",
+   "name": "Nail plate (foot).l",
+   "kind": "s",
+   "tris": 198,
+   "parent": "Dorsal surfaces of digits of foot.l"
+  },
+  {
+   "id": "s0155",
+   "name": "Nail plate (foot).r",
+   "kind": "s",
+   "tris": 198,
+   "parent": "Dorsal surfaces of digits of foot.r"
+  },
+  {
+   "id": "s0156",
+   "name": "Nail plate.l",
+   "kind": "s",
+   "tris": 283,
+   "parent": "Dorsal surfaces of digits of hand.l"
+  },
+  {
+   "id": "s0157",
+   "name": "Nail plate.r",
+   "kind": "s",
+   "tris": 283,
+   "parent": "Dorsal surfaces of digits of hand.r"
+  },
+  {
+   "id": "s0158",
+   "name": "Nasal region.l",
+   "kind": "s",
+   "tris": 248,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0159",
+   "name": "Nasal region.r",
+   "kind": "s",
+   "tris": 248,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0160",
+   "name": "Occipital region.l",
+   "kind": "s",
+   "tris": 138,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0161",
+   "name": "Occipital region.r",
+   "kind": "s",
+   "tris": 138,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0162",
+   "name": "Oral region.l",
+   "kind": "s",
+   "tris": 261,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0163",
+   "name": "Oral region.r",
+   "kind": "s",
+   "tris": 261,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0164",
+   "name": "Orbital region.l",
+   "kind": "s",
+   "tris": 247,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0165",
+   "name": "Orbital region.r",
+   "kind": "s",
+   "tris": 247,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0166",
+   "name": "Palmar surfaces of digits of hand.l",
+   "kind": "s",
+   "tris": 1694,
+   "parent": "Regions of digits of hand.g"
+  },
+  {
+   "id": "s0167",
+   "name": "Palmar surfaces of digits of hand.r",
+   "kind": "s",
+   "tris": 1694,
+   "parent": "Regions of digits of hand.g"
+  },
+  {
+   "id": "s0168",
+   "name": "Parietal region.l",
+   "kind": "s",
+   "tris": 205,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0169",
+   "name": "Parietal region.r",
+   "kind": "s",
+   "tris": 205,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0170",
+   "name": "Parotideomasseteric region.l",
+   "kind": "s",
+   "tris": 88,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0171",
+   "name": "Parotideomasseteric region.r",
+   "kind": "s",
+   "tris": 88,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0172",
+   "name": "Pectoral region.l",
+   "kind": "s",
+   "tris": 191,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0173",
+   "name": "Pectoral region.r",
+   "kind": "s",
+   "tris": 191,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0174",
+   "name": "Perionyx (foot).l",
+   "kind": "s",
+   "tris": 44,
+   "parent": "Nail plate (foot).l"
+  },
+  {
+   "id": "s0175",
+   "name": "Perionyx (foot).r",
+   "kind": "s",
+   "tris": 44,
+   "parent": "Nail plate (foot).r"
+  },
+  {
+   "id": "s0176",
+   "name": "Perionyx.l",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Nail plate.l"
+  },
+  {
+   "id": "s0177",
+   "name": "Perionyx.r",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Nail plate.r"
+  },
+  {
+   "id": "s0178",
+   "name": "Plantar surfaces of digits of foot.l",
+   "kind": "s",
+   "tris": 878,
+   "parent": "Regions of digits of foot.g"
+  },
+  {
+   "id": "s0179",
+   "name": "Plantar surfaces of digits of foot.r",
+   "kind": "s",
+   "tris": 878,
+   "parent": "Regions of digits of foot.g"
+  },
+  {
+   "id": "s0180",
+   "name": "Popliteal fossa.l",
+   "kind": "s",
+   "tris": 41,
+   "parent": "Posterior region of knee.l"
+  },
+  {
+   "id": "s0181",
+   "name": "Popliteal fossa.r",
+   "kind": "s",
+   "tris": 41,
+   "parent": "Posterior region of knee.r"
+  },
+  {
+   "id": "s0182",
+   "name": "Posterior region of arm.l",
+   "kind": "s",
+   "tris": 395,
+   "parent": "Brachial region.g"
+  },
+  {
+   "id": "s0183",
+   "name": "Posterior region of arm.r",
+   "kind": "s",
+   "tris": 395,
+   "parent": "Brachial region.g"
+  },
+  {
+   "id": "s0184",
+   "name": "Posterior region of elbow.l",
+   "kind": "s",
+   "tris": 200,
+   "parent": "Cubital region.g"
+  },
+  {
+   "id": "s0185",
+   "name": "Posterior region of elbow.r",
+   "kind": "s",
+   "tris": 200,
+   "parent": "Cubital region.g"
+  },
+  {
+   "id": "s0186",
+   "name": "Posterior region of forearm.l",
+   "kind": "s",
+   "tris": 594,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0187",
+   "name": "Posterior region of forearm.r",
+   "kind": "s",
+   "tris": 594,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0188",
+   "name": "Posterior region of knee.l",
+   "kind": "s",
+   "tris": 261,
+   "parent": "Posterior region of knee.g"
+  },
+  {
+   "id": "s0189",
+   "name": "Posterior region of knee.r",
+   "kind": "s",
+   "tris": 261,
+   "parent": "Posterior region of knee.g"
+  },
+  {
+   "id": "s0190",
+   "name": "Posterior region of leg.l",
+   "kind": "s",
+   "tris": 544,
+   "parent": "Leg region.g"
+  },
+  {
+   "id": "s0191",
+   "name": "Posterior region of leg.r",
+   "kind": "s",
+   "tris": 544,
+   "parent": "Leg region.g"
+  },
+  {
+   "id": "s0192",
+   "name": "Posterior region of neck.l",
+   "kind": "s",
+   "tris": 285,
+   "parent": "Regions of neck.g"
+  },
+  {
+   "id": "s0193",
+   "name": "Posterior region of neck.r",
+   "kind": "s",
+   "tris": 285,
+   "parent": "Regions of neck.g"
+  },
+  {
+   "id": "s0194",
+   "name": "Posterior region of thigh.l",
+   "kind": "s",
+   "tris": 442,
+   "parent": "Femoral region.g"
+  },
+  {
+   "id": "s0195",
+   "name": "Posterior region of thigh.r",
+   "kind": "s",
+   "tris": 442,
+   "parent": "Femoral region.g"
+  },
+  {
+   "id": "s0196",
+   "name": "Posterior region of wrist.l",
+   "kind": "s",
+   "tris": 80,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "s0197",
+   "name": "Posterior region of wrist.r",
+   "kind": "s",
+   "tris": 80,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "s0198",
+   "name": "Presternal region.l",
+   "kind": "s",
+   "tris": 102,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0199",
+   "name": "Presternal region.r",
+   "kind": "s",
+   "tris": 102,
+   "parent": "Anterior region of thorax.g"
+  },
+  {
+   "id": "s0200",
+   "name": "Proximal transverse arch of foot.l",
+   "kind": "s",
+   "tris": 27,
+   "parent": "Sole.l"
+  },
+  {
+   "id": "s0201",
+   "name": "Proximal transverse arch of foot.r",
+   "kind": "s",
+   "tris": 27,
+   "parent": "Sole.r"
+  },
+  {
+   "id": "s0202",
+   "name": "Radial foveola.l",
+   "kind": "s",
+   "tris": 16,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "s0203",
+   "name": "Radial foveola.r",
+   "kind": "s",
+   "tris": 16,
+   "parent": "Carpal region.g"
+  },
+  {
+   "id": "s0204",
+   "name": "Hip region.l",
+   "kind": "s",
+   "tris": 60,
+   "parent": "Regions of lower limb.g"
+  },
+  {
+   "id": "s0205",
+   "name": "Hip region.r",
+   "kind": "s",
+   "tris": 60,
+   "parent": "Regions of lower limb.g"
+  },
+  {
+   "id": "s0206",
+   "name": "Lateral part of longitudinal arch of foot.l",
+   "kind": "s",
+   "tris": 53,
+   "parent": "Sole.l"
+  },
+  {
+   "id": "s0207",
+   "name": "Lateral part of longitudinal arch of foot.r",
+   "kind": "s",
+   "tris": 53,
+   "parent": "Sole.r"
+  },
+  {
+   "id": "s0208",
+   "name": "Medial border of forearm.l",
+   "kind": "s",
+   "tris": 38,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0209",
+   "name": "Medial border of forearm.r",
+   "kind": "s",
+   "tris": 38,
+   "parent": "Antebrachial region.g"
+  },
+  {
+   "id": "s0210",
+   "name": "Mentolabial sulcus.l",
+   "kind": "s",
+   "tris": 36,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0211",
+   "name": "Mentolabial sulcus.r",
+   "kind": "s",
+   "tris": 36,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0212",
+   "name": "Nasolabial sulcus.l",
+   "kind": "s",
+   "tris": 30,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0213",
+   "name": "Nasolabial sulcus.r",
+   "kind": "s",
+   "tris": 30,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0214",
+   "name": "Palm.l",
+   "kind": "s",
+   "tris": 247,
+   "parent": "Regions of hand.g"
+  },
+  {
+   "id": "s0215",
+   "name": "Palm.r",
+   "kind": "s",
+   "tris": 247,
+   "parent": "Regions of hand.g"
+  },
+  {
+   "id": "s0216",
+   "name": "Philtrum.l",
+   "kind": "s",
+   "tris": 16,
+   "parent": "Oral region.l"
+  },
+  {
+   "id": "s0217",
+   "name": "Philtrum.r",
+   "kind": "s",
+   "tris": 16,
+   "parent": "Oral region.r"
+  },
+  {
+   "id": "s0218",
+   "name": "Posterior auricular groove.l",
+   "kind": "s",
+   "tris": 53,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0219",
+   "name": "Posterior auricular groove.r",
+   "kind": "s",
+   "tris": 53,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "e0220",
+   "name": "Posterior segment of eyeball.l",
+   "kind": "e",
+   "tris": 1600,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "e0221",
+   "name": "Posterior segment of eyeball.r",
+   "kind": "e",
+   "tris": 1600,
+   "parent": "Eyeball.g"
+  },
+  {
+   "id": "s0222",
+   "name": "Sacral region.l",
+   "kind": "s",
+   "tris": 62,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0223",
+   "name": "Sacral region.r",
+   "kind": "s",
+   "tris": 62,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0224",
+   "name": "Scapha.l",
+   "kind": "s",
+   "tris": 69,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0225",
+   "name": "Scapha.r",
+   "kind": "s",
+   "tris": 69,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0226",
+   "name": "Scapular region.l",
+   "kind": "s",
+   "tris": 292,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0227",
+   "name": "Scapular region.r",
+   "kind": "s",
+   "tris": 292,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0228",
+   "name": "Sole.l",
+   "kind": "s",
+   "tris": 64,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0229",
+   "name": "Sole.r",
+   "kind": "s",
+   "tris": 64,
+   "parent": "Regions of foot.g"
+  },
+  {
+   "id": "s0230",
+   "name": "Sternocleidomastoid region.l",
+   "kind": "s",
+   "tris": 209,
+   "parent": "Sternocleidomastoid region.g"
+  },
+  {
+   "id": "s0231",
+   "name": "Sternocleidomastoid region.r",
+   "kind": "s",
+   "tris": 209,
+   "parent": "Sternocleidomastoid region.g"
+  },
+  {
+   "id": "s0232",
+   "name": "Submandibular triangle.l",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Suprahyoid region.g"
+  },
+  {
+   "id": "s0233",
+   "name": "Submandibular triangle.r",
+   "kind": "s",
+   "tris": 54,
+   "parent": "Suprahyoid region.g"
+  },
+  {
+   "id": "s0234",
+   "name": "Submental triangle.l",
+   "kind": "s",
+   "tris": 42,
+   "parent": "Suprahyoid region.g"
+  },
+  {
+   "id": "s0235",
+   "name": "Submental triangle.r",
+   "kind": "s",
+   "tris": 42,
+   "parent": "Suprahyoid region.g"
+  },
+  {
+   "id": "s0236",
+   "name": "Temporal region.l",
+   "kind": "s",
+   "tris": 178,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0237",
+   "name": "Temporal region.r",
+   "kind": "s",
+   "tris": 178,
+   "parent": "Regions of epicranium.g"
+  },
+  {
+   "id": "s0238",
+   "name": "Tragus.l",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0239",
+   "name": "Tragus.r",
+   "kind": "s",
+   "tris": 76,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0240",
+   "name": "Triangle of auscultation.l",
+   "kind": "s",
+   "tris": 4,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0241",
+   "name": "Triangle of auscultation.r",
+   "kind": "s",
+   "tris": 4,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0242",
+   "name": "Triangular fossa.l",
+   "kind": "s",
+   "tris": 58,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0243",
+   "name": "Triangular fossa.r",
+   "kind": "s",
+   "tris": 58,
+   "parent": "Auricular region.g"
+  },
+  {
+   "id": "s0244",
+   "name": "Tubercle of upper lip.l",
+   "kind": "s",
+   "tris": 4,
+   "parent": "Oral region.l"
+  },
+  {
+   "id": "s0245",
+   "name": "Tubercle of upper lip.r",
+   "kind": "s",
+   "tris": 4,
+   "parent": "Oral region.r"
+  },
+  {
+   "id": "s0246",
+   "name": "Umbilical region.l",
+   "kind": "s",
+   "tris": 86,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0247",
+   "name": "Umbilical region.r",
+   "kind": "s",
+   "tris": 86,
+   "parent": "Regions of abdomen.g"
+  },
+  {
+   "id": "s0248",
+   "name": "Umbilicus.l",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Umbilical region.l"
+  },
+  {
+   "id": "s0249",
+   "name": "Umbilicus.r",
+   "kind": "s",
+   "tris": 12,
+   "parent": "Umbilical region.r"
+  },
+  {
+   "id": "s0250",
+   "name": "Urogenital region.l",
+   "kind": "s",
+   "tris": 566,
+   "parent": "Regions of perineum.g"
+  },
+  {
+   "id": "s0251",
+   "name": "Urogenital region.r",
+   "kind": "s",
+   "tris": 566,
+   "parent": "Regions of perineum.g"
+  },
+  {
+   "id": "s0252",
+   "name": "Vertebral region.l",
+   "kind": "s",
+   "tris": 213,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0253",
+   "name": "Vertebral region.r",
+   "kind": "s",
+   "tris": 213,
+   "parent": "Regions of back.g"
+  },
+  {
+   "id": "s0254",
+   "name": "Zygomatic region.l",
+   "kind": "s",
+   "tris": 78,
+   "parent": "Regions of face.g"
+  },
+  {
+   "id": "s0255",
+   "name": "Zygomatic region.r",
+   "kind": "s",
+   "tris": 78,
+   "parent": "Regions of face.g"
+  }
+ ]
+}

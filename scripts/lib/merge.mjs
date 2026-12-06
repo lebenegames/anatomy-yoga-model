@@ -1,6 +1,6 @@
 // Builds the app's body model from the Z-Anatomy export: one mesh per part in, two meshes out (muscles and
 // bones), every vertex tagged with its part id (`_PID`), so the phone draws the body in two calls and lights a
-// band by changing a small texture, never the geometry. Two tiers: full as exported (about 750k triangles)
+// band by changing a small texture, never the geometry; the skin over them is a third (skin.mjs). Two tiers: full as exported (about 750k triangles)
 // and lite (about 250k) for weak GPUs such as the Galaxy A12's.
 import { Document, NodeIO } from '@gltf-transform/core';
 import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
@@ -19,13 +19,10 @@ export async function io() {
         .registerDependencies({ 'meshopt.decoder': MeshoptDecoder, 'meshopt.encoder': MeshoptEncoder });
 }
 
-/**
- * Every part of the export as plain arrays in world space, in the order of the export's part list.
- * `rows` is that list (`{ id, name, kind }`); a mesh node is named by its row's id.
- */
-export async function readParts(doc, rows) {
+/** Every mesh node of an export as plain arrays in world space, by node name. */
+export async function readNodes(doc) {
     await doc.transform(dequantize());
-    const byId = new Map();
+    const byName = new Map();
     for (const node of doc.getRoot().listNodes()) {
         const mesh = node.getMesh();
         if (!mesh) continue;
@@ -52,15 +49,21 @@ export async function readParts(doc, rows) {
             normal[i * 3 + 1] = ny / len;
             normal[i * 3 + 2] = nz / len;
         }
-        byId.set(
-            node.getName(),
-            faceOutward({ position, normal, index: Uint32Array.from(prim.getIndices().getArray()) }),
-        );
+        byName.set(node.getName(), { position, normal, index: Uint32Array.from(prim.getIndices().getArray()) });
     }
+    return byName;
+}
+
+/**
+ * Every part of the export as plain arrays in world space, in the order of the export's part list, each
+ * facing outwards. `rows` is that list (`{ id, name, kind }`); a mesh node is named by its row's id.
+ */
+export async function readParts(doc, rows) {
+    const byId = await readNodes(doc);
     return rows.map((row, pid) => {
         const geo = byId.get(row.id);
         if (!geo) throw new Error(`part ${row.id} (${row.name}) is not in the model`);
-        return { pid, name: row.name, kind: row.kind, ...geo };
+        return { pid, name: row.name, kind: row.kind, ...faceOutward(geo) };
     });
 }
 
@@ -94,6 +97,11 @@ export function signedVolume(position, index, pid) {
 export function faceOutward(part) {
     const onePart = new Uint8Array(part.position.length / 3);
     if ((signedVolume(part.position, part.index, onePart).get(0) ?? 0) >= 0) return part;
+    return turn(part);
+}
+
+/** Turns every triangle of a part and flips its normals, in place. */
+export function turn(part) {
     for (let i = 0; i < part.index.length; i += 3) {
         [part.index[i + 1], part.index[i + 2]] = [part.index[i + 2], part.index[i + 1]];
     }
@@ -126,8 +134,11 @@ export function simplifyParts(parts) {
     });
 }
 
-/** A document with the two meshes, `muscles` and `bones`, POSITION, NORMAL and `_PID` (unsigned short). */
-export function mergeParts(parts) {
+/**
+ * A document with the meshes `muscles` and `bones` (POSITION, NORMAL and `_PID`, unsigned short) and, given
+ * one, `skin` (POSITION and NORMAL; see skin.mjs).
+ */
+export function mergeParts(parts, skin) {
     const doc = new Document();
     const buffer = doc.createBuffer();
     const scene = doc.createScene('body');
@@ -159,6 +170,14 @@ export function mergeParts(parts) {
             .setAttribute('_PID', doc.createAccessor().setType('SCALAR').setArray(pid).setBuffer(buffer))
             .setIndices(doc.createAccessor().setType('SCALAR').setArray(index).setBuffer(buffer));
         scene.addChild(doc.createNode(name).setMesh(doc.createMesh(name).addPrimitive(prim)));
+    }
+    if (skin) {
+        const prim = doc
+            .createPrimitive()
+            .setAttribute('POSITION', doc.createAccessor().setType('VEC3').setArray(skin.position).setBuffer(buffer))
+            .setAttribute('NORMAL', doc.createAccessor().setType('VEC3').setArray(skin.normal).setBuffer(buffer))
+            .setIndices(doc.createAccessor().setType('SCALAR').setArray(skin.index).setBuffer(buffer));
+        scene.addChild(doc.createNode('skin').setMesh(doc.createMesh('skin').addPrimitive(prim)));
     }
     return doc;
 }
