@@ -1,0 +1,9651 @@
+{
+ "source": "Z-Anatomy (CC BY-SA 4.0), derived from BodyParts3D. Merged into muscles and bones with a part id per vertex by scripts/model.mjs.",
+ "parts": [
+  {
+   "pid": 0,
+   "name": "(Abdominal part of pectoralis major muscle).l",
+   "kind": "m",
+   "box": [
+    0.0545,
+    1.1722,
+    -0.0168,
+    0.186,
+    1.3486,
+    0.1163
+   ]
+  },
+  {
+   "pid": 1,
+   "name": "(Abdominal part of pectoralis major muscle).r",
+   "kind": "m",
+   "box": [
+    -0.186,
+    1.1722,
+    -0.0168,
+    -0.0545,
+    1.3486,
+    0.1163
+   ]
+  },
+  {
+   "pid": 2,
+   "name": "(Adductor minimus).l",
+   "kind": "m",
+   "box": [
+    0.0186,
+    0.7252,
+    -0.0137,
+    0.0984,
+    0.8295,
+    0.0275
+   ]
+  },
+  {
+   "pid": 3,
+   "name": "(Adductor minimus).r",
+   "kind": "m",
+   "box": [
+    -0.0984,
+    0.7252,
+    -0.0137,
+    -0.0186,
+    0.8295,
+    0.0275
+   ]
+  },
+  {
+   "pid": 4,
+   "name": "(Opponens digiti minimi muscle of foot).l",
+   "kind": "m",
+   "box": [
+    0.1056,
+    0.0156,
+    -0.0045,
+    0.1282,
+    0.0272,
+    0.0388
+   ]
+  },
+  {
+   "pid": 5,
+   "name": "(Opponens digiti minimi muscle of foot).r",
+   "kind": "m",
+   "box": [
+    -0.1282,
+    0.0156,
+    -0.0045,
+    -0.1056,
+    0.0272,
+    0.0388
+   ]
+  },
+  {
+   "pid": 6,
+   "name": "Abductor digiti minimi of foot.l",
+   "kind": "m",
+   "box": [
+    0.0683,
+    0.0102,
+    -0.0685,
+    0.1393,
+    0.0268,
+    0.0586
+   ]
+  },
+  {
+   "pid": 7,
+   "name": "Abductor digiti minimi of foot.r",
+   "kind": "m",
+   "box": [
+    -0.1393,
+    0.0102,
+    -0.0685,
+    -0.0683,
+    0.0268,
+    0.0586
+   ]
+  },
+  {
+   "pid": 8,
+   "name": "Abductor digiti minimi of hand.l",
+   "kind": "m",
+   "box": [
+    0.2279,
+    0.7781,
+    0.03,
+    0.2459,
+    0.8444,
+    0.049
+   ]
+  },
+  {
+   "pid": 9,
+   "name": "Abductor digiti minimi of hand.r",
+   "kind": "m",
+   "box": [
+    -0.2459,
+    0.7781,
+    0.03,
+    -0.2279,
+    0.8444,
+    0.049
+   ]
+  },
+  {
+   "pid": 10,
+   "name": "Abductor hallucis.l",
+   "kind": "m",
+   "box": [
+    0.0551,
+    0.0145,
+    -0.0606,
+    0.0754,
+    0.0414,
+    0.0842
+   ]
+  },
+  {
+   "pid": 11,
+   "name": "Abductor hallucis.r",
+   "kind": "m",
+   "box": [
+    -0.0754,
+    0.0145,
+    -0.0606,
+    -0.0551,
+    0.0414,
+    0.0842
+   ]
+  },
+  {
+   "pid": 12,
+   "name": "Abductor pollicis brevis.l",
+   "kind": "m",
+   "box": [
+    0.272,
+    0.8193,
+    0.0222,
+    0.3125,
+    0.8588,
+    0.0528
+   ]
+  },
+  {
+   "pid": 13,
+   "name": "Abductor pollicis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.3125,
+    0.8193,
+    0.0222,
+    -0.272,
+    0.8588,
+    0.0528
+   ]
+  },
+  {
+   "pid": 14,
+   "name": "Abductor pollicis longus.l",
+   "kind": "m",
+   "box": [
+    0.2349,
+    0.8391,
+    -0.0326,
+    0.299,
+    1.0266,
+    0.0309
+   ]
+  },
+  {
+   "pid": 15,
+   "name": "Abductor pollicis longus.r",
+   "kind": "m",
+   "box": [
+    -0.299,
+    0.8391,
+    -0.0326,
+    -0.2349,
+    1.0266,
+    0.0309
+   ]
+  },
+  {
+   "pid": 16,
+   "name": "Acromial part of deltoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.1598,
+    1.2686,
+    -0.0629,
+    0.2349,
+    1.4162,
+    0.0006
+   ]
+  },
+  {
+   "pid": 17,
+   "name": "Acromial part of deltoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2349,
+    1.2686,
+    -0.0629,
+    -0.1598,
+    1.4162,
+    0.0006
+   ]
+  },
+  {
+   "pid": 18,
+   "name": "Adductor brevis.l",
+   "kind": "m",
+   "box": [
+    0.0197,
+    0.6654,
+    -0.0087,
+    0.0984,
+    0.8418,
+    0.0387
+   ]
+  },
+  {
+   "pid": 19,
+   "name": "Adductor brevis.r",
+   "kind": "m",
+   "box": [
+    -0.0984,
+    0.6654,
+    -0.0087,
+    -0.0197,
+    0.8418,
+    0.0387
+   ]
+  },
+  {
+   "pid": 20,
+   "name": "Adductor longus.l",
+   "kind": "m",
+   "box": [
+    0.0117,
+    0.5768,
+    -0.0068,
+    0.095,
+    0.8415,
+    0.0528
+   ]
+  },
+  {
+   "pid": 21,
+   "name": "Adductor longus.r",
+   "kind": "m",
+   "box": [
+    -0.095,
+    0.5768,
+    -0.0068,
+    -0.0117,
+    0.8415,
+    0.0528
+   ]
+  },
+  {
+   "pid": 22,
+   "name": "Adductor magnus.l",
+   "kind": "m",
+   "box": [
+    0.0128,
+    0.4627,
+    -0.0357,
+    0.1103,
+    0.8202,
+    0.0166
+   ]
+  },
+  {
+   "pid": 23,
+   "name": "Adductor magnus.r",
+   "kind": "m",
+   "box": [
+    -0.1103,
+    0.4627,
+    -0.0357,
+    -0.0128,
+    0.8202,
+    0.0166
+   ]
+  },
+  {
+   "pid": 24,
+   "name": "Anconeus muscle.l",
+   "kind": "m",
+   "box": [
+    0.213,
+    1.0155,
+    -0.0619,
+    0.2369,
+    1.1199,
+    -0.0357
+   ]
+  },
+  {
+   "pid": 25,
+   "name": "Anconeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2369,
+    1.0155,
+    -0.0619,
+    -0.213,
+    1.1199,
+    -0.0357
+   ]
+  },
+  {
+   "pid": 26,
+   "name": "Anterior belly of digastric muscle.l",
+   "kind": "m",
+   "box": [
+    0.0033,
+    1.4992,
+    0.0338,
+    0.0153,
+    1.5055,
+    0.0696
+   ]
+  },
+  {
+   "pid": 27,
+   "name": "Anterior belly of digastric muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0153,
+    1.4992,
+    0.0338,
+    -0.0033,
+    1.5055,
+    0.0696
+   ]
+  },
+  {
+   "pid": 28,
+   "name": "Anterior cells of ethmoid bone.l",
+   "kind": "b",
+   "box": [
+    0.0051,
+    1.5804,
+    0.0548,
+    0.0132,
+    1.596,
+    0.0628
+   ]
+  },
+  {
+   "pid": 29,
+   "name": "Anterior cells of ethmoid bone.r",
+   "kind": "b",
+   "box": [
+    -0.0132,
+    1.5804,
+    0.0548,
+    -0.0051,
+    1.596,
+    0.0628
+   ]
+  },
+  {
+   "pid": 30,
+   "name": "Ary-epiglottic part of oblique arytenoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0048,
+    1.4813,
+    0.0068,
+    0.009,
+    1.5048,
+    0.0194
+   ]
+  },
+  {
+   "pid": 31,
+   "name": "Ary-epiglottic part of oblique arytenoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.009,
+    1.4813,
+    0.0068,
+    -0.0048,
+    1.5048,
+    0.0194
+   ]
+  },
+  {
+   "pid": 32,
+   "name": "Arytenoid cartilage.r",
+   "kind": "b",
+   "box": [
+    -0.008,
+    1.4731,
+    0.0036,
+    -0.0025,
+    1.4812,
+    0.0109
+   ]
+  },
+  {
+   "pid": 33,
+   "name": "Arytenoid cartilage.l",
+   "kind": "b",
+   "box": [
+    0.0025,
+    1.4731,
+    0.0036,
+    0.008,
+    1.4812,
+    0.0109
+   ]
+  },
+  {
+   "pid": 34,
+   "name": "Ascending part of trapezius muscle.l",
+   "kind": "m",
+   "box": [
+    -0.004,
+    1.4155,
+    -0.0917,
+    0.1313,
+    1.5746,
+    0.0004
+   ]
+  },
+  {
+   "pid": 35,
+   "name": "Ascending part of trapezius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1313,
+    1.4155,
+    -0.0917,
+    0.004,
+    1.5746,
+    0.0004
+   ]
+  },
+  {
+   "pid": 36,
+   "name": "Atlas (C1)",
+   "kind": "b",
+   "box": [
+    -0.0431,
+    1.533,
+    -0.0458,
+    0.0431,
+    1.5528,
+    0.0031
+   ]
+  },
+  {
+   "pid": 37,
+   "name": "Axis (C2)",
+   "kind": "b",
+   "box": [
+    -0.0268,
+    1.5084,
+    -0.0524,
+    0.0269,
+    1.5516,
+    0.0005
+   ]
+  },
+  {
+   "pid": 38,
+   "name": "Body of sternum",
+   "kind": "b",
+   "box": [
+    -0.0247,
+    1.2395,
+    0.0692,
+    0.0247,
+    1.3589,
+    0.1121
+   ]
+  },
+  {
+   "pid": 39,
+   "name": "Brachialis muscle.l",
+   "kind": "m",
+   "box": [
+    0.182,
+    1.0518,
+    -0.0422,
+    0.2429,
+    1.2844,
+    -0.0151
+   ]
+  },
+  {
+   "pid": 40,
+   "name": "Brachialis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2429,
+    1.0518,
+    -0.0422,
+    -0.182,
+    1.2844,
+    -0.0151
+   ]
+  },
+  {
+   "pid": 41,
+   "name": "Brachioradialis muscle.l",
+   "kind": "m",
+   "box": [
+    0.2153,
+    0.8604,
+    -0.0473,
+    0.2898,
+    1.2093,
+    0.022
+   ]
+  },
+  {
+   "pid": 42,
+   "name": "Brachioradialis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2898,
+    0.8604,
+    -0.0473,
+    -0.2153,
+    1.2093,
+    0.022
+   ]
+  },
+  {
+   "pid": 43,
+   "name": "Bucinator.l",
+   "kind": "m",
+   "box": [
+    0.0209,
+    1.5148,
+    0.0422,
+    0.0358,
+    1.5511,
+    0.071
+   ]
+  },
+  {
+   "pid": 44,
+   "name": "Bucinator.r",
+   "kind": "m",
+   "box": [
+    -0.0358,
+    1.5148,
+    0.0422,
+    -0.0209,
+    1.5511,
+    0.071
+   ]
+  },
+  {
+   "pid": 45,
+   "name": "Calcaneus.l",
+   "kind": "b",
+   "box": [
+    0.0548,
+    0.0113,
+    -0.0915,
+    0.1022,
+    0.0623,
+    -0.016
+   ]
+  },
+  {
+   "pid": 46,
+   "name": "Calcaneus.r",
+   "kind": "b",
+   "box": [
+    -0.1022,
+    0.0113,
+    -0.0915,
+    -0.0548,
+    0.0623,
+    -0.016
+   ]
+  },
+  {
+   "pid": 47,
+   "name": "Capitate bone.l",
+   "kind": "b",
+   "box": [
+    0.2565,
+    0.8319,
+    0.009,
+    0.2732,
+    0.8553,
+    0.0269
+   ]
+  },
+  {
+   "pid": 48,
+   "name": "Capitate bone.r",
+   "kind": "b",
+   "box": [
+    -0.2732,
+    0.8319,
+    0.009,
+    -0.2565,
+    0.8553,
+    0.0269
+   ]
+  },
+  {
+   "pid": 49,
+   "name": "Clavicle.l",
+   "kind": "b",
+   "box": [
+    0.0114,
+    1.3889,
+    -0.0522,
+    0.1545,
+    1.4252,
+    0.0504
+   ]
+  },
+  {
+   "pid": 50,
+   "name": "Clavicle.r",
+   "kind": "b",
+   "box": [
+    -0.1545,
+    1.3889,
+    -0.0522,
+    -0.0114,
+    1.4252,
+    0.0504
+   ]
+  },
+  {
+   "pid": 51,
+   "name": "Clavicular head of pectoralis major muscle.l",
+   "kind": "m",
+   "box": [
+    0.0265,
+    1.3044,
+    -0.016,
+    0.1997,
+    1.4093,
+    0.0489
+   ]
+  },
+  {
+   "pid": 52,
+   "name": "Clavicular head of pectoralis major muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1997,
+    1.3044,
+    -0.016,
+    -0.0265,
+    1.4093,
+    0.0489
+   ]
+  },
+  {
+   "pid": 53,
+   "name": "Clavicular part of deltoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0843,
+    1.2684,
+    -0.0342,
+    0.2106,
+    1.4235,
+    0.0204
+   ]
+  },
+  {
+   "pid": 54,
+   "name": "Clavicular part of deltoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2106,
+    1.2684,
+    -0.0342,
+    -0.0843,
+    1.4235,
+    0.0204
+   ]
+  },
+  {
+   "pid": 55,
+   "name": "Coccygeus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0026,
+    0.8366,
+    -0.0774,
+    0.0466,
+    0.8776,
+    -0.0484
+   ]
+  },
+  {
+   "pid": 56,
+   "name": "Coccygeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0466,
+    0.8366,
+    -0.0774,
+    -0.0026,
+    0.8776,
+    -0.0484
+   ]
+  },
+  {
+   "pid": 57,
+   "name": "Coccyx",
+   "kind": "b",
+   "box": [
+    -0.0168,
+    0.8304,
+    -0.0866,
+    0.0168,
+    0.8611,
+    -0.0665
+   ]
+  },
+  {
+   "pid": 58,
+   "name": "Common tendinous ring.l",
+   "kind": "m",
+   "box": [
+    0.0131,
+    1.5963,
+    0.031,
+    0.0194,
+    1.603,
+    0.0369
+   ]
+  },
+  {
+   "pid": 59,
+   "name": "Common tendinous ring.r",
+   "kind": "m",
+   "box": [
+    -0.0194,
+    1.5963,
+    0.031,
+    -0.0131,
+    1.603,
+    0.0369
+   ]
+  },
+  {
+   "pid": 60,
+   "name": "Coracobrachialis muscle.l",
+   "kind": "m",
+   "box": [
+    0.1348,
+    1.233,
+    -0.0358,
+    0.1956,
+    1.3913,
+    -0.0008
+   ]
+  },
+  {
+   "pid": 61,
+   "name": "Coracobrachialis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1956,
+    1.233,
+    -0.0358,
+    -0.1348,
+    1.3913,
+    -0.0008
+   ]
+  },
+  {
+   "pid": 62,
+   "name": "Corniculate cartilage.r",
+   "kind": "b",
+   "box": [
+    -0.0044,
+    1.4806,
+    0.0033,
+    -0.0029,
+    1.4822,
+    0.0049
+   ]
+  },
+  {
+   "pid": 63,
+   "name": "Corniculate cartilage.l",
+   "kind": "b",
+   "box": [
+    0.0029,
+    1.4806,
+    0.0033,
+    0.0044,
+    1.4822,
+    0.0049
+   ]
+  },
+  {
+   "pid": 64,
+   "name": "Corrugator supercilii.l",
+   "kind": "m",
+   "box": [
+    0.0089,
+    1.6021,
+    0.077,
+    0.0316,
+    1.621,
+    0.084
+   ]
+  },
+  {
+   "pid": 65,
+   "name": "Corrugator supercilii.r",
+   "kind": "m",
+   "box": [
+    -0.0316,
+    1.6021,
+    0.077,
+    -0.0089,
+    1.621,
+    0.084
+   ]
+  },
+  {
+   "pid": 66,
+   "name": "Costal cartilage of eighth rib.l",
+   "kind": "b",
+   "box": [
+    0.0351,
+    1.1286,
+    0.0574,
+    0.1193,
+    1.1943,
+    0.1089
+   ]
+  },
+  {
+   "pid": 67,
+   "name": "Costal cartilage of eighth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1193,
+    1.1286,
+    0.0574,
+    -0.0351,
+    1.1943,
+    0.1089
+   ]
+  },
+  {
+   "pid": 68,
+   "name": "Costal cartilage of fifth rib.l",
+   "kind": "b",
+   "box": [
+    0.0191,
+    1.2406,
+    0.0931,
+    0.0849,
+    1.2801,
+    0.1098
+   ]
+  },
+  {
+   "pid": 69,
+   "name": "Costal cartilage of fifth rib.r",
+   "kind": "b",
+   "box": [
+    -0.0849,
+    1.2406,
+    0.0931,
+    -0.0191,
+    1.2801,
+    0.1098
+   ]
+  },
+  {
+   "pid": 70,
+   "name": "Costal cartilage of first rib.l",
+   "kind": "b",
+   "box": [
+    0.0235,
+    1.3785,
+    0.0275,
+    0.0544,
+    1.3976,
+    0.0518
+   ]
+  },
+  {
+   "pid": 71,
+   "name": "Costal cartilage of first rib.r",
+   "kind": "b",
+   "box": [
+    -0.0544,
+    1.3785,
+    0.0275,
+    -0.0235,
+    1.3976,
+    0.0518
+   ]
+  },
+  {
+   "pid": 72,
+   "name": "Costal cartilage of fourth rib.l",
+   "kind": "b",
+   "box": [
+    0.0162,
+    1.277,
+    0.0845,
+    0.0708,
+    1.306,
+    0.0974
+   ]
+  },
+  {
+   "pid": 73,
+   "name": "Costal cartilage of fourth rib.r",
+   "kind": "b",
+   "box": [
+    -0.0708,
+    1.277,
+    0.0845,
+    -0.0162,
+    1.306,
+    0.0974
+   ]
+  },
+  {
+   "pid": 74,
+   "name": "Costal cartilage of ninth rib.l",
+   "kind": "b",
+   "box": [
+    0.0642,
+    1.0952,
+    0.0294,
+    0.1276,
+    1.1346,
+    0.0975
+   ]
+  },
+  {
+   "pid": 75,
+   "name": "Costal cartilage of ninth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1276,
+    1.0952,
+    0.0294,
+    -0.0642,
+    1.1346,
+    0.0975
+   ]
+  },
+  {
+   "pid": 76,
+   "name": "Costal cartilage of second rib.l",
+   "kind": "b",
+   "box": [
+    0.0126,
+    1.343,
+    0.0574,
+    0.046,
+    1.3599,
+    0.0818
+   ]
+  },
+  {
+   "pid": 77,
+   "name": "Costal cartilage of second rib.r",
+   "kind": "b",
+   "box": [
+    -0.046,
+    1.343,
+    0.0574,
+    -0.0126,
+    1.3599,
+    0.0818
+   ]
+  },
+  {
+   "pid": 78,
+   "name": "Costal cartilage of seventh rib.l",
+   "kind": "b",
+   "box": [
+    0.0063,
+    1.1688,
+    0.0751,
+    0.1144,
+    1.2444,
+    0.112
+   ]
+  },
+  {
+   "pid": 79,
+   "name": "Costal cartilage of seventh rib.r",
+   "kind": "b",
+   "box": [
+    -0.1144,
+    1.1688,
+    0.0751,
+    -0.0063,
+    1.2444,
+    0.112
+   ]
+  },
+  {
+   "pid": 80,
+   "name": "Costal cartilage of sixth rib.l",
+   "kind": "b",
+   "box": [
+    0.0137,
+    1.2056,
+    0.0901,
+    0.0964,
+    1.2613,
+    0.1129
+   ]
+  },
+  {
+   "pid": 81,
+   "name": "Costal cartilage of sixth rib.r",
+   "kind": "b",
+   "box": [
+    -0.0964,
+    1.2056,
+    0.0901,
+    -0.0137,
+    1.2613,
+    0.1129
+   ]
+  },
+  {
+   "pid": 82,
+   "name": "Costal cartilage of tenth rib.l",
+   "kind": "b",
+   "box": [
+    0.0782,
+    1.0616,
+    0.0156,
+    0.1285,
+    1.0995,
+    0.0849
+   ]
+  },
+  {
+   "pid": 83,
+   "name": "Costal cartilage of tenth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1285,
+    1.0616,
+    0.0156,
+    -0.0782,
+    1.0995,
+    0.0849
+   ]
+  },
+  {
+   "pid": 84,
+   "name": "Costal cartilage of third rib.l",
+   "kind": "b",
+   "box": [
+    0.0153,
+    1.3104,
+    0.0687,
+    0.0528,
+    1.33,
+    0.0912
+   ]
+  },
+  {
+   "pid": 85,
+   "name": "Costal cartilage of third rib.r",
+   "kind": "b",
+   "box": [
+    -0.0528,
+    1.3104,
+    0.0687,
+    -0.0153,
+    1.33,
+    0.0912
+   ]
+  },
+  {
+   "pid": 86,
+   "name": "Cricoid cartilage",
+   "kind": "b",
+   "box": [
+    -0.0122,
+    1.4569,
+    0.0014,
+    0.0122,
+    1.4744,
+    0.0203
+   ]
+  },
+  {
+   "pid": 87,
+   "name": "Cuboid bone.l",
+   "kind": "b",
+   "box": [
+    0.0795,
+    0.029,
+    -0.0235,
+    0.1118,
+    0.0598,
+    0.0107
+   ]
+  },
+  {
+   "pid": 88,
+   "name": "Cuboid bone.r",
+   "kind": "b",
+   "box": [
+    -0.1118,
+    0.029,
+    -0.0235,
+    -0.0795,
+    0.0598,
+    0.0107
+   ]
+  },
+  {
+   "pid": 89,
+   "name": "Deep head of flexor pollicis brevis.l",
+   "kind": "m",
+   "box": [
+    0.2666,
+    0.8235,
+    0.0297,
+    0.316,
+    0.8568,
+    0.0492
+   ]
+  },
+  {
+   "pid": 90,
+   "name": "Deep head of flexor pollicis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.316,
+    0.8235,
+    0.0297,
+    -0.2666,
+    0.8568,
+    0.0492
+   ]
+  },
+  {
+   "pid": 91,
+   "name": "Deep head of pronator teres.l",
+   "kind": "m",
+   "box": [
+    0.2108,
+    0.9853,
+    -0.0286,
+    0.2646,
+    1.0813,
+    -0.0029
+   ]
+  },
+  {
+   "pid": 92,
+   "name": "Deep head of pronator teres.r",
+   "kind": "m",
+   "box": [
+    -0.2646,
+    0.9853,
+    -0.0286,
+    -0.2108,
+    1.0813,
+    -0.0029
+   ]
+  },
+  {
+   "pid": 93,
+   "name": "Deep part of masseter.l",
+   "kind": "m",
+   "box": [
+    0.0348,
+    1.5134,
+    0.0094,
+    0.0617,
+    1.5788,
+    0.0439
+   ]
+  },
+  {
+   "pid": 94,
+   "name": "Deep part of masseter.r",
+   "kind": "m",
+   "box": [
+    -0.0617,
+    1.5134,
+    0.0094,
+    -0.0348,
+    1.5788,
+    0.0439
+   ]
+  },
+  {
+   "pid": 95,
+   "name": "Depressor anguli oris.l",
+   "kind": "m",
+   "box": [
+    0.0118,
+    1.498,
+    0.0509,
+    0.036,
+    1.5396,
+    0.0747
+   ]
+  },
+  {
+   "pid": 96,
+   "name": "Depressor anguli oris.r",
+   "kind": "m",
+   "box": [
+    -0.036,
+    1.498,
+    0.0509,
+    -0.0118,
+    1.5396,
+    0.0747
+   ]
+  },
+  {
+   "pid": 97,
+   "name": "Depressor labii inferioris.l",
+   "kind": "m",
+   "box": [
+    0.0006,
+    1.5006,
+    0.0583,
+    0.0312,
+    1.5299,
+    0.0855
+   ]
+  },
+  {
+   "pid": 98,
+   "name": "Depressor labii inferioris.r",
+   "kind": "m",
+   "box": [
+    -0.0312,
+    1.5006,
+    0.0583,
+    -0.0006,
+    1.5299,
+    0.0855
+   ]
+  },
+  {
+   "pid": 99,
+   "name": "Depressor septi nasi.l",
+   "kind": "m",
+   "box": [
+    0,
+    1.5417,
+    0.0817,
+    0.0167,
+    1.5578,
+    0.0892
+   ]
+  },
+  {
+   "pid": 100,
+   "name": "Depressor septi nasi.r",
+   "kind": "m",
+   "box": [
+    -0.0167,
+    1.5417,
+    0.0817,
+    0,
+    1.5578,
+    0.0892
+   ]
+  },
+  {
+   "pid": 101,
+   "name": "Descending part of trapezius muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0013,
+    1.1202,
+    -0.1301,
+    0.1371,
+    1.4141,
+    -0.0689
+   ]
+  },
+  {
+   "pid": 102,
+   "name": "Descending part of trapezius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1371,
+    1.1202,
+    -0.1301,
+    0.0013,
+    1.4141,
+    -0.0689
+   ]
+  },
+  {
+   "pid": 103,
+   "name": "Diaphragm",
+   "kind": "m",
+   "box": [
+    -0.1261,
+    1.0404,
+    -0.0673,
+    0.1251,
+    1.2623,
+    0.1013
+   ]
+  },
+  {
+   "pid": 104,
+   "name": "Distal phalanx of fifth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1385,
+    0.0092,
+    0.0856,
+    0.1464,
+    0.0148,
+    0.0965
+   ]
+  },
+  {
+   "pid": 105,
+   "name": "Distal phalanx of fifth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1464,
+    0.0092,
+    0.0856,
+    -0.1385,
+    0.0148,
+    0.0965
+   ]
+  },
+  {
+   "pid": 106,
+   "name": "Distal phalanx of fifth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2261,
+    0.723,
+    0.0688,
+    0.2347,
+    0.7361,
+    0.0836
+   ]
+  },
+  {
+   "pid": 107,
+   "name": "Distal phalanx of fifth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2347,
+    0.723,
+    0.0688,
+    -0.2261,
+    0.7361,
+    0.0836
+   ]
+  },
+  {
+   "pid": 108,
+   "name": "Distal phalanx of first finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.0698,
+    0.0099,
+    0.1077,
+    0.0905,
+    0.0214,
+    0.1346
+   ]
+  },
+  {
+   "pid": 109,
+   "name": "Distal phalanx of first finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.0905,
+    0.0099,
+    0.1077,
+    -0.0698,
+    0.0214,
+    0.1346
+   ]
+  },
+  {
+   "pid": 110,
+   "name": "Distal phalanx of first finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.3206,
+    0.7669,
+    0.0574,
+    0.3346,
+    0.791,
+    0.0741
+   ]
+  },
+  {
+   "pid": 111,
+   "name": "Distal phalanx of first finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.3346,
+    0.7669,
+    0.0574,
+    -0.3206,
+    0.791,
+    0.0741
+   ]
+  },
+  {
+   "pid": 112,
+   "name": "Distal phalanx of fourth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1278,
+    0.0092,
+    0.1037,
+    0.1366,
+    0.0166,
+    0.1154
+   ]
+  },
+  {
+   "pid": 113,
+   "name": "Distal phalanx of fourth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1366,
+    0.0092,
+    0.1037,
+    -0.1278,
+    0.0166,
+    0.1154
+   ]
+  },
+  {
+   "pid": 114,
+   "name": "Distal phalanx of fourth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2533,
+    0.7108,
+    0.0797,
+    0.2619,
+    0.7204,
+    0.0958
+   ]
+  },
+  {
+   "pid": 115,
+   "name": "Distal phalanx of fourth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2619,
+    0.7108,
+    0.0797,
+    -0.2533,
+    0.7204,
+    0.0958
+   ]
+  },
+  {
+   "pid": 116,
+   "name": "Distal phalanx of second finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.0987,
+    0.0095,
+    0.1236,
+    0.1089,
+    0.017,
+    0.1373
+   ]
+  },
+  {
+   "pid": 117,
+   "name": "Distal phalanx of second finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1089,
+    0.0095,
+    0.1236,
+    -0.0987,
+    0.017,
+    0.1373
+   ]
+  },
+  {
+   "pid": 118,
+   "name": "Distal phalanx of second finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.3111,
+    0.7078,
+    0.0703,
+    0.3216,
+    0.7221,
+    0.0879
+   ]
+  },
+  {
+   "pid": 119,
+   "name": "Distal phalanx of second finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.3216,
+    0.7078,
+    0.0703,
+    -0.3111,
+    0.7221,
+    0.0879
+   ]
+  },
+  {
+   "pid": 120,
+   "name": "Distal phalanx of third finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1144,
+    0.0095,
+    0.1183,
+    0.1232,
+    0.0156,
+    0.1303
+   ]
+  },
+  {
+   "pid": 121,
+   "name": "Distal phalanx of third finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1232,
+    0.0095,
+    0.1183,
+    -0.1144,
+    0.0156,
+    0.1303
+   ]
+  },
+  {
+   "pid": 122,
+   "name": "Distal phalanx of third finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2802,
+    0.6987,
+    0.0791,
+    0.2901,
+    0.7126,
+    0.097
+   ]
+  },
+  {
+   "pid": 123,
+   "name": "Distal phalanx of third finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2901,
+    0.6987,
+    0.0791,
+    -0.2802,
+    0.7126,
+    0.097
+   ]
+  },
+  {
+   "pid": 124,
+   "name": "Dorsal interossei muscles of foot.l",
+   "kind": "m",
+   "box": [
+    0.0761,
+    0.0175,
+    0.017,
+    0.1274,
+    0.0545,
+    0.0879
+   ]
+  },
+  {
+   "pid": 125,
+   "name": "Dorsal interossei muscles of foot.r",
+   "kind": "m",
+   "box": [
+    -0.1274,
+    0.0175,
+    0.017,
+    -0.0761,
+    0.0545,
+    0.0879
+   ]
+  },
+  {
+   "pid": 126,
+   "name": "Dorsal interossei muscles of hand.l",
+   "kind": "m",
+   "box": [
+    0.2429,
+    0.7644,
+    0.018,
+    0.3067,
+    0.8355,
+    0.0448
+   ]
+  },
+  {
+   "pid": 127,
+   "name": "Dorsal interossei muscles of hand.r",
+   "kind": "m",
+   "box": [
+    -0.3067,
+    0.7644,
+    0.018,
+    -0.2429,
+    0.8355,
+    0.0448
+   ]
+  },
+  {
+   "pid": 128,
+   "name": "Dorsal parts of lateral intertransversarii lumborum muscles.l",
+   "kind": "m",
+   "box": [
+    0.0203,
+    0.9964,
+    -0.0563,
+    0.0488,
+    1.1463,
+    -0.0249
+   ]
+  },
+  {
+   "pid": 129,
+   "name": "Dorsal parts of lateral intertransversarii lumborum muscles.r",
+   "kind": "m",
+   "box": [
+    -0.0488,
+    0.9964,
+    -0.0563,
+    -0.0203,
+    1.1463,
+    -0.0249
+   ]
+  },
+  {
+   "pid": 130,
+   "name": "Eighth rib.l",
+   "kind": "b",
+   "box": [
+    0.0174,
+    1.1353,
+    -0.0964,
+    0.1353,
+    1.2868,
+    0.0671
+   ]
+  },
+  {
+   "pid": 131,
+   "name": "Eighth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1353,
+    1.1353,
+    -0.0964,
+    -0.0174,
+    1.2868,
+    0.0671
+   ]
+  },
+  {
+   "pid": 132,
+   "name": "Eleventh rib.l",
+   "kind": "b",
+   "box": [
+    0.0199,
+    1.0591,
+    -0.0783,
+    0.1197,
+    1.1911,
+    0.0029
+   ]
+  },
+  {
+   "pid": 133,
+   "name": "Eleventh rib.r",
+   "kind": "b",
+   "box": [
+    -0.1197,
+    1.0591,
+    -0.0783,
+    -0.0199,
+    1.1911,
+    0.0029
+   ]
+  },
+  {
+   "pid": 134,
+   "name": "Ethmoid bone",
+   "kind": "b",
+   "box": [
+    -0.0187,
+    1.5658,
+    0.0313,
+    0.0187,
+    1.6055,
+    0.0761
+   ]
+  },
+  {
+   "pid": 135,
+   "name": "Extensor carpi radialis brevis.l",
+   "kind": "m",
+   "box": [
+    0.236,
+    0.8256,
+    -0.0531,
+    0.2818,
+    1.1384,
+    0.0148
+   ]
+  },
+  {
+   "pid": 136,
+   "name": "Extensor carpi radialis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.2818,
+    0.8256,
+    -0.0531,
+    -0.236,
+    1.1384,
+    0.0148
+   ]
+  },
+  {
+   "pid": 137,
+   "name": "Extensor carpi radialis longus.l",
+   "kind": "m",
+   "box": [
+    0.2273,
+    0.8289,
+    -0.0502,
+    0.2869,
+    1.1619,
+    0.02
+   ]
+  },
+  {
+   "pid": 138,
+   "name": "Extensor carpi radialis longus.r",
+   "kind": "m",
+   "box": [
+    -0.2869,
+    0.8289,
+    -0.0502,
+    -0.2273,
+    1.1619,
+    0.02
+   ]
+  },
+  {
+   "pid": 139,
+   "name": "Extensor digiti minimi.l",
+   "kind": "m",
+   "box": [
+    0.2343,
+    0.7724,
+    -0.0494,
+    0.2514,
+    1.1084,
+    0.0433
+   ]
+  },
+  {
+   "pid": 140,
+   "name": "Extensor digiti minimi.r",
+   "kind": "m",
+   "box": [
+    -0.2514,
+    0.7724,
+    -0.0494,
+    -0.2343,
+    1.1084,
+    0.0433
+   ]
+  },
+  {
+   "pid": 141,
+   "name": "Extensor digitorum brevis.l",
+   "kind": "m",
+   "box": [
+    0.0907,
+    0.0153,
+    -0.0366,
+    0.1329,
+    0.074,
+    0.1172
+   ]
+  },
+  {
+   "pid": 142,
+   "name": "Extensor digitorum brevis.r",
+   "kind": "m",
+   "box": [
+    -0.1329,
+    0.0153,
+    -0.0366,
+    -0.0907,
+    0.074,
+    0.1172
+   ]
+  },
+  {
+   "pid": 143,
+   "name": "Extensor digitorum longus.l",
+   "kind": "m",
+   "box": [
+    0.0872,
+    0.0906,
+    -0.0453,
+    0.1195,
+    0.4184,
+    -0.0124
+   ]
+  },
+  {
+   "pid": 144,
+   "name": "Extensor digitorum longus.r",
+   "kind": "m",
+   "box": [
+    -0.1195,
+    0.0906,
+    -0.0453,
+    -0.0872,
+    0.4184,
+    -0.0124
+   ]
+  },
+  {
+   "pid": 145,
+   "name": "Extensor digitorum.l",
+   "kind": "m",
+   "box": [
+    0.2297,
+    0.7244,
+    -0.0582,
+    0.315,
+    1.1189,
+    0.0627
+   ]
+  },
+  {
+   "pid": 146,
+   "name": "Extensor digitorum.r",
+   "kind": "m",
+   "box": [
+    -0.315,
+    0.7244,
+    -0.0582,
+    -0.2297,
+    1.1189,
+    0.0627
+   ]
+  },
+  {
+   "pid": 147,
+   "name": "Extensor hallucis brevis.l",
+   "kind": "m",
+   "box": [
+    0.0679,
+    0.0273,
+    -0.0295,
+    0.1014,
+    0.075,
+    0.0921
+   ]
+  },
+  {
+   "pid": 148,
+   "name": "Extensor hallucis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.1014,
+    0.0273,
+    -0.0295,
+    -0.0679,
+    0.075,
+    0.0921
+   ]
+  },
+  {
+   "pid": 149,
+   "name": "Extensor hallucis longus.l",
+   "kind": "m",
+   "box": [
+    0.0689,
+    0.0239,
+    -0.0414,
+    0.1117,
+    0.3027,
+    0.1002
+   ]
+  },
+  {
+   "pid": 150,
+   "name": "Extensor hallucis longus.r",
+   "kind": "m",
+   "box": [
+    -0.1117,
+    0.0239,
+    -0.0414,
+    -0.0689,
+    0.3027,
+    0.1002
+   ]
+  },
+  {
+   "pid": 151,
+   "name": "Extensor indicis.l",
+   "kind": "m",
+   "box": [
+    0.237,
+    0.7151,
+    -0.0066,
+    0.3177,
+    0.9209,
+    0.0739
+   ]
+  },
+  {
+   "pid": 152,
+   "name": "Extensor indicis.r",
+   "kind": "m",
+   "box": [
+    -0.3177,
+    0.7151,
+    -0.0066,
+    -0.237,
+    0.9209,
+    0.0739
+   ]
+  },
+  {
+   "pid": 153,
+   "name": "Extensor pollicis brevis.l",
+   "kind": "m",
+   "box": [
+    0.2425,
+    0.8079,
+    -0.0109,
+    0.3216,
+    0.9477,
+    0.0476
+   ]
+  },
+  {
+   "pid": 154,
+   "name": "Extensor pollicis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.3216,
+    0.8079,
+    -0.0109,
+    -0.2425,
+    0.9477,
+    0.0476
+   ]
+  },
+  {
+   "pid": 155,
+   "name": "Extensor pollicis longus.l",
+   "kind": "m",
+   "box": [
+    0.2319,
+    0.7814,
+    -0.0269,
+    0.3299,
+    0.9903,
+    0.0637
+   ]
+  },
+  {
+   "pid": 156,
+   "name": "Extensor pollicis longus.r",
+   "kind": "m",
+   "box": [
+    -0.3299,
+    0.7814,
+    -0.0269,
+    -0.2319,
+    0.9903,
+    0.0637
+   ]
+  },
+  {
+   "pid": 157,
+   "name": "External abdominal oblique muscle.l",
+   "kind": "m",
+   "box": [
+    0.0047,
+    0.8616,
+    -0.0547,
+    0.141,
+    1.2795,
+    0.1253
+   ]
+  },
+  {
+   "pid": 158,
+   "name": "External abdominal oblique muscle.r",
+   "kind": "m",
+   "box": [
+    -0.141,
+    0.8616,
+    -0.0547,
+    -0.0047,
+    1.2795,
+    0.1253
+   ]
+  },
+  {
+   "pid": 159,
+   "name": "External anal sphincter.l",
+   "kind": "m",
+   "box": [
+    0,
+    0.8002,
+    -0.068,
+    0.0121,
+    0.8218,
+    -0.0451
+   ]
+  },
+  {
+   "pid": 160,
+   "name": "External anal sphincter.r",
+   "kind": "m",
+   "box": [
+    -0.0121,
+    0.8002,
+    -0.068,
+    0,
+    0.8218,
+    -0.0451
+   ]
+  },
+  {
+   "pid": 161,
+   "name": "External intercostal muscles.l",
+   "kind": "m",
+   "box": [
+    0.0291,
+    1.0699,
+    -0.0978,
+    0.141,
+    1.4415,
+    0.0972
+   ]
+  },
+  {
+   "pid": 162,
+   "name": "External intercostal muscles.r",
+   "kind": "m",
+   "box": [
+    -0.141,
+    1.0699,
+    -0.0978,
+    -0.0291,
+    1.4415,
+    0.0972
+   ]
+  },
+  {
+   "pid": 163,
+   "name": "Femur.l",
+   "kind": "b",
+   "box": [
+    0.032,
+    0.4297,
+    -0.0593,
+    0.1488,
+    0.8844,
+    0.019
+   ]
+  },
+  {
+   "pid": 164,
+   "name": "Femur.r",
+   "kind": "b",
+   "box": [
+    -0.1488,
+    0.4297,
+    -0.0593,
+    -0.032,
+    0.8844,
+    0.019
+   ]
+  },
+  {
+   "pid": 165,
+   "name": "Fibula.l",
+   "kind": "b",
+   "box": [
+    0.0885,
+    0.055,
+    -0.06,
+    0.1249,
+    0.4177,
+    -0.0266
+   ]
+  },
+  {
+   "pid": 166,
+   "name": "Fibula.r",
+   "kind": "b",
+   "box": [
+    -0.1249,
+    0.055,
+    -0.06,
+    -0.0885,
+    0.4177,
+    -0.0266
+   ]
+  },
+  {
+   "pid": 167,
+   "name": "Fibularis brevis muscle.l",
+   "kind": "m",
+   "box": [
+    0.091,
+    0.0258,
+    -0.0656,
+    0.1194,
+    0.2947,
+    -0.0108
+   ]
+  },
+  {
+   "pid": 168,
+   "name": "Fibularis brevis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1194,
+    0.0258,
+    -0.0656,
+    -0.091,
+    0.2947,
+    -0.0108
+   ]
+  },
+  {
+   "pid": 169,
+   "name": "Fibularis longus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0763,
+    0.0288,
+    -0.0637,
+    0.1351,
+    0.4076,
+    0.026
+   ]
+  },
+  {
+   "pid": 170,
+   "name": "Fibularis longus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1351,
+    0.0288,
+    -0.0637,
+    -0.0763,
+    0.4076,
+    0.026
+   ]
+  },
+  {
+   "pid": 171,
+   "name": "Fibularis tertius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0926,
+    0.0326,
+    -0.0416,
+    0.1181,
+    0.1554,
+    0.0132
+   ]
+  },
+  {
+   "pid": 172,
+   "name": "Fibularis tertius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1181,
+    0.0326,
+    -0.0416,
+    -0.0926,
+    0.1554,
+    0.0132
+   ]
+  },
+  {
+   "pid": 173,
+   "name": "Fifth metacarpal bone.l",
+   "kind": "b",
+   "box": [
+    0.2325,
+    0.7801,
+    0.0189,
+    0.2534,
+    0.8371,
+    0.0445
+   ]
+  },
+  {
+   "pid": 174,
+   "name": "Fifth metacarpal bone.r",
+   "kind": "b",
+   "box": [
+    -0.2534,
+    0.7801,
+    0.0189,
+    -0.2325,
+    0.8371,
+    0.0445
+   ]
+  },
+  {
+   "pid": 175,
+   "name": "Fifth metatarsal bone.l",
+   "kind": "b",
+   "box": [
+    0.1009,
+    0.0099,
+    -0.0139,
+    0.138,
+    0.0411,
+    0.0597
+   ]
+  },
+  {
+   "pid": 176,
+   "name": "Fifth metatarsal bone.r",
+   "kind": "b",
+   "box": [
+    -0.138,
+    0.0099,
+    -0.0139,
+    -0.1009,
+    0.0411,
+    0.0597
+   ]
+  },
+  {
+   "pid": 177,
+   "name": "Fifth rib.l",
+   "kind": "b",
+   "box": [
+    0.0155,
+    1.2413,
+    -0.0872,
+    0.1313,
+    1.3673,
+    0.1021
+   ]
+  },
+  {
+   "pid": 178,
+   "name": "Fifth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1313,
+    1.2413,
+    -0.0872,
+    -0.0155,
+    1.3673,
+    0.1021
+   ]
+  },
+  {
+   "pid": 179,
+   "name": "First metacarpal bone.l",
+   "kind": "b",
+   "box": [
+    0.2812,
+    0.8093,
+    0.0226,
+    0.3198,
+    0.8478,
+    0.054
+   ]
+  },
+  {
+   "pid": 180,
+   "name": "First metacarpal bone.r",
+   "kind": "b",
+   "box": [
+    -0.3198,
+    0.8093,
+    0.0226,
+    -0.2812,
+    0.8478,
+    0.054
+   ]
+  },
+  {
+   "pid": 181,
+   "name": "First metatarsal bone.l",
+   "kind": "b",
+   "box": [
+    0.0603,
+    0.0147,
+    0.0207,
+    0.0822,
+    0.0596,
+    0.0844
+   ]
+  },
+  {
+   "pid": 182,
+   "name": "First metatarsal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0822,
+    0.0147,
+    0.0207,
+    -0.0603,
+    0.0596,
+    0.0844
+   ]
+  },
+  {
+   "pid": 183,
+   "name": "First rib.l",
+   "kind": "b",
+   "box": [
+    0.0163,
+    1.3871,
+    -0.0336,
+    0.0711,
+    1.4466,
+    0.0372
+   ]
+  },
+  {
+   "pid": 184,
+   "name": "First rib.r",
+   "kind": "b",
+   "box": [
+    -0.0711,
+    1.3871,
+    -0.0336,
+    -0.0163,
+    1.4466,
+    0.0372
+   ]
+  },
+  {
+   "pid": 185,
+   "name": "Flexor carpi radialis.l",
+   "kind": "m",
+   "box": [
+    0.1905,
+    0.8304,
+    -0.0311,
+    0.2811,
+    1.1162,
+    0.0362
+   ]
+  },
+  {
+   "pid": 186,
+   "name": "Flexor carpi radialis.r",
+   "kind": "m",
+   "box": [
+    -0.2811,
+    0.8304,
+    -0.0311,
+    -0.1905,
+    1.1162,
+    0.0362
+   ]
+  },
+  {
+   "pid": 187,
+   "name": "Flexor digiti minimi of foot.l",
+   "kind": "m",
+   "box": [
+    0.1055,
+    0.0089,
+    -0.0057,
+    0.1385,
+    0.0272,
+    0.0671
+   ]
+  },
+  {
+   "pid": 188,
+   "name": "Flexor digiti minimi of foot.r",
+   "kind": "m",
+   "box": [
+    -0.1385,
+    0.0089,
+    -0.0057,
+    -0.1055,
+    0.0272,
+    0.0671
+   ]
+  },
+  {
+   "pid": 189,
+   "name": "Flexor digiti minimi of hand.l",
+   "kind": "m",
+   "box": [
+    0.2334,
+    0.7802,
+    0.03,
+    0.2521,
+    0.8421,
+    0.0483
+   ]
+  },
+  {
+   "pid": 190,
+   "name": "Flexor digiti minimi of hand.r",
+   "kind": "m",
+   "box": [
+    -0.2521,
+    0.7802,
+    0.03,
+    -0.2334,
+    0.8421,
+    0.0483
+   ]
+  },
+  {
+   "pid": 191,
+   "name": "Flexor digitorum brevis.l",
+   "kind": "m",
+   "box": [
+    0.0651,
+    0.007,
+    -0.0684,
+    0.1436,
+    0.027,
+    0.1196
+   ]
+  },
+  {
+   "pid": 192,
+   "name": "Flexor digitorum brevis.r",
+   "kind": "m",
+   "box": [
+    -0.1436,
+    0.007,
+    -0.0684,
+    -0.0651,
+    0.027,
+    0.1196
+   ]
+  },
+  {
+   "pid": 193,
+   "name": "Flexor digitorum longus.l",
+   "kind": "m",
+   "box": [
+    0.0489,
+    0.0078,
+    -0.0648,
+    0.1432,
+    0.3514,
+    0.1285
+   ]
+  },
+  {
+   "pid": 194,
+   "name": "Flexor digitorum longus.r",
+   "kind": "m",
+   "box": [
+    -0.1432,
+    0.0078,
+    -0.0648,
+    -0.0489,
+    0.3514,
+    0.1285
+   ]
+  },
+  {
+   "pid": 195,
+   "name": "Flexor digitorum profundus.l",
+   "kind": "m",
+   "box": [
+    0.2104,
+    0.7115,
+    -0.0341,
+    0.3169,
+    1.0766,
+    0.0881
+   ]
+  },
+  {
+   "pid": 196,
+   "name": "Flexor digitorum profundus.r",
+   "kind": "m",
+   "box": [
+    -0.3169,
+    0.7115,
+    -0.0341,
+    -0.2104,
+    1.0766,
+    0.0881
+   ]
+  },
+  {
+   "pid": 197,
+   "name": "Flexor hallucis longus.l",
+   "kind": "m",
+   "box": [
+    0.0583,
+    0.0085,
+    -0.0674,
+    0.1148,
+    0.3257,
+    0.1176
+   ]
+  },
+  {
+   "pid": 198,
+   "name": "Flexor hallucis longus.r",
+   "kind": "m",
+   "box": [
+    -0.1148,
+    0.0085,
+    -0.0674,
+    -0.0583,
+    0.3257,
+    0.1176
+   ]
+  },
+  {
+   "pid": 199,
+   "name": "Flexor pollicis longus.l",
+   "kind": "m",
+   "box": [
+    0.2463,
+    0.7838,
+    -0.0143,
+    0.3242,
+    1.0218,
+    0.0664
+   ]
+  },
+  {
+   "pid": 200,
+   "name": "Flexor pollicis longus.r",
+   "kind": "m",
+   "box": [
+    -0.3242,
+    0.7838,
+    -0.0143,
+    -0.2463,
+    1.0218,
+    0.0664
+   ]
+  },
+  {
+   "pid": 201,
+   "name": "Fourth metacarpal bone.l",
+   "kind": "b",
+   "box": [
+    0.2492,
+    0.7731,
+    0.0147,
+    0.2623,
+    0.8352,
+    0.0418
+   ]
+  },
+  {
+   "pid": 202,
+   "name": "Fourth metacarpal bone.r",
+   "kind": "b",
+   "box": [
+    -0.2623,
+    0.7731,
+    0.0147,
+    -0.2492,
+    0.8352,
+    0.0418
+   ]
+  },
+  {
+   "pid": 203,
+   "name": "Fourth metatarsal bone.l",
+   "kind": "b",
+   "box": [
+    0.0943,
+    0.0124,
+    0.0037,
+    0.1242,
+    0.0494,
+    0.0722
+   ]
+  },
+  {
+   "pid": 204,
+   "name": "Fourth metatarsal bone.r",
+   "kind": "b",
+   "box": [
+    -0.1242,
+    0.0124,
+    0.0037,
+    -0.0943,
+    0.0494,
+    0.0722
+   ]
+  },
+  {
+   "pid": 205,
+   "name": "Fourth rib.l",
+   "kind": "b",
+   "box": [
+    0.0158,
+    1.2775,
+    -0.077,
+    0.1254,
+    1.3946,
+    0.0928
+   ]
+  },
+  {
+   "pid": 206,
+   "name": "Fourth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1254,
+    1.2775,
+    -0.077,
+    -0.0158,
+    1.3946,
+    0.0928
+   ]
+  },
+  {
+   "pid": 207,
+   "name": "Frontal bone",
+   "kind": "b",
+   "box": [
+    -0.0613,
+    1.5926,
+    0.018,
+    0.0613,
+    1.6992,
+    0.0871
+   ]
+  },
+  {
+   "pid": 208,
+   "name": "Frontalis muscle.l",
+   "kind": "m",
+   "box": [
+    0,
+    1.6045,
+    0.0426,
+    0.0585,
+    1.6743,
+    0.0894
+   ]
+  },
+  {
+   "pid": 209,
+   "name": "Frontalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0585,
+    1.6045,
+    0.0426,
+    0,
+    1.6743,
+    0.0894
+   ]
+  },
+  {
+   "pid": 210,
+   "name": "Genioglossus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0012,
+    1.4995,
+    0.0313,
+    0.0088,
+    1.5358,
+    0.0788
+   ]
+  },
+  {
+   "pid": 211,
+   "name": "Genioglossus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0088,
+    1.4995,
+    0.0313,
+    -0.0012,
+    1.5358,
+    0.0788
+   ]
+  },
+  {
+   "pid": 212,
+   "name": "Geniohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0002,
+    1.5007,
+    0.0298,
+    0.0113,
+    1.5108,
+    0.0698
+   ]
+  },
+  {
+   "pid": 213,
+   "name": "Geniohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0113,
+    1.5007,
+    0.0298,
+    -0.0002,
+    1.5108,
+    0.0698
+   ]
+  },
+  {
+   "pid": 214,
+   "name": "Gluteus maximus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0014,
+    0.7096,
+    -0.1118,
+    0.1463,
+    0.9792,
+    -0.015
+   ]
+  },
+  {
+   "pid": 215,
+   "name": "Gluteus maximus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1463,
+    0.7096,
+    -0.1118,
+    -0.0014,
+    0.9792,
+    -0.015
+   ]
+  },
+  {
+   "pid": 216,
+   "name": "Gluteus medius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0606,
+    0.8297,
+    -0.0699,
+    0.1498,
+    0.9969,
+    0.0219
+   ]
+  },
+  {
+   "pid": 217,
+   "name": "Gluteus medius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1498,
+    0.8297,
+    -0.0699,
+    -0.0606,
+    0.9969,
+    0.0219
+   ]
+  },
+  {
+   "pid": 218,
+   "name": "Gluteus minimus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0675,
+    0.8341,
+    -0.0396,
+    0.1503,
+    0.9682,
+    0.0212
+   ]
+  },
+  {
+   "pid": 219,
+   "name": "Gluteus minimus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1503,
+    0.8341,
+    -0.0396,
+    -0.0675,
+    0.9682,
+    0.0212
+   ]
+  },
+  {
+   "pid": 220,
+   "name": "Gracilis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0097,
+    0.3447,
+    -0.0482,
+    0.0624,
+    0.8371,
+    0.0424
+   ]
+  },
+  {
+   "pid": 221,
+   "name": "Gracilis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0624,
+    0.3447,
+    -0.0482,
+    -0.0097,
+    0.8371,
+    0.0424
+   ]
+  },
+  {
+   "pid": 222,
+   "name": "Hamate bone.l",
+   "kind": "b",
+   "box": [
+    0.2442,
+    0.8309,
+    0.01,
+    0.2603,
+    0.8512,
+    0.0335
+   ]
+  },
+  {
+   "pid": 223,
+   "name": "Hamate bone.r",
+   "kind": "b",
+   "box": [
+    -0.2603,
+    0.8309,
+    0.01,
+    -0.2442,
+    0.8512,
+    0.0335
+   ]
+  },
+  {
+   "pid": 224,
+   "name": "Hip bone.l",
+   "kind": "b",
+   "box": [
+    0.003,
+    0.7973,
+    -0.087,
+    0.1347,
+    1.0123,
+    0.0559
+   ]
+  },
+  {
+   "pid": 225,
+   "name": "Hip bone.r",
+   "kind": "b",
+   "box": [
+    -0.1347,
+    0.7973,
+    -0.087,
+    -0.003,
+    1.0123,
+    0.0559
+   ]
+  },
+  {
+   "pid": 226,
+   "name": "Humeral head of extensor carpi ulnaris.l",
+   "kind": "m",
+   "box": [
+    0.2261,
+    0.8415,
+    -0.0595,
+    0.2449,
+    1.1294,
+    0.0177
+   ]
+  },
+  {
+   "pid": 227,
+   "name": "Humeral head of extensor carpi ulnaris.r",
+   "kind": "m",
+   "box": [
+    -0.2449,
+    0.8415,
+    -0.0595,
+    -0.2261,
+    1.1294,
+    0.0177
+   ]
+  },
+  {
+   "pid": 228,
+   "name": "Humeral head of flexor carpi ulnaris.l",
+   "kind": "m",
+   "box": [
+    0.1837,
+    0.8315,
+    -0.0418,
+    0.2546,
+    1.107,
+    0.0363
+   ]
+  },
+  {
+   "pid": 229,
+   "name": "Humeral head of flexor carpi ulnaris.r",
+   "kind": "m",
+   "box": [
+    -0.2546,
+    0.8315,
+    -0.0418,
+    -0.1837,
+    1.107,
+    0.0363
+   ]
+  },
+  {
+   "pid": 230,
+   "name": "Humero-ulnar head of flexor digitorum superficialis.l",
+   "kind": "m",
+   "box": [
+    0.184,
+    0.7221,
+    -0.0352,
+    0.316,
+    1.1119,
+    0.0686
+   ]
+  },
+  {
+   "pid": 231,
+   "name": "Humero-ulnar head of flexor digitorum superficialis.r",
+   "kind": "m",
+   "box": [
+    -0.316,
+    0.7221,
+    -0.0352,
+    -0.184,
+    1.1119,
+    0.0686
+   ]
+  },
+  {
+   "pid": 232,
+   "name": "Humerus.l",
+   "kind": "b",
+   "box": [
+    0.1445,
+    1.0871,
+    -0.0539,
+    0.2489,
+    1.4046,
+    -0.0011
+   ]
+  },
+  {
+   "pid": 233,
+   "name": "Humerus.r",
+   "kind": "b",
+   "box": [
+    -0.2489,
+    1.0871,
+    -0.0539,
+    -0.1445,
+    1.4046,
+    -0.0011
+   ]
+  },
+  {
+   "pid": 234,
+   "name": "Hyoglossus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0051,
+    1.4985,
+    0.0335,
+    0.013,
+    1.5238,
+    0.0643
+   ]
+  },
+  {
+   "pid": 235,
+   "name": "Hyoglossus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.013,
+    1.4985,
+    0.0335,
+    -0.0051,
+    1.5238,
+    0.0643
+   ]
+  },
+  {
+   "pid": 236,
+   "name": "Hyoid bone",
+   "kind": "b",
+   "box": [
+    -0.0228,
+    1.4915,
+    0.003,
+    0.0228,
+    1.511,
+    0.039
+   ]
+  },
+  {
+   "pid": 237,
+   "name": "Iliacus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0626,
+    0.7729,
+    -0.0374,
+    0.1186,
+    1.0038,
+    0.0487
+   ]
+  },
+  {
+   "pid": 238,
+   "name": "Iliacus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1186,
+    0.7729,
+    -0.0374,
+    -0.0626,
+    1.0038,
+    0.0487
+   ]
+  },
+  {
+   "pid": 239,
+   "name": "Iliococcygeus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0001,
+    0.8234,
+    -0.0704,
+    0.0462,
+    0.8681,
+    0.0051
+   ]
+  },
+  {
+   "pid": 240,
+   "name": "Iliococcygeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0462,
+    0.8234,
+    -0.0704,
+    -0.0001,
+    0.8681,
+    0.0051
+   ]
+  },
+  {
+   "pid": 241,
+   "name": "Iliocostalis colli muscle",
+   "kind": "m",
+   "box": [
+    0.0247,
+    1.3157,
+    -0.097,
+    0.0749,
+    1.4918,
+    -0.0103
+   ]
+  },
+  {
+   "pid": 242,
+   "name": "Iliocostalis colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0749,
+    1.3157,
+    -0.097,
+    -0.0247,
+    1.4918,
+    -0.0103
+   ]
+  },
+  {
+   "pid": 243,
+   "name": "Iliocostalis lumborum muscle.l",
+   "kind": "m",
+   "box": [
+    0.0099,
+    0.8838,
+    -0.0949,
+    0.1048,
+    1.2735,
+    -0.0474
+   ]
+  },
+  {
+   "pid": 244,
+   "name": "Iliocostalis lumborum muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1048,
+    0.8838,
+    -0.0949,
+    -0.0099,
+    1.2735,
+    -0.0474
+   ]
+  },
+  {
+   "pid": 245,
+   "name": "Iliocostalis thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0388,
+    1.1236,
+    -0.1027,
+    0.0934,
+    1.4398,
+    -0.0232
+   ]
+  },
+  {
+   "pid": 246,
+   "name": "Iliocostalis thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0934,
+    1.1236,
+    -0.1027,
+    -0.0388,
+    1.4398,
+    -0.0232
+   ]
+  },
+  {
+   "pid": 247,
+   "name": "Iliotibial tract.l",
+   "kind": "m",
+   "box": [
+    0.0897,
+    0.3924,
+    -0.0535,
+    0.1612,
+    0.9977,
+    0.0281
+   ]
+  },
+  {
+   "pid": 248,
+   "name": "Iliotibial tract.r",
+   "kind": "m",
+   "box": [
+    -0.1612,
+    0.3924,
+    -0.0535,
+    -0.0897,
+    0.9977,
+    0.0281
+   ]
+  },
+  {
+   "pid": 249,
+   "name": "Inferior gemellus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0541,
+    0.8301,
+    -0.0634,
+    0.1268,
+    0.8533,
+    -0.0091
+   ]
+  },
+  {
+   "pid": 250,
+   "name": "Inferior gemellus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1268,
+    0.8301,
+    -0.0634,
+    -0.0541,
+    0.8533,
+    -0.0091
+   ]
+  },
+  {
+   "pid": 251,
+   "name": "Inferior head of lateral pterygoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0254,
+    1.5551,
+    0.0078,
+    0.0431,
+    1.5776,
+    0.0306
+   ]
+  },
+  {
+   "pid": 252,
+   "name": "Inferior head of lateral pterygoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0431,
+    1.5551,
+    0.0078,
+    -0.0254,
+    1.5776,
+    0.0306
+   ]
+  },
+  {
+   "pid": 253,
+   "name": "Inferior nasal concha bone.l",
+   "kind": "b",
+   "box": [
+    0.0044,
+    1.5521,
+    0.0408,
+    0.0149,
+    1.5746,
+    0.0754
+   ]
+  },
+  {
+   "pid": 254,
+   "name": "Inferior nasal concha bone.r",
+   "kind": "b",
+   "box": [
+    -0.0149,
+    1.5521,
+    0.0408,
+    -0.0044,
+    1.5746,
+    0.0754
+   ]
+  },
+  {
+   "pid": 255,
+   "name": "Inferior oblique muscle.l",
+   "kind": "m",
+   "box": [
+    0.0139,
+    1.5755,
+    0.0526,
+    0.0432,
+    1.5917,
+    0.0787
+   ]
+  },
+  {
+   "pid": 256,
+   "name": "Inferior oblique muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0432,
+    1.5755,
+    0.0526,
+    -0.0139,
+    1.5917,
+    0.0787
+   ]
+  },
+  {
+   "pid": 257,
+   "name": "Inferior pharyngeal constrictor.l",
+   "kind": "m",
+   "box": [
+    0.0006,
+    1.4602,
+    -0.0036,
+    0.0226,
+    1.5251,
+    0.0106
+   ]
+  },
+  {
+   "pid": 258,
+   "name": "Inferior pharyngeal constrictor.r",
+   "kind": "m",
+   "box": [
+    -0.0226,
+    1.4602,
+    -0.0036,
+    -0.0006,
+    1.5251,
+    0.0106
+   ]
+  },
+  {
+   "pid": 259,
+   "name": "Inferior rectus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0134,
+    1.5766,
+    0.0309,
+    0.0356,
+    1.5983,
+    0.0723
+   ]
+  },
+  {
+   "pid": 260,
+   "name": "Inferior rectus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0356,
+    1.5766,
+    0.0309,
+    -0.0134,
+    1.5983,
+    0.0723
+   ]
+  },
+  {
+   "pid": 261,
+   "name": "Inferior tarsus.l",
+   "kind": "m",
+   "box": [
+    0.0195,
+    1.5798,
+    0.0683,
+    0.0432,
+    1.5875,
+    0.0769
+   ]
+  },
+  {
+   "pid": 262,
+   "name": "Inferior tarsus.r",
+   "kind": "m",
+   "box": [
+    -0.0432,
+    1.5798,
+    0.0683,
+    -0.0195,
+    1.5875,
+    0.0769
+   ]
+  },
+  {
+   "pid": 263,
+   "name": "Infraspinatus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0632,
+    1.286,
+    -0.1171,
+    0.1956,
+    1.3994,
+    -0.0254
+   ]
+  },
+  {
+   "pid": 264,
+   "name": "Infraspinatus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1956,
+    1.286,
+    -0.1171,
+    -0.0632,
+    1.3994,
+    -0.0254
+   ]
+  },
+  {
+   "pid": 265,
+   "name": "Innermost intercostal muscles.l",
+   "kind": "m",
+   "box": [
+    0.0432,
+    1.084,
+    -0.0905,
+    0.1349,
+    1.4087,
+    0.0969
+   ]
+  },
+  {
+   "pid": 266,
+   "name": "Innermost intercostal muscles.r",
+   "kind": "m",
+   "box": [
+    -0.1349,
+    1.084,
+    -0.0905,
+    -0.0432,
+    1.4087,
+    0.0969
+   ]
+  },
+  {
+   "pid": 267,
+   "name": "Intermediate cuneiform bone.l",
+   "kind": "b",
+   "box": [
+    0.0739,
+    0.0467,
+    -0.0002,
+    0.0933,
+    0.0707,
+    0.0227
+   ]
+  },
+  {
+   "pid": 268,
+   "name": "Intermediate cuneiform bone.r",
+   "kind": "b",
+   "box": [
+    -0.0933,
+    0.0467,
+    -0.0002,
+    -0.0739,
+    0.0707,
+    0.0227
+   ]
+  },
+  {
+   "pid": 269,
+   "name": "Internal abdominal oblique muscle.l",
+   "kind": "m",
+   "box": [
+    0.0029,
+    0.8499,
+    -0.0532,
+    0.1271,
+    1.2409,
+    0.1221
+   ]
+  },
+  {
+   "pid": 270,
+   "name": "Internal abdominal oblique muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1271,
+    0.8499,
+    -0.0532,
+    -0.0029,
+    1.2409,
+    0.1221
+   ]
+  },
+  {
+   "pid": 271,
+   "name": "Internal intercostal muscles.l",
+   "kind": "m",
+   "box": [
+    0.0134,
+    1.078,
+    -0.0939,
+    0.1389,
+    1.4079,
+    0.1121
+   ]
+  },
+  {
+   "pid": 272,
+   "name": "Internal intercostal muscles.r",
+   "kind": "m",
+   "box": [
+    -0.1389,
+    1.078,
+    -0.0939,
+    -0.0134,
+    1.4079,
+    0.1121
+   ]
+  },
+  {
+   "pid": 273,
+   "name": "Interspinales colli muscles.l",
+   "kind": "m",
+   "box": [
+    0.0005,
+    1.4483,
+    -0.0704,
+    0.0073,
+    1.5386,
+    -0.0428
+   ]
+  },
+  {
+   "pid": 274,
+   "name": "Interspinales colli muscles.r",
+   "kind": "m",
+   "box": [
+    -0.0073,
+    1.4483,
+    -0.0704,
+    -0.0005,
+    1.5386,
+    -0.0428
+   ]
+  },
+  {
+   "pid": 275,
+   "name": "Interspinales lumborum muscles.l",
+   "kind": "m",
+   "box": [
+    -0.001,
+    0.9873,
+    -0.0817,
+    0.0077,
+    1.1475,
+    -0.057
+   ]
+  },
+  {
+   "pid": 276,
+   "name": "Interspinales lumborum muscles.r",
+   "kind": "m",
+   "box": [
+    -0.0077,
+    0.9873,
+    -0.0817,
+    0.001,
+    1.1475,
+    -0.057
+   ]
+  },
+  {
+   "pid": 277,
+   "name": "Interspinales thoracis muscles.l",
+   "kind": "m",
+   "box": [
+    0.0001,
+    1.3817,
+    -0.0987,
+    0.0072,
+    1.4266,
+    -0.0806
+   ]
+  },
+  {
+   "pid": 278,
+   "name": "Interspinales thoracis muscles.r",
+   "kind": "m",
+   "box": [
+    -0.0072,
+    1.3817,
+    -0.0987,
+    -0.0001,
+    1.4266,
+    -0.0806
+   ]
+  },
+  {
+   "pid": 279,
+   "name": "Lacrimal bone.l",
+   "kind": "b",
+   "box": [
+    0.0065,
+    1.5731,
+    0.0615,
+    0.0172,
+    1.5982,
+    0.0762
+   ]
+  },
+  {
+   "pid": 280,
+   "name": "Lacrimal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0172,
+    1.5731,
+    0.0615,
+    -0.0065,
+    1.5982,
+    0.0762
+   ]
+  },
+  {
+   "pid": 281,
+   "name": "Lateral crico-arytenoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0073,
+    1.4693,
+    -0.0009,
+    0.0117,
+    1.48,
+    0.0091
+   ]
+  },
+  {
+   "pid": 282,
+   "name": "Lateral crico-arytenoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0117,
+    1.4693,
+    -0.0009,
+    -0.0073,
+    1.48,
+    0.0091
+   ]
+  },
+  {
+   "pid": 283,
+   "name": "Lateral cuneiform bone.l",
+   "kind": "b",
+   "box": [
+    0.0812,
+    0.0402,
+    -0.0062,
+    0.1055,
+    0.067,
+    0.0203
+   ]
+  },
+  {
+   "pid": 284,
+   "name": "Lateral cuneiform bone.r",
+   "kind": "b",
+   "box": [
+    -0.1055,
+    0.0402,
+    -0.0062,
+    -0.0812,
+    0.067,
+    0.0203
+   ]
+  },
+  {
+   "pid": 285,
+   "name": "Lateral head of flexor hallucis brevis.l",
+   "kind": "m",
+   "box": [
+    0.0599,
+    0.009,
+    0.0066,
+    0.0809,
+    0.0473,
+    0.0872
+   ]
+  },
+  {
+   "pid": 286,
+   "name": "Lateral head of flexor hallucis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.0809,
+    0.009,
+    0.0066,
+    -0.0599,
+    0.0473,
+    0.0872
+   ]
+  },
+  {
+   "pid": 287,
+   "name": "Lateral head of gastrocnemius.l",
+   "kind": "m",
+   "box": [
+    0.0807,
+    0.2203,
+    -0.1064,
+    0.1347,
+    0.4894,
+    -0.0286
+   ]
+  },
+  {
+   "pid": 288,
+   "name": "Lateral head of gastrocnemius.r",
+   "kind": "m",
+   "box": [
+    -0.1347,
+    0.2203,
+    -0.1064,
+    -0.0807,
+    0.4894,
+    -0.0286
+   ]
+  },
+  {
+   "pid": 289,
+   "name": "Lateral head of triceps brachii.l",
+   "kind": "m",
+   "box": [
+    0.1801,
+    1.094,
+    -0.0844,
+    0.2363,
+    1.359,
+    -0.0333
+   ]
+  },
+  {
+   "pid": 290,
+   "name": "Lateral head of triceps brachii.r",
+   "kind": "m",
+   "box": [
+    -0.2363,
+    1.094,
+    -0.0844,
+    -0.1801,
+    1.359,
+    -0.0333
+   ]
+  },
+  {
+   "pid": 291,
+   "name": "Lateral process of nasal septal cartilage.l",
+   "kind": "b",
+   "box": [
+    0,
+    1.5538,
+    0.0821,
+    0.0132,
+    1.5867,
+    0.1157
+   ]
+  },
+  {
+   "pid": 292,
+   "name": "Lateral process of nasal septal cartilage.r",
+   "kind": "b",
+   "box": [
+    -0.0132,
+    1.5538,
+    0.0821,
+    0,
+    1.5867,
+    0.1157
+   ]
+  },
+  {
+   "pid": 293,
+   "name": "Lateral rectus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0177,
+    1.5856,
+    0.0309,
+    0.0441,
+    1.6022,
+    0.0706
+   ]
+  },
+  {
+   "pid": 294,
+   "name": "Lateral rectus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0441,
+    1.5856,
+    0.0309,
+    -0.0177,
+    1.6022,
+    0.0706
+   ]
+  },
+  {
+   "pid": 295,
+   "name": "Latissimus dorsi muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0023,
+    0.9316,
+    -0.1201,
+    0.1846,
+    1.342,
+    -0.0183
+   ]
+  },
+  {
+   "pid": 296,
+   "name": "Latissimus dorsi muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1846,
+    0.9316,
+    -0.1201,
+    0.0023,
+    1.342,
+    -0.0183
+   ]
+  },
+  {
+   "pid": 297,
+   "name": "Levator anguli oris.l",
+   "kind": "m",
+   "box": [
+    0.012,
+    1.5424,
+    0.0679,
+    0.0291,
+    1.5625,
+    0.0834
+   ]
+  },
+  {
+   "pid": 298,
+   "name": "Levator anguli oris.r",
+   "kind": "m",
+   "box": [
+    -0.0291,
+    1.5424,
+    0.0679,
+    -0.012,
+    1.5625,
+    0.0834
+   ]
+  },
+  {
+   "pid": 299,
+   "name": "Levator labii superioris.l",
+   "kind": "m",
+   "box": [
+    0.0118,
+    1.5474,
+    0.069,
+    0.0389,
+    1.5763,
+    0.0839
+   ]
+  },
+  {
+   "pid": 300,
+   "name": "Levator labii superioris.r",
+   "kind": "m",
+   "box": [
+    -0.0389,
+    1.5474,
+    0.069,
+    -0.0118,
+    1.5763,
+    0.0839
+   ]
+  },
+  {
+   "pid": 301,
+   "name": "Levator nasolabialis.l",
+   "kind": "m",
+   "box": [
+    0.0106,
+    1.5576,
+    0.0772,
+    0.0161,
+    1.5867,
+    0.0844
+   ]
+  },
+  {
+   "pid": 302,
+   "name": "Levator nasolabialis.r",
+   "kind": "m",
+   "box": [
+    -0.0161,
+    1.5576,
+    0.0772,
+    -0.0106,
+    1.5867,
+    0.0844
+   ]
+  },
+  {
+   "pid": 303,
+   "name": "Levator palpebrae superioris.l",
+   "kind": "m",
+   "box": [
+    0.0132,
+    1.5934,
+    0.0313,
+    0.0433,
+    1.6092,
+    0.0773
+   ]
+  },
+  {
+   "pid": 304,
+   "name": "Levator palpebrae superioris.r",
+   "kind": "m",
+   "box": [
+    -0.0433,
+    1.5934,
+    0.0313,
+    -0.0132,
+    1.6092,
+    0.0773
+   ]
+  },
+  {
+   "pid": 305,
+   "name": "Levator scapulae.l",
+   "kind": "m",
+   "box": [
+    0.0252,
+    1.3865,
+    -0.0954,
+    0.0867,
+    1.5392,
+    -0.0094
+   ]
+  },
+  {
+   "pid": 306,
+   "name": "Levator scapulae.r",
+   "kind": "m",
+   "box": [
+    -0.0867,
+    1.3865,
+    -0.0954,
+    -0.0252,
+    1.5392,
+    -0.0094
+   ]
+  },
+  {
+   "pid": 307,
+   "name": "Levatores breves costarum.l",
+   "kind": "m",
+   "box": [
+    0.0235,
+    1.1296,
+    -0.096,
+    0.0741,
+    1.4528,
+    -0.0246
+   ]
+  },
+  {
+   "pid": 308,
+   "name": "Levatores breves costarum.r",
+   "kind": "m",
+   "box": [
+    -0.0741,
+    1.1296,
+    -0.096,
+    -0.0235,
+    1.4528,
+    -0.0246
+   ]
+  },
+  {
+   "pid": 309,
+   "name": "Levatores longi costarum.l",
+   "kind": "m",
+   "box": [
+    0.0296,
+    1.1251,
+    -0.0978,
+    0.077,
+    1.4548,
+    -0.0253
+   ]
+  },
+  {
+   "pid": 310,
+   "name": "Levatores longi costarum.r",
+   "kind": "m",
+   "box": [
+    -0.077,
+    1.1251,
+    -0.0978,
+    -0.0296,
+    1.4548,
+    -0.0253
+   ]
+  },
+  {
+   "pid": 311,
+   "name": "Linea alba",
+   "kind": "m",
+   "box": [
+    -0.008,
+    0.8411,
+    0.0393,
+    0.01,
+    1.237,
+    0.1153
+   ]
+  },
+  {
+   "pid": 312,
+   "name": "Long head of biceps brachii.l",
+   "kind": "m",
+   "box": [
+    0.1423,
+    1.0511,
+    -0.0403,
+    0.2374,
+    1.4078,
+    0.0085
+   ]
+  },
+  {
+   "pid": 313,
+   "name": "Long head of biceps brachii.r",
+   "kind": "m",
+   "box": [
+    -0.2374,
+    1.0511,
+    -0.0403,
+    -0.1423,
+    1.4078,
+    0.0085
+   ]
+  },
+  {
+   "pid": 314,
+   "name": "Long head of biceps femoris.l",
+   "kind": "m",
+   "box": [
+    0.0501,
+    0.3946,
+    -0.0764,
+    0.1283,
+    0.8199,
+    -0.0207
+   ]
+  },
+  {
+   "pid": 315,
+   "name": "Long head of biceps femoris.r",
+   "kind": "m",
+   "box": [
+    -0.1283,
+    0.3946,
+    -0.0764,
+    -0.0501,
+    0.8199,
+    -0.0207
+   ]
+  },
+  {
+   "pid": 316,
+   "name": "Long head of triceps brachii.l",
+   "kind": "m",
+   "box": [
+    0.1318,
+    1.0933,
+    -0.0857,
+    0.2237,
+    1.3652,
+    -0.0385
+   ]
+  },
+  {
+   "pid": 317,
+   "name": "Long head of triceps brachii.r",
+   "kind": "m",
+   "box": [
+    -0.2237,
+    1.0933,
+    -0.0857,
+    -0.1318,
+    1.3652,
+    -0.0385
+   ]
+  },
+  {
+   "pid": 318,
+   "name": "Longissimus capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0253,
+    1.413,
+    -0.0673,
+    0.0606,
+    1.5696,
+    -0.0154
+   ]
+  },
+  {
+   "pid": 319,
+   "name": "Longissimus capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0606,
+    1.413,
+    -0.0673,
+    -0.0253,
+    1.5696,
+    -0.0154
+   ]
+  },
+  {
+   "pid": 320,
+   "name": "Longissimus colli muscle.l",
+   "kind": "m",
+   "box": [
+    0.0231,
+    1.33,
+    -0.0925,
+    0.0422,
+    1.5194,
+    -0.0112
+   ]
+  },
+  {
+   "pid": 321,
+   "name": "Longissimus colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0422,
+    1.33,
+    -0.0925,
+    -0.0231,
+    1.5194,
+    -0.0112
+   ]
+  },
+  {
+   "pid": 322,
+   "name": "Longissimus thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0014,
+    0.9026,
+    -0.1017,
+    0.0701,
+    1.4484,
+    -0.0281
+   ]
+  },
+  {
+   "pid": 323,
+   "name": "Longissimus thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0701,
+    0.9026,
+    -0.1017,
+    0.0014,
+    1.4484,
+    -0.0281
+   ]
+  },
+  {
+   "pid": 324,
+   "name": "Longus capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0023,
+    1.459,
+    -0.0108,
+    0.0266,
+    1.5691,
+    0.0066
+   ]
+  },
+  {
+   "pid": 325,
+   "name": "Longus capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0266,
+    1.459,
+    -0.0108,
+    -0.0023,
+    1.5691,
+    0.0066
+   ]
+  },
+  {
+   "pid": 326,
+   "name": "Longus colli muscle.l",
+   "kind": "m",
+   "box": [
+    0.0012,
+    1.3874,
+    -0.0292,
+    0.0261,
+    1.5449,
+    0.0047
+   ]
+  },
+  {
+   "pid": 327,
+   "name": "Longus colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0261,
+    1.3874,
+    -0.0292,
+    -0.0012,
+    1.5449,
+    0.0047
+   ]
+  },
+  {
+   "pid": 328,
+   "name": "Lower canine.l",
+   "kind": "b",
+   "box": [
+    0.009,
+    1.5016,
+    0.0687,
+    0.0167,
+    1.5279,
+    0.0839
+   ]
+  },
+  {
+   "pid": 329,
+   "name": "Lower canine.r",
+   "kind": "b",
+   "box": [
+    -0.0167,
+    1.5016,
+    0.0687,
+    -0.009,
+    1.5279,
+    0.0839
+   ]
+  },
+  {
+   "pid": 330,
+   "name": "Lower first molar tooth.l",
+   "kind": "b",
+   "box": [
+    0.0168,
+    1.5134,
+    0.0499,
+    0.0289,
+    1.5327,
+    0.0647
+   ]
+  },
+  {
+   "pid": 331,
+   "name": "Lower first molar tooth.r",
+   "kind": "b",
+   "box": [
+    -0.0289,
+    1.5134,
+    0.0499,
+    -0.0168,
+    1.5327,
+    0.0647
+   ]
+  },
+  {
+   "pid": 332,
+   "name": "Lower first premolar.l",
+   "kind": "b",
+   "box": [
+    0.013,
+    1.5065,
+    0.0639,
+    0.0208,
+    1.5285,
+    0.0777
+   ]
+  },
+  {
+   "pid": 333,
+   "name": "Lower first premolar.r",
+   "kind": "b",
+   "box": [
+    -0.0208,
+    1.5065,
+    0.0639,
+    -0.013,
+    1.5285,
+    0.0777
+   ]
+  },
+  {
+   "pid": 334,
+   "name": "Lower lateral incisor.l",
+   "kind": "b",
+   "box": [
+    0.0042,
+    1.5029,
+    0.0713,
+    0.0119,
+    1.5275,
+    0.0878
+   ]
+  },
+  {
+   "pid": 335,
+   "name": "Lower lateral incisor.r",
+   "kind": "b",
+   "box": [
+    -0.0119,
+    1.5029,
+    0.0713,
+    -0.0042,
+    1.5275,
+    0.0878
+   ]
+  },
+  {
+   "pid": 336,
+   "name": "Lower medial incisor.r",
+   "kind": "b",
+   "box": [
+    -0.0063,
+    1.5027,
+    0.0706,
+    -0.0002,
+    1.5274,
+    0.0885
+   ]
+  },
+  {
+   "pid": 337,
+   "name": "Lower medial incisor.l",
+   "kind": "b",
+   "box": [
+    0.0002,
+    1.5027,
+    0.0706,
+    0.0063,
+    1.5274,
+    0.0885
+   ]
+  },
+  {
+   "pid": 338,
+   "name": "Lower second molar tooth.l",
+   "kind": "b",
+   "box": [
+    0.0203,
+    1.5185,
+    0.0376,
+    0.0321,
+    1.5368,
+    0.0538
+   ]
+  },
+  {
+   "pid": 339,
+   "name": "Lower second molar tooth.r",
+   "kind": "b",
+   "box": [
+    -0.0321,
+    1.5185,
+    0.0376,
+    -0.0203,
+    1.5368,
+    0.0538
+   ]
+  },
+  {
+   "pid": 340,
+   "name": "Lower second premolar.l",
+   "kind": "b",
+   "box": [
+    0.0159,
+    1.507,
+    0.058,
+    0.0239,
+    1.5298,
+    0.0711
+   ]
+  },
+  {
+   "pid": 341,
+   "name": "Lower second premolar.r",
+   "kind": "b",
+   "box": [
+    -0.0239,
+    1.507,
+    0.058,
+    -0.0159,
+    1.5298,
+    0.0711
+   ]
+  },
+  {
+   "pid": 342,
+   "name": "Lumbrical muscles of foot.l",
+   "kind": "m",
+   "box": [
+    0.0728,
+    0.013,
+    -0.0055,
+    0.0885,
+    0.0332,
+    0.0883
+   ]
+  },
+  {
+   "pid": 343,
+   "name": "Lumbrical muscles of foot.r",
+   "kind": "m",
+   "box": [
+    -0.0885,
+    0.013,
+    -0.0055,
+    -0.0728,
+    0.0332,
+    0.0883
+   ]
+  },
+  {
+   "pid": 344,
+   "name": "Lumbrical muscles of hand.l",
+   "kind": "m",
+   "box": [
+    0.2316,
+    0.7317,
+    0.0258,
+    0.3073,
+    0.8241,
+    0.0581
+   ]
+  },
+  {
+   "pid": 345,
+   "name": "Lumbrical muscles of hand.r",
+   "kind": "m",
+   "box": [
+    -0.3073,
+    0.7317,
+    0.0258,
+    -0.2316,
+    0.8241,
+    0.0581
+   ]
+  },
+  {
+   "pid": 346,
+   "name": "Lunate bone.l",
+   "kind": "b",
+   "box": [
+    0.2439,
+    0.8476,
+    0.0092,
+    0.2612,
+    0.8608,
+    0.0264
+   ]
+  },
+  {
+   "pid": 347,
+   "name": "Lunate bone.r",
+   "kind": "b",
+   "box": [
+    -0.2612,
+    0.8476,
+    0.0092,
+    -0.2439,
+    0.8608,
+    0.0264
+   ]
+  },
+  {
+   "pid": 348,
+   "name": "Major alar cartilage.l",
+   "kind": "b",
+   "box": [
+    0.0001,
+    1.5481,
+    0.087,
+    0.0148,
+    1.5623,
+    0.1144
+   ]
+  },
+  {
+   "pid": 349,
+   "name": "Major alar cartilage.r",
+   "kind": "b",
+   "box": [
+    -0.0148,
+    1.5481,
+    0.087,
+    -0.0001,
+    1.5623,
+    0.1144
+   ]
+  },
+  {
+   "pid": 350,
+   "name": "Mandible",
+   "kind": "b",
+   "box": [
+    -0.0517,
+    1.4963,
+    0.0018,
+    0.0517,
+    1.5786,
+    0.0838
+   ]
+  },
+  {
+   "pid": 351,
+   "name": "Manubrium of sternum",
+   "kind": "b",
+   "box": [
+    -0.0286,
+    1.3498,
+    0.0315,
+    0.0282,
+    1.4041,
+    0.0839
+   ]
+  },
+  {
+   "pid": 352,
+   "name": "Maxilla.l",
+   "kind": "b",
+   "box": [
+    -0.0002,
+    1.5374,
+    0.0401,
+    0.0461,
+    1.6054,
+    0.0939
+   ]
+  },
+  {
+   "pid": 353,
+   "name": "Maxilla.r",
+   "kind": "b",
+   "box": [
+    -0.0461,
+    1.5374,
+    0.0401,
+    0.0002,
+    1.6054,
+    0.0939
+   ]
+  },
+  {
+   "pid": 354,
+   "name": "Medial cuneiform bone.l",
+   "kind": "b",
+   "box": [
+    0.0581,
+    0.0355,
+    -0.0009,
+    0.0832,
+    0.0677,
+    0.032
+   ]
+  },
+  {
+   "pid": 355,
+   "name": "Medial cuneiform bone.r",
+   "kind": "b",
+   "box": [
+    -0.0832,
+    0.0355,
+    -0.0009,
+    -0.0581,
+    0.0677,
+    0.032
+   ]
+  },
+  {
+   "pid": 356,
+   "name": "Medial head of flexor hallucis brevis.l",
+   "kind": "m",
+   "box": [
+    0.0592,
+    0.0108,
+    0.0042,
+    0.0718,
+    0.0505,
+    0.087
+   ]
+  },
+  {
+   "pid": 357,
+   "name": "Medial head of flexor hallucis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.0718,
+    0.0108,
+    0.0042,
+    -0.0592,
+    0.0505,
+    0.087
+   ]
+  },
+  {
+   "pid": 358,
+   "name": "Medial head of gastrocnemius.l",
+   "kind": "m",
+   "box": [
+    0.0346,
+    0.2065,
+    -0.104,
+    0.0859,
+    0.506,
+    -0.0183
+   ]
+  },
+  {
+   "pid": 359,
+   "name": "Medial head of gastrocnemius.r",
+   "kind": "m",
+   "box": [
+    -0.0859,
+    0.2065,
+    -0.104,
+    -0.0346,
+    0.506,
+    -0.0183
+   ]
+  },
+  {
+   "pid": 360,
+   "name": "Medial head of triceps brachii.l",
+   "kind": "m",
+   "box": [
+    0.1724,
+    1.0871,
+    -0.0574,
+    0.2345,
+    1.3214,
+    -0.0306
+   ]
+  },
+  {
+   "pid": 361,
+   "name": "Medial head of triceps brachii.r",
+   "kind": "m",
+   "box": [
+    -0.2345,
+    1.0871,
+    -0.0574,
+    -0.1724,
+    1.3214,
+    -0.0306
+   ]
+  },
+  {
+   "pid": 362,
+   "name": "Medial pterygoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0145,
+    1.5268,
+    0.0112,
+    0.037,
+    1.5761,
+    0.0419
+   ]
+  },
+  {
+   "pid": 363,
+   "name": "Medial pterygoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.037,
+    1.5268,
+    0.0112,
+    -0.0145,
+    1.5761,
+    0.0419
+   ]
+  },
+  {
+   "pid": 364,
+   "name": "Medial rectus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0125,
+    1.5849,
+    0.0328,
+    0.0225,
+    1.6016,
+    0.0732
+   ]
+  },
+  {
+   "pid": 365,
+   "name": "Medial rectus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0225,
+    1.5849,
+    0.0328,
+    -0.0125,
+    1.6016,
+    0.0732
+   ]
+  },
+  {
+   "pid": 366,
+   "name": "Mentalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0008,
+    1.4981,
+    0.0753,
+    0.0145,
+    1.5129,
+    0.0824
+   ]
+  },
+  {
+   "pid": 367,
+   "name": "Mentalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0145,
+    1.4981,
+    0.0753,
+    -0.0008,
+    1.5129,
+    0.0824
+   ]
+  },
+  {
+   "pid": 368,
+   "name": "Middle cells of ethmoid bone.l",
+   "kind": "b",
+   "box": [
+    0.005,
+    1.5806,
+    0.0471,
+    0.0146,
+    1.5947,
+    0.0561
+   ]
+  },
+  {
+   "pid": 369,
+   "name": "Middle cells of ethmoid bone.r",
+   "kind": "b",
+   "box": [
+    -0.0146,
+    1.5806,
+    0.0471,
+    -0.005,
+    1.5947,
+    0.0561
+   ]
+  },
+  {
+   "pid": 370,
+   "name": "Middle phalanx of fifth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1368,
+    0.0096,
+    0.0798,
+    0.1454,
+    0.0162,
+    0.0876
+   ]
+  },
+  {
+   "pid": 371,
+   "name": "Middle phalanx of fifth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1454,
+    0.0096,
+    0.0798,
+    -0.1368,
+    0.0162,
+    0.0876
+   ]
+  },
+  {
+   "pid": 372,
+   "name": "Middle phalanx of fifth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2261,
+    0.7342,
+    0.0549,
+    0.2381,
+    0.7546,
+    0.0722
+   ]
+  },
+  {
+   "pid": 373,
+   "name": "Middle phalanx of fifth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2381,
+    0.7342,
+    0.0549,
+    -0.2261,
+    0.7546,
+    0.0722
+   ]
+  },
+  {
+   "pid": 374,
+   "name": "Middle phalanx of fourth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1243,
+    0.0098,
+    0.0923,
+    0.1355,
+    0.0182,
+    0.1063
+   ]
+  },
+  {
+   "pid": 375,
+   "name": "Middle phalanx of fourth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1355,
+    0.0098,
+    0.0923,
+    -0.1243,
+    0.0182,
+    0.1063
+   ]
+  },
+  {
+   "pid": 376,
+   "name": "Middle phalanx of fourth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2505,
+    0.7158,
+    0.0567,
+    0.2631,
+    0.7407,
+    0.0817
+   ]
+  },
+  {
+   "pid": 377,
+   "name": "Middle phalanx of fourth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2631,
+    0.7158,
+    0.0567,
+    -0.2505,
+    0.7407,
+    0.0817
+   ]
+  },
+  {
+   "pid": 378,
+   "name": "Middle phalanx of second finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.0948,
+    0.0118,
+    0.1089,
+    0.1072,
+    0.0209,
+    0.1266
+   ]
+  },
+  {
+   "pid": 379,
+   "name": "Middle phalanx of second finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1072,
+    0.0118,
+    0.1089,
+    -0.0948,
+    0.0209,
+    0.1266
+   ]
+  },
+  {
+   "pid": 380,
+   "name": "Middle phalanx of second finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.304,
+    0.7171,
+    0.0512,
+    0.3192,
+    0.7384,
+    0.0728
+   ]
+  },
+  {
+   "pid": 381,
+   "name": "Middle phalanx of second finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.3192,
+    0.7171,
+    0.0512,
+    -0.304,
+    0.7384,
+    0.0728
+   ]
+  },
+  {
+   "pid": 382,
+   "name": "Middle phalanx of third finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1105,
+    0.011,
+    0.1034,
+    0.1217,
+    0.0193,
+    0.1208
+   ]
+  },
+  {
+   "pid": 383,
+   "name": "Middle phalanx of third finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1217,
+    0.011,
+    0.1034,
+    -0.1105,
+    0.0193,
+    0.1208
+   ]
+  },
+  {
+   "pid": 384,
+   "name": "Middle phalanx of third finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2753,
+    0.7083,
+    0.058,
+    0.2895,
+    0.7345,
+    0.0818
+   ]
+  },
+  {
+   "pid": 385,
+   "name": "Middle phalanx of third finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2895,
+    0.7083,
+    0.058,
+    -0.2753,
+    0.7345,
+    0.0818
+   ]
+  },
+  {
+   "pid": 386,
+   "name": "Middle pharyngeal constrictor.l",
+   "kind": "m",
+   "box": [
+    0.0005,
+    1.4994,
+    0.0021,
+    0.0192,
+    1.5453,
+    0.0337
+   ]
+  },
+  {
+   "pid": 387,
+   "name": "Middle pharyngeal constrictor.r",
+   "kind": "m",
+   "box": [
+    -0.0192,
+    1.4994,
+    0.0021,
+    -0.0005,
+    1.5453,
+    0.0337
+   ]
+  },
+  {
+   "pid": 388,
+   "name": "Multifidus colli muscle.l",
+   "kind": "m",
+   "box": [
+    0.0024,
+    1.4408,
+    -0.0465,
+    0.0263,
+    1.5387,
+    -0.0241
+   ]
+  },
+  {
+   "pid": 389,
+   "name": "Multifidus colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0263,
+    1.4408,
+    -0.0465,
+    -0.0024,
+    1.5387,
+    -0.0241
+   ]
+  },
+  {
+   "pid": 390,
+   "name": "Multifidus lumborum muscle.l",
+   "kind": "m",
+   "box": [
+    0.0034,
+    0.9928,
+    -0.0678,
+    0.0461,
+    1.1542,
+    -0.0283
+   ]
+  },
+  {
+   "pid": 391,
+   "name": "Multifidus lumborum muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0461,
+    0.9928,
+    -0.0678,
+    -0.0034,
+    1.1542,
+    -0.0283
+   ]
+  },
+  {
+   "pid": 392,
+   "name": "Multifidus thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0022,
+    1.1447,
+    -0.0942,
+    0.0284,
+    1.4521,
+    -0.0421
+   ]
+  },
+  {
+   "pid": 393,
+   "name": "Multifidus thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0284,
+    1.1447,
+    -0.0942,
+    -0.0022,
+    1.4521,
+    -0.0421
+   ]
+  },
+  {
+   "pid": 394,
+   "name": "Mylohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0,
+    1.4982,
+    0.0347,
+    0.0269,
+    1.526,
+    0.0723
+   ]
+  },
+  {
+   "pid": 395,
+   "name": "Mylohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0269,
+    1.4982,
+    0.0347,
+    0,
+    1.526,
+    0.0723
+   ]
+  },
+  {
+   "pid": 396,
+   "name": "Nasal bone.l",
+   "kind": "b",
+   "box": [
+    0,
+    1.5737,
+    0.0793,
+    0.0084,
+    1.6051,
+    0.1003
+   ]
+  },
+  {
+   "pid": 397,
+   "name": "Nasal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0084,
+    1.5737,
+    0.0793,
+    0,
+    1.6051,
+    0.1003
+   ]
+  },
+  {
+   "pid": 398,
+   "name": "Nasal septal cartilage",
+   "kind": "b",
+   "box": [
+    -0.0025,
+    1.5511,
+    0.0735,
+    0.0024,
+    1.5855,
+    0.1158
+   ]
+  },
+  {
+   "pid": 399,
+   "name": "Nasalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0015,
+    1.5631,
+    0.0783,
+    0.0148,
+    1.6033,
+    0.1001
+   ]
+  },
+  {
+   "pid": 400,
+   "name": "Nasalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0148,
+    1.5631,
+    0.0783,
+    -0.0015,
+    1.6033,
+    0.1001
+   ]
+  },
+  {
+   "pid": 401,
+   "name": "Navicular bone.l",
+   "kind": "b",
+   "box": [
+    0.0527,
+    0.0485,
+    -0.0151,
+    0.0935,
+    0.076,
+    0.0088
+   ]
+  },
+  {
+   "pid": 402,
+   "name": "Navicular bone.r",
+   "kind": "b",
+   "box": [
+    -0.0935,
+    0.0485,
+    -0.0151,
+    -0.0527,
+    0.076,
+    0.0088
+   ]
+  },
+  {
+   "pid": 403,
+   "name": "Ninth rib.l",
+   "kind": "b",
+   "box": [
+    0.0182,
+    1.1038,
+    -0.0933,
+    0.1334,
+    1.2589,
+    0.0391
+   ]
+  },
+  {
+   "pid": 404,
+   "name": "Ninth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1334,
+    1.1038,
+    -0.0933,
+    -0.0182,
+    1.2589,
+    0.0391
+   ]
+  },
+  {
+   "pid": 405,
+   "name": "Oblique head of adductor hallucis.l",
+   "kind": "m",
+   "box": [
+    0.0766,
+    0.0145,
+    0.0014,
+    0.1045,
+    0.0443,
+    0.0676
+   ]
+  },
+  {
+   "pid": 406,
+   "name": "Oblique head of adductor hallucis.r",
+   "kind": "m",
+   "box": [
+    -0.1045,
+    0.0145,
+    0.0014,
+    -0.0766,
+    0.0443,
+    0.0676
+   ]
+  },
+  {
+   "pid": 407,
+   "name": "Oblique head of adductor pollicis.l",
+   "kind": "m",
+   "box": [
+    0.265,
+    0.8088,
+    0.0223,
+    0.3089,
+    0.8398,
+    0.0469
+   ]
+  },
+  {
+   "pid": 408,
+   "name": "Oblique head of adductor pollicis.r",
+   "kind": "m",
+   "box": [
+    -0.3089,
+    0.8088,
+    0.0223,
+    -0.265,
+    0.8398,
+    0.0469
+   ]
+  },
+  {
+   "pid": 409,
+   "name": "Obliquus inferior capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0029,
+    1.5103,
+    -0.0517,
+    0.0416,
+    1.5418,
+    -0.014
+   ]
+  },
+  {
+   "pid": 410,
+   "name": "Obliquus inferior capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0416,
+    1.5103,
+    -0.0517,
+    -0.0029,
+    1.5418,
+    -0.014
+   ]
+  },
+  {
+   "pid": 411,
+   "name": "Obliquus superior capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0285,
+    1.5412,
+    -0.0655,
+    0.0428,
+    1.5642,
+    -0.0159
+   ]
+  },
+  {
+   "pid": 412,
+   "name": "Obliquus superior capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0428,
+    1.5412,
+    -0.0655,
+    -0.0285,
+    1.5642,
+    -0.0159
+   ]
+  },
+  {
+   "pid": 413,
+   "name": "Obturator externus.l",
+   "kind": "m",
+   "box": [
+    0.0241,
+    0.8155,
+    -0.0317,
+    0.1237,
+    0.8464,
+    0.0265
+   ]
+  },
+  {
+   "pid": 414,
+   "name": "Obturator externus.r",
+   "kind": "m",
+   "box": [
+    -0.1237,
+    0.8155,
+    -0.0317,
+    -0.0241,
+    0.8464,
+    0.0265
+   ]
+  },
+  {
+   "pid": 415,
+   "name": "Obturator internus.l",
+   "kind": "m",
+   "box": [
+    0.021,
+    0.8185,
+    -0.0579,
+    0.1186,
+    0.8782,
+    0.0237
+   ]
+  },
+  {
+   "pid": 416,
+   "name": "Obturator internus.r",
+   "kind": "m",
+   "box": [
+    -0.1186,
+    0.8185,
+    -0.0579,
+    -0.021,
+    0.8782,
+    0.0237
+   ]
+  },
+  {
+   "pid": 417,
+   "name": "Occipital bone",
+   "kind": "b",
+   "box": [
+    -0.0597,
+    1.5508,
+    -0.1035,
+    0.0597,
+    1.6554,
+    0.0124
+   ]
+  },
+  {
+   "pid": 418,
+   "name": "Occipitalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0149,
+    1.585,
+    -0.1047,
+    0.0614,
+    1.6181,
+    -0.0583
+   ]
+  },
+  {
+   "pid": 419,
+   "name": "Occipitalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0614,
+    1.585,
+    -0.1047,
+    -0.0149,
+    1.6181,
+    -0.0583
+   ]
+  },
+  {
+   "pid": 420,
+   "name": "Omohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0124,
+    1.3914,
+    -0.0599,
+    0.1032,
+    1.498,
+    0.0337
+   ]
+  },
+  {
+   "pid": 421,
+   "name": "Omohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1031,
+    1.3914,
+    -0.0599,
+    -0.0124,
+    1.498,
+    0.0337
+   ]
+  },
+  {
+   "pid": 422,
+   "name": "Opponens digiti minimi muscle of hand.l",
+   "kind": "m",
+   "box": [
+    0.2351,
+    0.793,
+    0.0269,
+    0.2535,
+    0.8405,
+    0.0423
+   ]
+  },
+  {
+   "pid": 423,
+   "name": "Opponens digiti minimi muscle of hand.r",
+   "kind": "m",
+   "box": [
+    -0.2535,
+    0.793,
+    0.0269,
+    -0.2351,
+    0.8405,
+    0.0423
+   ]
+  },
+  {
+   "pid": 424,
+   "name": "Opponens pollicis muscle.l",
+   "kind": "m",
+   "box": [
+    0.2646,
+    0.8158,
+    0.0251,
+    0.3109,
+    0.8443,
+    0.0533
+   ]
+  },
+  {
+   "pid": 425,
+   "name": "Opponens pollicis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.3109,
+    0.8158,
+    0.0251,
+    -0.2646,
+    0.8443,
+    0.0533
+   ]
+  },
+  {
+   "pid": 426,
+   "name": "Orbicularis oris muscle.l",
+   "kind": "m",
+   "box": [
+    0,
+    1.5085,
+    0.0677,
+    0.032,
+    1.5541,
+    0.0951
+   ]
+  },
+  {
+   "pid": 427,
+   "name": "Orbicularis oris muscle.r",
+   "kind": "m",
+   "box": [
+    -0.032,
+    1.5085,
+    0.0677,
+    0,
+    1.5541,
+    0.0951
+   ]
+  },
+  {
+   "pid": 428,
+   "name": "Palatine bone.l",
+   "kind": "b",
+   "box": [
+    0.0008,
+    1.5439,
+    0.0248,
+    0.027,
+    1.5841,
+    0.0599
+   ]
+  },
+  {
+   "pid": 429,
+   "name": "Palatine bone.r",
+   "kind": "b",
+   "box": [
+    -0.027,
+    1.5439,
+    0.0248,
+    -0.0008,
+    1.5841,
+    0.0599
+   ]
+  },
+  {
+   "pid": 430,
+   "name": "Palatopharyngeus muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0007,
+    1.463,
+    -0.0002,
+    0.0198,
+    1.5511,
+    0.0151
+   ]
+  },
+  {
+   "pid": 431,
+   "name": "Palatopharyngeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0198,
+    1.463,
+    -0.0002,
+    0.0007,
+    1.5511,
+    0.0151
+   ]
+  },
+  {
+   "pid": 432,
+   "name": "Palmar interossei muscles.l",
+   "kind": "m",
+   "box": [
+    0.2419,
+    0.7781,
+    0.0283,
+    0.2476,
+    0.8163,
+    0.0464
+   ]
+  },
+  {
+   "pid": 433,
+   "name": "Palmar interossei muscles.r",
+   "kind": "m",
+   "box": [
+    -0.2476,
+    0.7781,
+    0.0283,
+    -0.2419,
+    0.8163,
+    0.0464
+   ]
+  },
+  {
+   "pid": 434,
+   "name": "Palmaris longus muscle.l",
+   "kind": "m",
+   "box": [
+    0.1851,
+    0.7813,
+    -0.0306,
+    0.2999,
+    1.1125,
+    0.0495
+   ]
+  },
+  {
+   "pid": 435,
+   "name": "Palmaris longus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2999,
+    0.7813,
+    -0.0306,
+    -0.1851,
+    1.1125,
+    0.0495
+   ]
+  },
+  {
+   "pid": 436,
+   "name": "Parietal bone.l",
+   "kind": "b",
+   "box": [
+    -0.007,
+    1.5897,
+    -0.1005,
+    0.0745,
+    1.7053,
+    0.0428
+   ]
+  },
+  {
+   "pid": 437,
+   "name": "Parietal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0744,
+    1.5899,
+    -0.1002,
+    0.0055,
+    1.7054,
+    0.0391
+   ]
+  },
+  {
+   "pid": 438,
+   "name": "Patella.l",
+   "kind": "b",
+   "box": [
+    0.0629,
+    0.4238,
+    -0.0041,
+    0.106,
+    0.4647,
+    0.0187
+   ]
+  },
+  {
+   "pid": 439,
+   "name": "Pectineus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0159,
+    0.7332,
+    -0.0044,
+    0.0986,
+    0.8644,
+    0.0558
+   ]
+  },
+  {
+   "pid": 440,
+   "name": "Pectineus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0986,
+    0.7332,
+    -0.0044,
+    -0.0159,
+    0.8644,
+    0.0558
+   ]
+  },
+  {
+   "pid": 441,
+   "name": "Pectoralis minor muscle.l",
+   "kind": "m",
+   "box": [
+    0.0767,
+    1.2613,
+    -0.0187,
+    0.1354,
+    1.4002,
+    0.0763
+   ]
+  },
+  {
+   "pid": 442,
+   "name": "Pectoralis minor muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1354,
+    1.2613,
+    -0.0187,
+    -0.0767,
+    1.4002,
+    0.0763
+   ]
+  },
+  {
+   "pid": 443,
+   "name": "Piriformis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0239,
+    0.8562,
+    -0.074,
+    0.1337,
+    0.9189,
+    -0.0148
+   ]
+  },
+  {
+   "pid": 444,
+   "name": "Piriformis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1337,
+    0.8562,
+    -0.074,
+    -0.0239,
+    0.9189,
+    -0.0148
+   ]
+  },
+  {
+   "pid": 445,
+   "name": "Pisiform bone.l",
+   "kind": "b",
+   "box": [
+    0.2394,
+    0.8397,
+    0.0265,
+    0.2481,
+    0.852,
+    0.0373
+   ]
+  },
+  {
+   "pid": 446,
+   "name": "Pisiform bone.r",
+   "kind": "b",
+   "box": [
+    -0.2481,
+    0.8397,
+    0.0265,
+    -0.2394,
+    0.852,
+    0.0373
+   ]
+  },
+  {
+   "pid": 447,
+   "name": "Plantar interossei muscles.l",
+   "kind": "m",
+   "box": [
+    0.0937,
+    0.0156,
+    0.0128,
+    0.1365,
+    0.0418,
+    0.0841
+   ]
+  },
+  {
+   "pid": 448,
+   "name": "Plantar interossei muscles.r",
+   "kind": "m",
+   "box": [
+    -0.1365,
+    0.0156,
+    0.0128,
+    -0.0937,
+    0.0418,
+    0.0841
+   ]
+  },
+  {
+   "pid": 449,
+   "name": "Plantaris muscle.l",
+   "kind": "m",
+   "box": [
+    0.0495,
+    0.0281,
+    -0.0853,
+    0.1046,
+    0.5104,
+    -0.0056
+   ]
+  },
+  {
+   "pid": 450,
+   "name": "Plantaris muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1046,
+    0.0281,
+    -0.0853,
+    -0.0495,
+    0.5104,
+    -0.0056
+   ]
+  },
+  {
+   "pid": 451,
+   "name": "Popliteus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0579,
+    0.3401,
+    -0.0627,
+    0.117,
+    0.4653,
+    -0.0265
+   ]
+  },
+  {
+   "pid": 452,
+   "name": "Popliteus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.117,
+    0.3401,
+    -0.0627,
+    -0.0579,
+    0.4653,
+    -0.0265
+   ]
+  },
+  {
+   "pid": 453,
+   "name": "Posterior cells of ethmoid bone.l",
+   "kind": "b",
+   "box": [
+    0.0042,
+    1.5815,
+    0.0393,
+    0.014,
+    1.5947,
+    0.0481
+   ]
+  },
+  {
+   "pid": 454,
+   "name": "Posterior cells of ethmoid bone.r",
+   "kind": "b",
+   "box": [
+    -0.014,
+    1.5815,
+    0.0393,
+    -0.0042,
+    1.5947,
+    0.0481
+   ]
+  },
+  {
+   "pid": 455,
+   "name": "Posterior crico-arytenoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0023,
+    1.4653,
+    -0.0055,
+    0.0113,
+    1.4796,
+    0.0002
+   ]
+  },
+  {
+   "pid": 456,
+   "name": "Posterior crico-arytenoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0113,
+    1.4653,
+    -0.0055,
+    -0.0023,
+    1.4796,
+    0.0002
+   ]
+  },
+  {
+   "pid": 457,
+   "name": "Procerus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0001,
+    1.5938,
+    0.0834,
+    0.0231,
+    1.6306,
+    0.0895
+   ]
+  },
+  {
+   "pid": 458,
+   "name": "Procerus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0231,
+    1.5938,
+    0.0834,
+    -0.0001,
+    1.6306,
+    0.0895
+   ]
+  },
+  {
+   "pid": 459,
+   "name": "Pronator quadratus.l",
+   "kind": "m",
+   "box": [
+    0.2349,
+    0.8714,
+    0.0007,
+    0.2805,
+    0.9232,
+    0.0254
+   ]
+  },
+  {
+   "pid": 460,
+   "name": "Pronator quadratus.r",
+   "kind": "m",
+   "box": [
+    -0.2805,
+    0.8714,
+    0.0007,
+    -0.2349,
+    0.9232,
+    0.0254
+   ]
+  },
+  {
+   "pid": 461,
+   "name": "Proximal phalanx of fifth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1263,
+    0.0097,
+    0.055,
+    0.1446,
+    0.0201,
+    0.0818
+   ]
+  },
+  {
+   "pid": 462,
+   "name": "Psoas major.l",
+   "kind": "m",
+   "box": [
+    0.0076,
+    0.7755,
+    -0.0408,
+    0.1079,
+    1.1557,
+    0.0371
+   ]
+  },
+  {
+   "pid": 463,
+   "name": "Psoas major.r",
+   "kind": "m",
+   "box": [
+    -0.1079,
+    0.7755,
+    -0.0408,
+    -0.0076,
+    1.1557,
+    0.0371
+   ]
+  },
+  {
+   "pid": 464,
+   "name": "Pubo-analis muscle.l",
+   "kind": "m",
+   "box": [
+    0,
+    0.8101,
+    -0.0635,
+    0.0303,
+    0.8403,
+    0.0203
+   ]
+  },
+  {
+   "pid": 465,
+   "name": "Pubo-analis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0303,
+    0.8101,
+    -0.0635,
+    0,
+    0.8403,
+    0.0203
+   ]
+  },
+  {
+   "pid": 466,
+   "name": "Pubococcygeus muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0001,
+    0.8145,
+    -0.0753,
+    0.0331,
+    0.8629,
+    0.0182
+   ]
+  },
+  {
+   "pid": 467,
+   "name": "Pubococcygeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0331,
+    0.8145,
+    -0.0753,
+    0.0001,
+    0.8629,
+    0.0182
+   ]
+  },
+  {
+   "pid": 468,
+   "name": "Pyramidalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0032,
+    0.8503,
+    0.0478,
+    0.031,
+    0.922,
+    0.0748
+   ]
+  },
+  {
+   "pid": 469,
+   "name": "Pyramidalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.031,
+    0.8503,
+    0.0478,
+    -0.0032,
+    0.922,
+    0.0748
+   ]
+  },
+  {
+   "pid": 470,
+   "name": "Quadratus femoris muscle.l",
+   "kind": "m",
+   "box": [
+    0.0539,
+    0.793,
+    -0.0398,
+    0.1217,
+    0.8388,
+    -0.0239
+   ]
+  },
+  {
+   "pid": 471,
+   "name": "Quadratus femoris muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1217,
+    0.793,
+    -0.0398,
+    -0.0539,
+    0.8388,
+    -0.0239
+   ]
+  },
+  {
+   "pid": 472,
+   "name": "Quadratus lumborum muscle.l",
+   "kind": "m",
+   "box": [
+    0.0175,
+    0.9404,
+    -0.0739,
+    0.069,
+    1.1467,
+    -0.0285
+   ]
+  },
+  {
+   "pid": 473,
+   "name": "Quadratus lumborum muscle.r",
+   "kind": "m",
+   "box": [
+    -0.069,
+    0.9404,
+    -0.0739,
+    -0.0175,
+    1.1467,
+    -0.0285
+   ]
+  },
+  {
+   "pid": 474,
+   "name": "Quadratus plantae muscle.l",
+   "kind": "m",
+   "box": [
+    0.0661,
+    0.0173,
+    -0.0619,
+    0.1017,
+    0.0344,
+    0.0148
+   ]
+  },
+  {
+   "pid": 475,
+   "name": "Quadratus plantae muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1017,
+    0.0173,
+    -0.0619,
+    -0.0661,
+    0.0344,
+    0.0148
+   ]
+  },
+  {
+   "pid": 476,
+   "name": "Radial head of flexor digitorum superficialis.l",
+   "kind": "m",
+   "box": [
+    0.2332,
+    0.8643,
+    -0.0204,
+    0.2623,
+    1.0493,
+    0.033
+   ]
+  },
+  {
+   "pid": 477,
+   "name": "Radial head of flexor digitorum superficialis.r",
+   "kind": "m",
+   "box": [
+    -0.2623,
+    0.8643,
+    -0.0204,
+    -0.2332,
+    1.0493,
+    0.033
+   ]
+  },
+  {
+   "pid": 478,
+   "name": "Rectus abdominis muscle.l",
+   "kind": "m",
+   "box": [
+    0.003,
+    0.85,
+    0.045,
+    0.0816,
+    1.2584,
+    0.1197
+   ]
+  },
+  {
+   "pid": 479,
+   "name": "Rectus abdominis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0816,
+    0.85,
+    0.045,
+    -0.003,
+    1.2584,
+    0.1197
+   ]
+  },
+  {
+   "pid": 480,
+   "name": "Rectus femoris muscle.l",
+   "kind": "m",
+   "box": [
+    0.067,
+    0.3705,
+    -0.009,
+    0.1483,
+    0.9157,
+    0.0603
+   ]
+  },
+  {
+   "pid": 481,
+   "name": "Rectus femoris muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1483,
+    0.3705,
+    -0.009,
+    -0.067,
+    0.9157,
+    0.0603
+   ]
+  },
+  {
+   "pid": 482,
+   "name": "Rectus posterior major capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0003,
+    1.5144,
+    -0.0616,
+    0.0355,
+    1.561,
+    -0.0362
+   ]
+  },
+  {
+   "pid": 483,
+   "name": "Rectus posterior major capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0355,
+    1.5144,
+    -0.0616,
+    -0.0003,
+    1.561,
+    -0.0362
+   ]
+  },
+  {
+   "pid": 484,
+   "name": "Rectus posterior minor capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0,
+    1.5385,
+    -0.0685,
+    0.0237,
+    1.5644,
+    -0.0433
+   ]
+  },
+  {
+   "pid": 485,
+   "name": "Rectus posterior minor capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0237,
+    1.5385,
+    -0.0685,
+    0,
+    1.5644,
+    -0.0433
+   ]
+  },
+  {
+   "pid": 486,
+   "name": "Rhomboid major muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0011,
+    1.2596,
+    -0.1134,
+    0.0873,
+    1.4394,
+    -0.0826
+   ]
+  },
+  {
+   "pid": 487,
+   "name": "Rhomboid major muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0873,
+    1.2596,
+    -0.1134,
+    0.0011,
+    1.4394,
+    -0.0826
+   ]
+  },
+  {
+   "pid": 488,
+   "name": "Rhomboid minor muscle.l",
+   "kind": "m",
+   "box": [
+    -0.001,
+    1.3597,
+    -0.1023,
+    0.0642,
+    1.4606,
+    -0.0678
+   ]
+  },
+  {
+   "pid": 489,
+   "name": "Rhomboid minor muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0642,
+    1.3597,
+    -0.1023,
+    0.001,
+    1.4606,
+    -0.0678
+   ]
+  },
+  {
+   "pid": 490,
+   "name": "Risorius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0288,
+    1.5156,
+    0.0439,
+    0.0483,
+    1.5423,
+    0.0714
+   ]
+  },
+  {
+   "pid": 491,
+   "name": "Risorius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0483,
+    1.5156,
+    0.0439,
+    -0.0288,
+    1.5423,
+    0.0714
+   ]
+  },
+  {
+   "pid": 492,
+   "name": "Rotatores.l",
+   "kind": "m",
+   "box": [
+    0.0005,
+    0.8851,
+    -0.0951,
+    0.0386,
+    1.5204,
+    -0.029
+   ]
+  },
+  {
+   "pid": 493,
+   "name": "Rotatores.r",
+   "kind": "m",
+   "box": [
+    -0.0386,
+    0.8851,
+    -0.0951,
+    -0.0005,
+    1.5204,
+    -0.029
+   ]
+  },
+  {
+   "pid": 494,
+   "name": "Sartorius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0212,
+    0.3494,
+    -0.0326,
+    0.1244,
+    0.9479,
+    0.0575
+   ]
+  },
+  {
+   "pid": 495,
+   "name": "Sartorius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1244,
+    0.3494,
+    -0.0326,
+    -0.0212,
+    0.9479,
+    0.0575
+   ]
+  },
+  {
+   "pid": 496,
+   "name": "Scalenus anterior muscle.l",
+   "kind": "m",
+   "box": [
+    0.0206,
+    1.4107,
+    -0.0101,
+    0.055,
+    1.4937,
+    0.0085
+   ]
+  },
+  {
+   "pid": 497,
+   "name": "Scalenus anterior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.055,
+    1.4107,
+    -0.0101,
+    -0.0206,
+    1.4937,
+    0.0085
+   ]
+  },
+  {
+   "pid": 498,
+   "name": "Scalenus medius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0239,
+    1.4193,
+    -0.0266,
+    0.0542,
+    1.5181,
+    -0.0016
+   ]
+  },
+  {
+   "pid": 499,
+   "name": "Scalenus medius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0542,
+    1.4193,
+    -0.0266,
+    -0.0239,
+    1.5181,
+    -0.0016
+   ]
+  },
+  {
+   "pid": 500,
+   "name": "Scalenus posterior muscle.l",
+   "kind": "m",
+   "box": [
+    0.0256,
+    1.4239,
+    -0.0397,
+    0.0697,
+    1.4772,
+    -0.0123
+   ]
+  },
+  {
+   "pid": 501,
+   "name": "Scalenus posterior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0697,
+    1.4239,
+    -0.0397,
+    -0.0256,
+    1.4772,
+    -0.0123
+   ]
+  },
+  {
+   "pid": 502,
+   "name": "Scaphoid bone.r",
+   "kind": "b",
+   "box": [
+    -0.2821,
+    0.8465,
+    0.0101,
+    -0.2575,
+    0.8627,
+    0.026
+   ]
+  },
+  {
+   "pid": 503,
+   "name": "Second metatarsal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0981,
+    0.0134,
+    0.0147,
+    -0.0808,
+    0.0635,
+    0.0852
+   ]
+  },
+  {
+   "pid": 504,
+   "name": "Second rib.r",
+   "kind": "b",
+   "box": [
+    -0.0994,
+    1.3451,
+    -0.0453,
+    -0.0173,
+    1.4364,
+    0.0667
+   ]
+  },
+  {
+   "pid": 505,
+   "name": "Semimembranosus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0151,
+    0.3853,
+    -0.0691,
+    0.0788,
+    0.8026,
+    -0.0139
+   ]
+  },
+  {
+   "pid": 506,
+   "name": "Semimembranosus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0788,
+    0.3853,
+    -0.0691,
+    -0.0151,
+    0.8026,
+    -0.0139
+   ]
+  },
+  {
+   "pid": 507,
+   "name": "Semispinalis colli muscle.l",
+   "kind": "m",
+   "box": [
+    0.0002,
+    1.3609,
+    -0.0838,
+    0.034,
+    1.503,
+    -0.031
+   ]
+  },
+  {
+   "pid": 508,
+   "name": "Semispinalis colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.034,
+    1.3609,
+    -0.0838,
+    -0.0002,
+    1.503,
+    -0.031
+   ]
+  },
+  {
+   "pid": 509,
+   "name": "Semispinalis thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0341,
+    1.1497,
+    -0.099,
+    0.0012,
+    1.4309,
+    -0.0582
+   ]
+  },
+  {
+   "pid": 510,
+   "name": "Semitendinosus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0326,
+    0.352,
+    -0.0756,
+    0.0689,
+    0.8112,
+    -0.0175
+   ]
+  },
+  {
+   "pid": 511,
+   "name": "Semitendinosus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0689,
+    0.352,
+    -0.0756,
+    -0.0326,
+    0.8112,
+    -0.0175
+   ]
+  },
+  {
+   "pid": 512,
+   "name": "Serratus anterior muscle.l",
+   "kind": "m",
+   "box": [
+    0.0622,
+    1.1479,
+    -0.1104,
+    0.1487,
+    1.4227,
+    0.0617
+   ]
+  },
+  {
+   "pid": 513,
+   "name": "Serratus anterior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1487,
+    1.1479,
+    -0.1104,
+    -0.0622,
+    1.4227,
+    0.0617
+   ]
+  },
+  {
+   "pid": 514,
+   "name": "Serratus posterior inferior muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0026,
+    1.0217,
+    -0.0948,
+    0.1111,
+    1.2003,
+    -0.0578
+   ]
+  },
+  {
+   "pid": 515,
+   "name": "Serratus posterior inferior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1111,
+    1.0217,
+    -0.0948,
+    0.0026,
+    1.2003,
+    -0.0578
+   ]
+  },
+  {
+   "pid": 516,
+   "name": "Serratus posterior superior muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0015,
+    1.3389,
+    -0.0938,
+    0.1038,
+    1.4639,
+    -0.0274
+   ]
+  },
+  {
+   "pid": 517,
+   "name": "Serratus posterior superior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1038,
+    1.3389,
+    -0.0938,
+    0.0015,
+    1.4639,
+    -0.0274
+   ]
+  },
+  {
+   "pid": 518,
+   "name": "Sesamoid bones of foot.r",
+   "kind": "b",
+   "box": [
+    -0.0804,
+    0.0106,
+    0.0636,
+    -0.063,
+    0.0187,
+    0.0773
+   ]
+  },
+  {
+   "pid": 519,
+   "name": "Short head of biceps brachii.l",
+   "kind": "m",
+   "box": [
+    0.1382,
+    1.1252,
+    -0.0264,
+    0.2197,
+    1.3968,
+    0.0079
+   ]
+  },
+  {
+   "pid": 520,
+   "name": "Short head of biceps brachii.r",
+   "kind": "m",
+   "box": [
+    -0.2197,
+    1.1252,
+    -0.0264,
+    -0.1382,
+    1.3968,
+    0.0079
+   ]
+  },
+  {
+   "pid": 521,
+   "name": "Short head of biceps femoris.l",
+   "kind": "m",
+   "box": [
+    0.0864,
+    0.4033,
+    -0.0559,
+    0.1234,
+    0.7046,
+    -0.0142
+   ]
+  },
+  {
+   "pid": 522,
+   "name": "Short head of biceps femoris.r",
+   "kind": "m",
+   "box": [
+    -0.1234,
+    0.4033,
+    -0.0559,
+    -0.0864,
+    0.7046,
+    -0.0142
+   ]
+  },
+  {
+   "pid": 523,
+   "name": "Soleus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0435,
+    0.1336,
+    -0.0791,
+    0.1287,
+    0.4093,
+    -0.024
+   ]
+  },
+  {
+   "pid": 524,
+   "name": "Soleus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1287,
+    0.1336,
+    -0.0791,
+    -0.0435,
+    0.4093,
+    -0.024
+   ]
+  },
+  {
+   "pid": 525,
+   "name": "Sphenoid bone",
+   "kind": "b",
+   "box": [
+    -0.0544,
+    1.5505,
+    0.0023,
+    0.0544,
+    1.6203,
+    0.0554
+   ]
+  },
+  {
+   "pid": 526,
+   "name": "External part of thyro-arytenoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0024,
+    1.4711,
+    0.0048,
+    0.0084,
+    1.4803,
+    0.0256
+   ]
+  },
+  {
+   "pid": 527,
+   "name": "External part of thyro-arytenoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0084,
+    1.4711,
+    0.0048,
+    -0.0024,
+    1.4803,
+    0.0256
+   ]
+  },
+  {
+   "pid": 528,
+   "name": "Oblique part of cricothyroid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0049,
+    1.4589,
+    0.0046,
+    0.0137,
+    1.4682,
+    0.0204
+   ]
+  },
+  {
+   "pid": 529,
+   "name": "Oblique part of cricothyroid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0137,
+    1.4589,
+    0.0046,
+    -0.0049,
+    1.4682,
+    0.0204
+   ]
+  },
+  {
+   "pid": 530,
+   "name": "Orbital part of orbicularis oculi.l",
+   "kind": "m",
+   "box": [
+    0.009,
+    1.5674,
+    0.0554,
+    0.0533,
+    1.6171,
+    0.0869
+   ]
+  },
+  {
+   "pid": 531,
+   "name": "Orbital part of orbicularis oculi.r",
+   "kind": "m",
+   "box": [
+    -0.0533,
+    1.5674,
+    0.0554,
+    -0.009,
+    1.6171,
+    0.0869
+   ]
+  },
+  {
+   "pid": 532,
+   "name": "Palpebral part of orbicularis oculi.l",
+   "kind": "m",
+   "box": [
+    0.0128,
+    1.5792,
+    0.0636,
+    0.0464,
+    1.6033,
+    0.0809
+   ]
+  },
+  {
+   "pid": 533,
+   "name": "Palpebral part of orbicularis oculi.r",
+   "kind": "m",
+   "box": [
+    -0.0464,
+    1.5792,
+    0.0636,
+    -0.0128,
+    1.6033,
+    0.0809
+   ]
+  },
+  {
+   "pid": 534,
+   "name": "Patella.r",
+   "kind": "b",
+   "box": [
+    -0.106,
+    0.4238,
+    -0.0041,
+    -0.0629,
+    0.4647,
+    0.0187
+   ]
+  },
+  {
+   "pid": 535,
+   "name": "Platysma.l",
+   "kind": "m",
+   "box": [
+    -0.0028,
+    1.3992,
+    -0.0407,
+    0.1413,
+    1.5414,
+    0.0838
+   ]
+  },
+  {
+   "pid": 536,
+   "name": "Platysma.r",
+   "kind": "m",
+   "box": [
+    -0.1413,
+    1.3992,
+    -0.0407,
+    0.0028,
+    1.5414,
+    0.0838
+   ]
+  },
+  {
+   "pid": 537,
+   "name": "Posterior belly of digastric muscle.l",
+   "kind": "m",
+   "box": [
+    0.0119,
+    1.5028,
+    -0.0259,
+    0.0587,
+    1.5668,
+    0.0372
+   ]
+  },
+  {
+   "pid": 538,
+   "name": "Posterior belly of digastric muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0587,
+    1.5028,
+    -0.0259,
+    -0.0119,
+    1.5668,
+    0.0372
+   ]
+  },
+  {
+   "pid": 539,
+   "name": "Proximal phalanx of fifth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1446,
+    0.0097,
+    0.055,
+    -0.1263,
+    0.0201,
+    0.0818
+   ]
+  },
+  {
+   "pid": 540,
+   "name": "Proximal phalanx of fifth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2294,
+    0.7505,
+    0.0382,
+    0.2442,
+    0.7843,
+    0.0598
+   ]
+  },
+  {
+   "pid": 541,
+   "name": "Proximal phalanx of fifth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2442,
+    0.7505,
+    0.0382,
+    -0.2294,
+    0.7843,
+    0.0598
+   ]
+  },
+  {
+   "pid": 542,
+   "name": "Proximal phalanx of first finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.0608,
+    0.0113,
+    0.0799,
+    0.087,
+    0.0291,
+    0.1145
+   ]
+  },
+  {
+   "pid": 543,
+   "name": "Proximal phalanx of first finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.087,
+    0.0113,
+    0.0799,
+    -0.0608,
+    0.0291,
+    0.1145
+   ]
+  },
+  {
+   "pid": 544,
+   "name": "Proximal phalanx of first finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.3084,
+    0.7839,
+    0.0423,
+    0.3293,
+    0.8165,
+    0.0654
+   ]
+  },
+  {
+   "pid": 545,
+   "name": "Proximal phalanx of first finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.3293,
+    0.7839,
+    0.0423,
+    -0.3084,
+    0.8165,
+    0.0654
+   ]
+  },
+  {
+   "pid": 546,
+   "name": "Proximal phalanx of fourth finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1141,
+    0.01,
+    0.0685,
+    0.1322,
+    0.0237,
+    0.0945
+   ]
+  },
+  {
+   "pid": 547,
+   "name": "Proximal phalanx of fourth finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1322,
+    0.01,
+    0.0685,
+    -0.1141,
+    0.0237,
+    0.0945
+   ]
+  },
+  {
+   "pid": 548,
+   "name": "Proximal phalanx of fourth finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2482,
+    0.7367,
+    0.0351,
+    0.2622,
+    0.7771,
+    0.0624
+   ]
+  },
+  {
+   "pid": 549,
+   "name": "Proximal phalanx of fourth finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2622,
+    0.7367,
+    0.0351,
+    -0.2482,
+    0.7771,
+    0.0624
+   ]
+  },
+  {
+   "pid": 550,
+   "name": "Proximal phalanx of second finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.0866,
+    0.013,
+    0.0824,
+    0.1045,
+    0.026,
+    0.1118
+   ]
+  },
+  {
+   "pid": 551,
+   "name": "Proximal phalanx of second finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1045,
+    0.013,
+    0.0824,
+    -0.0866,
+    0.026,
+    0.1118
+   ]
+  },
+  {
+   "pid": 552,
+   "name": "Proximal phalanx of second finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.29,
+    0.7324,
+    0.0335,
+    0.3127,
+    0.7713,
+    0.0572
+   ]
+  },
+  {
+   "pid": 553,
+   "name": "Proximal phalanx of second finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.3127,
+    0.7324,
+    0.0335,
+    -0.29,
+    0.7713,
+    0.0572
+   ]
+  },
+  {
+   "pid": 554,
+   "name": "Proximal phalanx of third finger of foot.l",
+   "kind": "b",
+   "box": [
+    0.1024,
+    0.0121,
+    0.0761,
+    0.1189,
+    0.0241,
+    0.1063
+   ]
+  },
+  {
+   "pid": 555,
+   "name": "Proximal phalanx of third finger of foot.r",
+   "kind": "b",
+   "box": [
+    -0.1189,
+    0.0121,
+    0.0761,
+    -0.1024,
+    0.0241,
+    0.1063
+   ]
+  },
+  {
+   "pid": 556,
+   "name": "Proximal phalanx of third finger of hand.l",
+   "kind": "b",
+   "box": [
+    0.2677,
+    0.7308,
+    0.0346,
+    0.2866,
+    0.773,
+    0.0648
+   ]
+  },
+  {
+   "pid": 557,
+   "name": "Proximal phalanx of third finger of hand.r",
+   "kind": "b",
+   "box": [
+    -0.2866,
+    0.7308,
+    0.0346,
+    -0.2677,
+    0.773,
+    0.0648
+   ]
+  },
+  {
+   "pid": 558,
+   "name": "Radius.l",
+   "kind": "b",
+   "box": [
+    0.2268,
+    0.8563,
+    -0.0419,
+    0.2887,
+    1.0934,
+    0.0267
+   ]
+  },
+  {
+   "pid": 559,
+   "name": "Radius.r",
+   "kind": "b",
+   "box": [
+    -0.2887,
+    0.8563,
+    -0.0419,
+    -0.2268,
+    1.0934,
+    0.0267
+   ]
+  },
+  {
+   "pid": 560,
+   "name": "Rectus anterior capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0032,
+    1.5456,
+    -0.0062,
+    0.0282,
+    1.5659,
+    0.0005
+   ]
+  },
+  {
+   "pid": 561,
+   "name": "Rectus anterior capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0282,
+    1.5456,
+    -0.0062,
+    -0.0032,
+    1.5659,
+    0.0005
+   ]
+  },
+  {
+   "pid": 562,
+   "name": "Rectus lateralis capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0295,
+    1.5409,
+    -0.0254,
+    0.0418,
+    1.5622,
+    -0.008
+   ]
+  },
+  {
+   "pid": 563,
+   "name": "Rectus lateralis capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0418,
+    1.5409,
+    -0.0254,
+    -0.0295,
+    1.5622,
+    -0.008
+   ]
+  },
+  {
+   "pid": 564,
+   "name": "Sacrum",
+   "kind": "b",
+   "box": [
+    -0.0616,
+    0.8658,
+    -0.0949,
+    0.0615,
+    0.9809,
+    -0.0036
+   ]
+  },
+  {
+   "pid": 565,
+   "name": "Scaphoid bone.l",
+   "kind": "b",
+   "box": [
+    0.2575,
+    0.8465,
+    0.0101,
+    0.2821,
+    0.8627,
+    0.026
+   ]
+  },
+  {
+   "pid": 566,
+   "name": "Scapula.l",
+   "kind": "b",
+   "box": [
+    0.0606,
+    1.2543,
+    -0.1128,
+    0.1736,
+    1.4179,
+    0.0013
+   ]
+  },
+  {
+   "pid": 567,
+   "name": "Scapula.r",
+   "kind": "b",
+   "box": [
+    -0.1736,
+    1.2543,
+    -0.1128,
+    -0.0606,
+    1.4179,
+    0.0013
+   ]
+  },
+  {
+   "pid": 568,
+   "name": "Scapular spinal part of deltoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0903,
+    1.2507,
+    -0.1031,
+    0.2269,
+    1.4069,
+    -0.023
+   ]
+  },
+  {
+   "pid": 569,
+   "name": "Scapular spinal part of deltoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.2269,
+    1.2507,
+    -0.1031,
+    -0.0903,
+    1.4069,
+    -0.023
+   ]
+  },
+  {
+   "pid": 570,
+   "name": "Second metacarpal bone.l",
+   "kind": "b",
+   "box": [
+    0.2703,
+    0.7665,
+    0.0159,
+    0.3023,
+    0.837,
+    0.0427
+   ]
+  },
+  {
+   "pid": 571,
+   "name": "Second metacarpal bone.r",
+   "kind": "b",
+   "box": [
+    -0.3023,
+    0.7665,
+    0.0159,
+    -0.2703,
+    0.837,
+    0.0427
+   ]
+  },
+  {
+   "pid": 572,
+   "name": "Second metatarsal bone.l",
+   "kind": "b",
+   "box": [
+    0.0808,
+    0.0134,
+    0.0147,
+    0.0981,
+    0.0635,
+    0.0852
+   ]
+  },
+  {
+   "pid": 573,
+   "name": "Second rib.l",
+   "kind": "b",
+   "box": [
+    0.0173,
+    1.3451,
+    -0.0453,
+    0.0994,
+    1.4364,
+    0.0667
+   ]
+  },
+  {
+   "pid": 574,
+   "name": "Semispinalis thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0012,
+    1.1497,
+    -0.099,
+    0.0341,
+    1.4309,
+    -0.0582
+   ]
+  },
+  {
+   "pid": 575,
+   "name": "Sesamoid bones of foot.l",
+   "kind": "b",
+   "box": [
+    0.063,
+    0.0106,
+    0.0636,
+    0.0804,
+    0.0187,
+    0.0773
+   ]
+  },
+  {
+   "pid": 576,
+   "name": "Seventh rib.l",
+   "kind": "b",
+   "box": [
+    0.0164,
+    1.1714,
+    -0.0965,
+    0.1417,
+    1.3158,
+    0.0852
+   ]
+  },
+  {
+   "pid": 577,
+   "name": "Seventh rib.r",
+   "kind": "b",
+   "box": [
+    -0.1417,
+    1.1714,
+    -0.0965,
+    -0.0164,
+    1.3158,
+    0.0852
+   ]
+  },
+  {
+   "pid": 578,
+   "name": "Sinus of frontal bone",
+   "kind": "b",
+   "box": [
+    -0.0252,
+    1.6014,
+    0.0744,
+    0.0252,
+    1.6326,
+    0.0861
+   ]
+  },
+  {
+   "pid": 579,
+   "name": "Sinus of sphenoid bone",
+   "kind": "b",
+   "box": [
+    -0.0141,
+    1.5833,
+    0.0221,
+    0.0141,
+    1.605,
+    0.0397
+   ]
+  },
+  {
+   "pid": 580,
+   "name": "Sixth rib.l",
+   "kind": "b",
+   "box": [
+    0.0157,
+    1.2058,
+    -0.0974,
+    0.1388,
+    1.3444,
+    0.0989
+   ]
+  },
+  {
+   "pid": 581,
+   "name": "Sixth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1388,
+    1.2058,
+    -0.0974,
+    -0.0157,
+    1.3444,
+    0.0989
+   ]
+  },
+  {
+   "pid": 582,
+   "name": "Spinalis capitis muscle.l",
+   "kind": "m",
+   "box": [
+    0.003,
+    1.4491,
+    -0.0793,
+    0.0444,
+    1.5728,
+    -0.0248
+   ]
+  },
+  {
+   "pid": 583,
+   "name": "Spinalis capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0444,
+    1.4491,
+    -0.0793,
+    -0.003,
+    1.5728,
+    -0.0248
+   ]
+  },
+  {
+   "pid": 584,
+   "name": "Spinalis colli muscle.l",
+   "kind": "m",
+   "box": [
+    0.0014,
+    1.4069,
+    -0.0878,
+    0.0092,
+    1.5124,
+    -0.0441
+   ]
+  },
+  {
+   "pid": 585,
+   "name": "Spinalis colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0092,
+    1.4069,
+    -0.0878,
+    -0.0014,
+    1.5124,
+    -0.0441
+   ]
+  },
+  {
+   "pid": 586,
+   "name": "Spinalis thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    -0.001,
+    1.0336,
+    -0.1029,
+    0.0117,
+    1.4108,
+    -0.0534
+   ]
+  },
+  {
+   "pid": 587,
+   "name": "Spinalis thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0117,
+    1.0336,
+    -0.1029,
+    0.001,
+    1.4108,
+    -0.0534
+   ]
+  },
+  {
+   "pid": 588,
+   "name": "Splenius capitis muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0008,
+    1.3578,
+    -0.1032,
+    0.0606,
+    1.5732,
+    -0.0188
+   ]
+  },
+  {
+   "pid": 589,
+   "name": "Splenius capitis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0606,
+    1.3578,
+    -0.1032,
+    0.0008,
+    1.5732,
+    -0.0188
+   ]
+  },
+  {
+   "pid": 590,
+   "name": "Splenius colli muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0009,
+    1.2854,
+    -0.1044,
+    0.0425,
+    1.5427,
+    -0.0121
+   ]
+  },
+  {
+   "pid": 591,
+   "name": "Splenius colli muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0425,
+    1.2854,
+    -0.1044,
+    0.0009,
+    1.5427,
+    -0.0121
+   ]
+  },
+  {
+   "pid": 592,
+   "name": "Sternocleidomastoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0039,
+    1.3817,
+    -0.0492,
+    0.0613,
+    1.575,
+    0.0643
+   ]
+  },
+  {
+   "pid": 593,
+   "name": "Sternocleidomastoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0613,
+    1.3817,
+    -0.0492,
+    -0.0039,
+    1.575,
+    0.0643
+   ]
+  },
+  {
+   "pid": 594,
+   "name": "Sternocostal head of pectoralis major muscle.l",
+   "kind": "m",
+   "box": [
+    0.0032,
+    1.2126,
+    -0.0158,
+    0.1933,
+    1.3949,
+    0.1263
+   ]
+  },
+  {
+   "pid": 595,
+   "name": "Sternocostal head of pectoralis major muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1933,
+    1.2126,
+    -0.0158,
+    -0.0032,
+    1.3949,
+    0.1263
+   ]
+  },
+  {
+   "pid": 596,
+   "name": "Sternohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0036,
+    1.3894,
+    0.0182,
+    0.0274,
+    1.4972,
+    0.0367
+   ]
+  },
+  {
+   "pid": 597,
+   "name": "Sternohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0274,
+    1.3894,
+    0.0182,
+    -0.0036,
+    1.4972,
+    0.0367
+   ]
+  },
+  {
+   "pid": 598,
+   "name": "Sternothyroid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0043,
+    1.3813,
+    0.0082,
+    0.0225,
+    1.4799,
+    0.0382
+   ]
+  },
+  {
+   "pid": 599,
+   "name": "Sternothyroid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0225,
+    1.3813,
+    0.0082,
+    -0.0043,
+    1.4799,
+    0.0382
+   ]
+  },
+  {
+   "pid": 600,
+   "name": "Straight part of cricothyroid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0023,
+    1.463,
+    0.0065,
+    0.012,
+    1.4733,
+    0.0134
+   ]
+  },
+  {
+   "pid": 601,
+   "name": "Straight part of cricothyroid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.012,
+    1.463,
+    0.0065,
+    -0.0023,
+    1.4733,
+    0.0134
+   ]
+  },
+  {
+   "pid": 602,
+   "name": "Stylohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0099,
+    1.499,
+    -0.0065,
+    0.0414,
+    1.5615,
+    0.0341
+   ]
+  },
+  {
+   "pid": 603,
+   "name": "Stylohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0414,
+    1.499,
+    -0.0065,
+    -0.0099,
+    1.5615,
+    0.0341
+   ]
+  },
+  {
+   "pid": 604,
+   "name": "Stylopharyngeus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0126,
+    1.4907,
+    -0.0052,
+    0.0404,
+    1.5574,
+    0.0191
+   ]
+  },
+  {
+   "pid": 605,
+   "name": "Stylopharyngeus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0404,
+    1.4907,
+    -0.0052,
+    -0.0126,
+    1.5574,
+    0.0191
+   ]
+  },
+  {
+   "pid": 606,
+   "name": "Subclavius muscle.l",
+   "kind": "m",
+   "box": [
+    0.027,
+    1.3848,
+    -0.013,
+    0.1004,
+    1.4124,
+    0.0489
+   ]
+  },
+  {
+   "pid": 607,
+   "name": "Subclavius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1004,
+    1.3848,
+    -0.013,
+    -0.027,
+    1.4124,
+    0.0489
+   ]
+  },
+  {
+   "pid": 608,
+   "name": "Subscapularis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0651,
+    1.2775,
+    -0.1062,
+    0.1702,
+    1.3919,
+    -0.0015
+   ]
+  },
+  {
+   "pid": 609,
+   "name": "Subscapularis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1702,
+    1.2775,
+    -0.1062,
+    -0.0651,
+    1.3919,
+    -0.0015
+   ]
+  },
+  {
+   "pid": 610,
+   "name": "Superficial head of flexor pollicis brevis.l",
+   "kind": "m",
+   "box": [
+    0.2684,
+    0.8162,
+    0.0379,
+    0.3119,
+    0.8471,
+    0.0544
+   ]
+  },
+  {
+   "pid": 611,
+   "name": "Superficial head of flexor pollicis brevis.r",
+   "kind": "m",
+   "box": [
+    -0.3119,
+    0.8162,
+    0.0379,
+    -0.2684,
+    0.8471,
+    0.0544
+   ]
+  },
+  {
+   "pid": 612,
+   "name": "Superficial head of pronator teres.l",
+   "kind": "m",
+   "box": [
+    0.1936,
+    0.9741,
+    -0.035,
+    0.2659,
+    1.1244,
+    0.0011
+   ]
+  },
+  {
+   "pid": 613,
+   "name": "Superficial head of pronator teres.r",
+   "kind": "m",
+   "box": [
+    -0.2659,
+    0.9741,
+    -0.035,
+    -0.1936,
+    1.1244,
+    0.0011
+   ]
+  },
+  {
+   "pid": 614,
+   "name": "Superficial part of masseter.l",
+   "kind": "m",
+   "box": [
+    0.0362,
+    1.5123,
+    0.0171,
+    0.0625,
+    1.5744,
+    0.0563
+   ]
+  },
+  {
+   "pid": 615,
+   "name": "Superficial part of masseter.r",
+   "kind": "m",
+   "box": [
+    -0.0625,
+    1.5123,
+    0.0171,
+    -0.0362,
+    1.5744,
+    0.0563
+   ]
+  },
+  {
+   "pid": 616,
+   "name": "Superior gemellus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0429,
+    0.8483,
+    -0.054,
+    0.1264,
+    0.8755,
+    -0.0083
+   ]
+  },
+  {
+   "pid": 617,
+   "name": "Superior gemellus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1264,
+    0.8483,
+    -0.054,
+    -0.0429,
+    0.8755,
+    -0.0083
+   ]
+  },
+  {
+   "pid": 618,
+   "name": "Superior head of lateral pterygoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0217,
+    1.5693,
+    0.0101,
+    0.043,
+    1.5841,
+    0.0324
+   ]
+  },
+  {
+   "pid": 619,
+   "name": "Superior head of lateral pterygoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.043,
+    1.5693,
+    0.0101,
+    -0.0217,
+    1.5841,
+    0.0324
+   ]
+  },
+  {
+   "pid": 620,
+   "name": "Superior oblique muscle.l",
+   "kind": "m",
+   "box": [
+    0.0126,
+    1.5954,
+    0.0339,
+    0.0406,
+    1.6073,
+    0.0772
+   ]
+  },
+  {
+   "pid": 621,
+   "name": "Superior oblique muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0406,
+    1.5954,
+    0.0339,
+    -0.0126,
+    1.6073,
+    0.0772
+   ]
+  },
+  {
+   "pid": 622,
+   "name": "Superior pharyngeal constrictor.l",
+   "kind": "m",
+   "box": [
+    0.0007,
+    1.521,
+    0.0058,
+    0.0337,
+    1.5746,
+    0.0385
+   ]
+  },
+  {
+   "pid": 623,
+   "name": "Superior pharyngeal constrictor.r",
+   "kind": "m",
+   "box": [
+    -0.0337,
+    1.521,
+    0.0058,
+    -0.0007,
+    1.5746,
+    0.0385
+   ]
+  },
+  {
+   "pid": 624,
+   "name": "Superior rectus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0139,
+    1.5984,
+    0.0329,
+    0.0368,
+    1.6048,
+    0.0734
+   ]
+  },
+  {
+   "pid": 625,
+   "name": "Superior rectus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0368,
+    1.5984,
+    0.0329,
+    -0.0139,
+    1.6048,
+    0.0734
+   ]
+  },
+  {
+   "pid": 626,
+   "name": "Superior tarsus.l",
+   "kind": "m",
+   "box": [
+    0.0184,
+    1.5919,
+    0.0688,
+    0.044,
+    1.6033,
+    0.0771
+   ]
+  },
+  {
+   "pid": 627,
+   "name": "Superior tarsus.r",
+   "kind": "m",
+   "box": [
+    -0.044,
+    1.5919,
+    0.0688,
+    -0.0184,
+    1.6033,
+    0.0771
+   ]
+  },
+  {
+   "pid": 628,
+   "name": "Supinator.l",
+   "kind": "m",
+   "box": [
+    0.2295,
+    0.9879,
+    -0.0469,
+    0.2625,
+    1.1153,
+    -0.0114
+   ]
+  },
+  {
+   "pid": 629,
+   "name": "Supinator.r",
+   "kind": "m",
+   "box": [
+    -0.2625,
+    0.9879,
+    -0.0469,
+    -0.2295,
+    1.1153,
+    -0.0114
+   ]
+  },
+  {
+   "pid": 630,
+   "name": "Supraspinatus muscle.l",
+   "kind": "m",
+   "box": [
+    0.0699,
+    1.3786,
+    -0.0957,
+    0.195,
+    1.4111,
+    -0.0111
+   ]
+  },
+  {
+   "pid": 631,
+   "name": "Supraspinatus muscle.r",
+   "kind": "m",
+   "box": [
+    -0.195,
+    1.3786,
+    -0.0957,
+    -0.0699,
+    1.4111,
+    -0.0111
+   ]
+  },
+  {
+   "pid": 632,
+   "name": "Talus.l",
+   "kind": "b",
+   "box": [
+    0.0536,
+    0.0497,
+    -0.066,
+    0.0959,
+    0.0854,
+    -0.007
+   ]
+  },
+  {
+   "pid": 633,
+   "name": "Talus.r",
+   "kind": "b",
+   "box": [
+    -0.0959,
+    0.0497,
+    -0.066,
+    -0.0536,
+    0.0854,
+    -0.007
+   ]
+  },
+  {
+   "pid": 634,
+   "name": "Temporal bone.l",
+   "kind": "b",
+   "box": [
+    0.0098,
+    1.5488,
+    -0.0514,
+    0.0724,
+    1.6231,
+    0.0448
+   ]
+  },
+  {
+   "pid": 635,
+   "name": "Temporal bone.r",
+   "kind": "b",
+   "box": [
+    -0.0724,
+    1.5488,
+    -0.0514,
+    -0.0098,
+    1.6231,
+    0.0448
+   ]
+  },
+  {
+   "pid": 636,
+   "name": "Temporalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0378,
+    1.546,
+    -0.0505,
+    0.0769,
+    1.6619,
+    0.0634
+   ]
+  },
+  {
+   "pid": 637,
+   "name": "Temporalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0769,
+    1.546,
+    -0.0505,
+    -0.0378,
+    1.6619,
+    0.0634
+   ]
+  },
+  {
+   "pid": 638,
+   "name": "Temporoparietalis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0421,
+    1.575,
+    -0.0718,
+    0.0805,
+    1.6778,
+    0.0449
+   ]
+  },
+  {
+   "pid": 639,
+   "name": "Temporoparietalis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0805,
+    1.575,
+    -0.0718,
+    -0.0421,
+    1.6778,
+    0.0449
+   ]
+  },
+  {
+   "pid": 640,
+   "name": "Tenth rib.l",
+   "kind": "b",
+   "box": [
+    0.0185,
+    1.0724,
+    -0.0852,
+    0.1315,
+    1.2293,
+    0.0242
+   ]
+  },
+  {
+   "pid": 641,
+   "name": "Tenth rib.r",
+   "kind": "b",
+   "box": [
+    -0.1315,
+    1.0724,
+    -0.0852,
+    -0.0185,
+    1.2293,
+    0.0242
+   ]
+  },
+  {
+   "pid": 642,
+   "name": "Teres major muscle.l",
+   "kind": "m",
+   "box": [
+    0.0988,
+    1.2558,
+    -0.1,
+    0.1847,
+    1.3416,
+    -0.0173
+   ]
+  },
+  {
+   "pid": 643,
+   "name": "Teres major muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1847,
+    1.2558,
+    -0.1,
+    -0.0988,
+    1.3416,
+    -0.0173
+   ]
+  },
+  {
+   "pid": 644,
+   "name": "Teres minor muscle.l",
+   "kind": "m",
+   "box": [
+    0.1012,
+    1.2947,
+    -0.0975,
+    0.1973,
+    1.3843,
+    -0.0214
+   ]
+  },
+  {
+   "pid": 645,
+   "name": "Teres minor muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1973,
+    1.2947,
+    -0.0975,
+    -0.1012,
+    1.3843,
+    -0.0214
+   ]
+  },
+  {
+   "pid": 646,
+   "name": "Third metacarpal bone.l",
+   "kind": "b",
+   "box": [
+    0.2606,
+    0.7686,
+    0.011,
+    0.2814,
+    0.8354,
+    0.0427
+   ]
+  },
+  {
+   "pid": 647,
+   "name": "Third metacarpal bone.r",
+   "kind": "b",
+   "box": [
+    -0.2814,
+    0.7686,
+    0.011,
+    -0.2606,
+    0.8354,
+    0.0427
+   ]
+  },
+  {
+   "pid": 648,
+   "name": "Third metatarsal bone.l",
+   "kind": "b",
+   "box": [
+    0.089,
+    0.0132,
+    0.0135,
+    0.1122,
+    0.0579,
+    0.0814
+   ]
+  },
+  {
+   "pid": 649,
+   "name": "Third metatarsal bone.r",
+   "kind": "b",
+   "box": [
+    -0.1122,
+    0.0132,
+    0.0135,
+    -0.089,
+    0.0579,
+    0.0814
+   ]
+  },
+  {
+   "pid": 650,
+   "name": "Third rib.l",
+   "kind": "b",
+   "box": [
+    0.017,
+    1.3107,
+    -0.0628,
+    0.1126,
+    1.4165,
+    0.0764
+   ]
+  },
+  {
+   "pid": 651,
+   "name": "Third rib.r",
+   "kind": "b",
+   "box": [
+    -0.1126,
+    1.3107,
+    -0.0628,
+    -0.017,
+    1.4165,
+    0.0764
+   ]
+  },
+  {
+   "pid": 652,
+   "name": "Thyro-epiglottic part of thyro-arytenoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0003,
+    1.4778,
+    0.0095,
+    0.0088,
+    1.5028,
+    0.0283
+   ]
+  },
+  {
+   "pid": 653,
+   "name": "Thyro-epiglottic part of thyro-arytenoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0088,
+    1.4778,
+    0.0095,
+    -0.0003,
+    1.5028,
+    0.0283
+   ]
+  },
+  {
+   "pid": 654,
+   "name": "Thyrohyoid muscle.l",
+   "kind": "m",
+   "box": [
+    0.0075,
+    1.4668,
+    0.0071,
+    0.0198,
+    1.4974,
+    0.0321
+   ]
+  },
+  {
+   "pid": 655,
+   "name": "Thyrohyoid muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0198,
+    1.4668,
+    0.0071,
+    -0.0075,
+    1.4974,
+    0.0321
+   ]
+  },
+  {
+   "pid": 656,
+   "name": "Thyroid cartilage",
+   "kind": "b",
+   "box": [
+    -0.0206,
+    1.461,
+    0.0005,
+    0.0206,
+    1.4988,
+    0.0319
+   ]
+  },
+  {
+   "pid": 657,
+   "name": "Tibia.l",
+   "kind": "b",
+   "box": [
+    0.0369,
+    0.0749,
+    -0.0629,
+    0.1159,
+    0.4335,
+    0.0047
+   ]
+  },
+  {
+   "pid": 658,
+   "name": "Tibia.r",
+   "kind": "b",
+   "box": [
+    -0.1159,
+    0.0749,
+    -0.0629,
+    -0.0369,
+    0.4335,
+    0.0047
+   ]
+  },
+  {
+   "pid": 659,
+   "name": "Tibialis anterior muscle.l",
+   "kind": "m",
+   "box": [
+    0.0567,
+    0.0426,
+    -0.0349,
+    0.1174,
+    0.4106,
+    0.0375
+   ]
+  },
+  {
+   "pid": 660,
+   "name": "Tibialis anterior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1174,
+    0.0426,
+    -0.0349,
+    -0.0567,
+    0.4106,
+    0.0375
+   ]
+  },
+  {
+   "pid": 661,
+   "name": "Tibialis posterior muscle.l",
+   "kind": "m",
+   "box": [
+    0.049,
+    0.039,
+    -0.0581,
+    0.1079,
+    0.3821,
+    0.0233
+   ]
+  },
+  {
+   "pid": 662,
+   "name": "Tibialis posterior muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1079,
+    0.039,
+    -0.0581,
+    -0.049,
+    0.3821,
+    0.0233
+   ]
+  },
+  {
+   "pid": 663,
+   "name": "Transverse arytenoid muscle",
+   "kind": "m",
+   "box": [
+    -0.008,
+    1.4732,
+    0.0043,
+    0.0067,
+    1.4795,
+    0.0073
+   ]
+  },
+  {
+   "pid": 664,
+   "name": "Transverse head of adductor hallucis.l",
+   "kind": "m",
+   "box": [
+    0.0766,
+    0.0145,
+    0.0506,
+    0.1246,
+    0.022,
+    0.0729
+   ]
+  },
+  {
+   "pid": 665,
+   "name": "Transverse head of adductor hallucis.r",
+   "kind": "m",
+   "box": [
+    -0.1246,
+    0.0145,
+    0.0506,
+    -0.0766,
+    0.022,
+    0.0729
+   ]
+  },
+  {
+   "pid": 666,
+   "name": "Transverse head of adductor pollicis.l",
+   "kind": "m",
+   "box": [
+    0.2676,
+    0.7871,
+    0.0234,
+    0.3099,
+    0.8266,
+    0.0465
+   ]
+  },
+  {
+   "pid": 667,
+   "name": "Transverse head of adductor pollicis.r",
+   "kind": "m",
+   "box": [
+    -0.3099,
+    0.7871,
+    0.0234,
+    -0.2676,
+    0.8266,
+    0.0465
+   ]
+  },
+  {
+   "pid": 668,
+   "name": "Transverse part of trapezius muscle.l",
+   "kind": "m",
+   "box": [
+    -0.0048,
+    1.3697,
+    -0.1124,
+    0.1674,
+    1.4507,
+    -0.0324
+   ]
+  },
+  {
+   "pid": 669,
+   "name": "Transverse part of trapezius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1674,
+    1.3697,
+    -0.1124,
+    0.0048,
+    1.4507,
+    -0.0324
+   ]
+  },
+  {
+   "pid": 670,
+   "name": "Transversus abdominis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0035,
+    0.841,
+    -0.0633,
+    0.1329,
+    1.2624,
+    0.104
+   ]
+  },
+  {
+   "pid": 671,
+   "name": "Transversus abdominis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1329,
+    0.841,
+    -0.0633,
+    -0.0035,
+    1.2624,
+    0.104
+   ]
+  },
+  {
+   "pid": 672,
+   "name": "Transversus thoracis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0025,
+    1.2082,
+    0.0547,
+    0.0884,
+    1.3566,
+    0.1052
+   ]
+  },
+  {
+   "pid": 673,
+   "name": "Transversus thoracis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0884,
+    1.2082,
+    0.0547,
+    -0.0025,
+    1.3566,
+    0.1052
+   ]
+  },
+  {
+   "pid": 674,
+   "name": "Trapezium bone.l",
+   "kind": "b",
+   "box": [
+    0.2734,
+    0.8357,
+    0.0167,
+    0.291,
+    0.8564,
+    0.0342
+   ]
+  },
+  {
+   "pid": 675,
+   "name": "Trapezium bone.r",
+   "kind": "b",
+   "box": [
+    -0.291,
+    0.8357,
+    0.0167,
+    -0.2734,
+    0.8564,
+    0.0342
+   ]
+  },
+  {
+   "pid": 676,
+   "name": "Trapezoid bone.l",
+   "kind": "b",
+   "box": [
+    0.2707,
+    0.8326,
+    0.0123,
+    0.2824,
+    0.8457,
+    0.0278
+   ]
+  },
+  {
+   "pid": 677,
+   "name": "Trapezoid bone.r",
+   "kind": "b",
+   "box": [
+    -0.2824,
+    0.8326,
+    0.0123,
+    -0.2707,
+    0.8457,
+    0.0278
+   ]
+  },
+  {
+   "pid": 678,
+   "name": "Triquetrum bone.l",
+   "kind": "b",
+   "box": [
+    0.2397,
+    0.8389,
+    0.0134,
+    0.2508,
+    0.8532,
+    0.0294
+   ]
+  },
+  {
+   "pid": 679,
+   "name": "Triquetrum bone.r",
+   "kind": "b",
+   "box": [
+    -0.2508,
+    0.8389,
+    0.0134,
+    -0.2397,
+    0.8532,
+    0.0294
+   ]
+  },
+  {
+   "pid": 680,
+   "name": "Trochlea of superior oblique muscle.l",
+   "kind": "m",
+   "box": [
+    0.0125,
+    1.6051,
+    0.074,
+    0.0167,
+    1.6087,
+    0.0769
+   ]
+  },
+  {
+   "pid": 681,
+   "name": "Trochlea of superior oblique muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0167,
+    1.6051,
+    0.074,
+    -0.0125,
+    1.6087,
+    0.0769
+   ]
+  },
+  {
+   "pid": 682,
+   "name": "Twelfth rib.l",
+   "kind": "b",
+   "box": [
+    0.0194,
+    1.0564,
+    -0.0681,
+    0.0855,
+    1.1543,
+    -0.0237
+   ]
+  },
+  {
+   "pid": 683,
+   "name": "Twelfth rib.r",
+   "kind": "b",
+   "box": [
+    -0.0855,
+    1.0564,
+    -0.0681,
+    -0.0194,
+    1.1543,
+    -0.0237
+   ]
+  },
+  {
+   "pid": 684,
+   "name": "Ulna.l",
+   "kind": "b",
+   "box": [
+    0.2034,
+    0.8556,
+    -0.0605,
+    0.2556,
+    1.111,
+    0.0226
+   ]
+  },
+  {
+   "pid": 685,
+   "name": "Ulna.r",
+   "kind": "b",
+   "box": [
+    -0.2556,
+    0.8556,
+    -0.0605,
+    -0.2034,
+    1.111,
+    0.0226
+   ]
+  },
+  {
+   "pid": 686,
+   "name": "Ulnar head of extensor carpi ulnaris.l",
+   "kind": "m",
+   "box": [
+    0.2203,
+    0.8296,
+    -0.0321,
+    0.2434,
+    1.034,
+    0.0247
+   ]
+  },
+  {
+   "pid": 687,
+   "name": "Ulnar head of extensor carpi ulnaris.r",
+   "kind": "m",
+   "box": [
+    -0.2434,
+    0.8296,
+    -0.0321,
+    -0.2203,
+    1.034,
+    0.0247
+   ]
+  },
+  {
+   "pid": 688,
+   "name": "Ulnar head of flexor carpi ulnaris.l",
+   "kind": "m",
+   "box": [
+    0.1955,
+    0.8817,
+    -0.056,
+    0.237,
+    1.102,
+    0.0147
+   ]
+  },
+  {
+   "pid": 689,
+   "name": "Ulnar head of flexor carpi ulnaris.r",
+   "kind": "m",
+   "box": [
+    -0.237,
+    0.8817,
+    -0.056,
+    -0.1955,
+    1.102,
+    0.0147
+   ]
+  },
+  {
+   "pid": 690,
+   "name": "Upper canine.l",
+   "kind": "b",
+   "box": [
+    0.0125,
+    1.5271,
+    0.0769,
+    0.0216,
+    1.5577,
+    0.086
+   ]
+  },
+  {
+   "pid": 691,
+   "name": "Upper canine.r",
+   "kind": "b",
+   "box": [
+    -0.0216,
+    1.5271,
+    0.0769,
+    -0.0125,
+    1.5577,
+    0.086
+   ]
+  },
+  {
+   "pid": 692,
+   "name": "Upper first molar tooth.l",
+   "kind": "b",
+   "box": [
+    0.0185,
+    1.5317,
+    0.0535,
+    0.0298,
+    1.5557,
+    0.0648
+   ]
+  },
+  {
+   "pid": 693,
+   "name": "Upper first molar tooth.r",
+   "kind": "b",
+   "box": [
+    -0.0298,
+    1.5317,
+    0.0535,
+    -0.0185,
+    1.5557,
+    0.0648
+   ]
+  },
+  {
+   "pid": 694,
+   "name": "Upper first premolar.l",
+   "kind": "b",
+   "box": [
+    0.0154,
+    1.5287,
+    0.0699,
+    0.0247,
+    1.5564,
+    0.0778
+   ]
+  },
+  {
+   "pid": 695,
+   "name": "Upper first premolar.r",
+   "kind": "b",
+   "box": [
+    -0.0247,
+    1.5287,
+    0.0699,
+    -0.0154,
+    1.5564,
+    0.0778
+   ]
+  },
+  {
+   "pid": 696,
+   "name": "Upper lateral incisor.l",
+   "kind": "b",
+   "box": [
+    0.0065,
+    1.5256,
+    0.0791,
+    0.0159,
+    1.5538,
+    0.0901
+   ]
+  },
+  {
+   "pid": 697,
+   "name": "Upper lateral incisor.r",
+   "kind": "b",
+   "box": [
+    -0.0159,
+    1.5256,
+    0.0791,
+    -0.0065,
+    1.5538,
+    0.0901
+   ]
+  },
+  {
+   "pid": 698,
+   "name": "Upper medial incisor.l",
+   "kind": "b",
+   "box": [
+    0.0001,
+    1.5263,
+    0.0806,
+    0.0089,
+    1.5521,
+    0.0932
+   ]
+  },
+  {
+   "pid": 699,
+   "name": "Upper medial incisor.r",
+   "kind": "b",
+   "box": [
+    -0.0089,
+    1.5263,
+    0.0806,
+    -0.0001,
+    1.5521,
+    0.0932
+   ]
+  },
+  {
+   "pid": 700,
+   "name": "Upper second molar tooth.l",
+   "kind": "b",
+   "box": [
+    0.0179,
+    1.5352,
+    0.0458,
+    0.0295,
+    1.5573,
+    0.0555
+   ]
+  },
+  {
+   "pid": 701,
+   "name": "Upper second molar tooth.r",
+   "kind": "b",
+   "box": [
+    -0.0295,
+    1.5352,
+    0.0458,
+    -0.0179,
+    1.5573,
+    0.0555
+   ]
+  },
+  {
+   "pid": 702,
+   "name": "Upper second premolar.l",
+   "kind": "b",
+   "box": [
+    0.0185,
+    1.5297,
+    0.0641,
+    0.0277,
+    1.555,
+    0.0715
+   ]
+  },
+  {
+   "pid": 703,
+   "name": "Upper second premolar.r",
+   "kind": "b",
+   "box": [
+    -0.0277,
+    1.5297,
+    0.0641,
+    -0.0185,
+    1.555,
+    0.0715
+   ]
+  },
+  {
+   "pid": 704,
+   "name": "Vastus intermedius muscle.l",
+   "kind": "m",
+   "box": [
+    0.0766,
+    0.3988,
+    -0.0096,
+    0.1329,
+    0.8072,
+    0.038
+   ]
+  },
+  {
+   "pid": 705,
+   "name": "Vastus intermedius muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1329,
+    0.3988,
+    -0.0096,
+    -0.0766,
+    0.8072,
+    0.038
+   ]
+  },
+  {
+   "pid": 706,
+   "name": "Vastus lateralis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0851,
+    0.3837,
+    -0.0359,
+    0.1589,
+    0.841,
+    0.0435
+   ]
+  },
+  {
+   "pid": 707,
+   "name": "Vastus lateralis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1589,
+    0.3837,
+    -0.0359,
+    -0.0851,
+    0.841,
+    0.0435
+   ]
+  },
+  {
+   "pid": 708,
+   "name": "Vastus medialis muscle.l",
+   "kind": "m",
+   "box": [
+    0.0336,
+    0.3849,
+    -0.0194,
+    0.1039,
+    0.792,
+    0.0489
+   ]
+  },
+  {
+   "pid": 709,
+   "name": "Vastus medialis muscle.r",
+   "kind": "m",
+   "box": [
+    -0.1039,
+    0.3849,
+    -0.0194,
+    -0.0336,
+    0.792,
+    0.0489
+   ]
+  },
+  {
+   "pid": 710,
+   "name": "Ventral parts of lateral intertransversarii lumborum muscles.l",
+   "kind": "m",
+   "box": [
+    0.0129,
+    0.9925,
+    -0.0345,
+    0.0369,
+    1.1088,
+    -0.0169
+   ]
+  },
+  {
+   "pid": 711,
+   "name": "Ventral parts of lateral intertransversarii lumborum muscles.r",
+   "kind": "m",
+   "box": [
+    -0.0369,
+    0.9925,
+    -0.0345,
+    -0.0129,
+    1.1088,
+    -0.0169
+   ]
+  },
+  {
+   "pid": 712,
+   "name": "Vertebra C3",
+   "kind": "b",
+   "box": [
+    -0.0283,
+    1.4931,
+    -0.0539,
+    0.0283,
+    1.5197,
+    0.0001
+   ]
+  },
+  {
+   "pid": 713,
+   "name": "Vertebra C4",
+   "kind": "b",
+   "box": [
+    -0.0289,
+    1.4805,
+    -0.0527,
+    0.0291,
+    1.5058,
+    -0.0006
+   ]
+  },
+  {
+   "pid": 714,
+   "name": "Vertebra C5",
+   "kind": "b",
+   "box": [
+    -0.0307,
+    1.4689,
+    -0.0581,
+    0.0307,
+    1.4914,
+    -0.0015
+   ]
+  },
+  {
+   "pid": 715,
+   "name": "Vertebra C6",
+   "kind": "b",
+   "box": [
+    -0.0305,
+    1.4536,
+    -0.0667,
+    0.0305,
+    1.4784,
+    -0.0032
+   ]
+  },
+  {
+   "pid": 716,
+   "name": "Vertebra C7",
+   "kind": "b",
+   "box": [
+    -0.0357,
+    1.4385,
+    -0.0772,
+    0.0357,
+    1.4654,
+    -0.007
+   ]
+  },
+  {
+   "pid": 717,
+   "name": "Vertebra L1",
+   "kind": "b",
+   "box": [
+    -0.0372,
+    1.0744,
+    -0.0709,
+    0.0372,
+    1.1336,
+    0.0123
+   ]
+  },
+  {
+   "pid": 718,
+   "name": "Vertebra L2",
+   "kind": "b",
+   "box": [
+    -0.042,
+    1.05,
+    -0.0657,
+    0.042,
+    1.0999,
+    0.0174
+   ]
+  },
+  {
+   "pid": 719,
+   "name": "Vertebra L3",
+   "kind": "b",
+   "box": [
+    -0.0417,
+    1.021,
+    -0.0655,
+    0.0418,
+    1.0656,
+    0.0194
+   ]
+  },
+  {
+   "pid": 720,
+   "name": "Vertebra L4",
+   "kind": "b",
+   "box": [
+    -0.0444,
+    0.9936,
+    -0.0662,
+    0.0444,
+    1.0365,
+    0.0179
+   ]
+  },
+  {
+   "pid": 721,
+   "name": "Vertebra L5",
+   "kind": "b",
+   "box": [
+    -0.0528,
+    0.9575,
+    -0.0705,
+    0.0528,
+    1.0082,
+    0.0123
+   ]
+  },
+  {
+   "pid": 722,
+   "name": "Vertebra T1",
+   "kind": "b",
+   "box": [
+    -0.0388,
+    1.4224,
+    -0.0836,
+    0.0388,
+    1.453,
+    -0.0113
+   ]
+  },
+  {
+   "pid": 723,
+   "name": "Vertebra T10",
+   "kind": "b",
+   "box": [
+    -0.0377,
+    1.1679,
+    -0.0921,
+    0.0379,
+    1.2272,
+    -0.0142
+   ]
+  },
+  {
+   "pid": 724,
+   "name": "Vertebra T11",
+   "kind": "b",
+   "box": [
+    -0.029,
+    1.1418,
+    -0.0844,
+    0.029,
+    1.1969,
+    -0.0054
+   ]
+  },
+  {
+   "pid": 725,
+   "name": "Vertebra T12",
+   "kind": "b",
+   "box": [
+    -0.0235,
+    1.1122,
+    -0.0772,
+    0.0235,
+    1.1661,
+    0.0037
+   ]
+  },
+  {
+   "pid": 726,
+   "name": "Vertebra T2",
+   "kind": "b",
+   "box": [
+    -0.0375,
+    1.4025,
+    -0.0895,
+    0.0375,
+    1.4374,
+    -0.0163
+   ]
+  },
+  {
+   "pid": 727,
+   "name": "Vertebra T3",
+   "kind": "b",
+   "box": [
+    -0.0346,
+    1.3781,
+    -0.1005,
+    0.0346,
+    1.4195,
+    -0.0225
+   ]
+  },
+  {
+   "pid": 728,
+   "name": "Vertebra T4",
+   "kind": "b",
+   "box": [
+    -0.0355,
+    1.3536,
+    -0.101,
+    0.0355,
+    1.3968,
+    -0.0295
+   ]
+  },
+  {
+   "pid": 729,
+   "name": "Vertebra T5",
+   "kind": "b",
+   "box": [
+    -0.0378,
+    1.3209,
+    -0.0993,
+    0.0378,
+    1.374,
+    -0.0329
+   ]
+  },
+  {
+   "pid": 730,
+   "name": "Vertebra T6",
+   "kind": "b",
+   "box": [
+    -0.0379,
+    1.2832,
+    -0.1001,
+    0.0379,
+    1.3454,
+    -0.0334
+   ]
+  },
+  {
+   "pid": 731,
+   "name": "Vertebra T7",
+   "kind": "b",
+   "box": [
+    -0.0384,
+    1.2552,
+    -0.0982,
+    0.0384,
+    1.3169,
+    -0.0316
+   ]
+  },
+  {
+   "pid": 732,
+   "name": "Vertebra T8",
+   "kind": "b",
+   "box": [
+    -0.0352,
+    1.2258,
+    -0.1003,
+    0.0352,
+    1.2866,
+    -0.0266
+   ]
+  },
+  {
+   "pid": 733,
+   "name": "Vertebra T9",
+   "kind": "b",
+   "box": [
+    -0.0362,
+    1.2,
+    -0.0964,
+    0.0362,
+    1.2568,
+    -0.0207
+   ]
+  },
+  {
+   "pid": 734,
+   "name": "Vomer",
+   "kind": "b",
+   "box": [
+    -0.0053,
+    1.5574,
+    0.0209,
+    0.0053,
+    1.5805,
+    0.0821
+   ]
+  },
+  {
+   "pid": 735,
+   "name": "Xiphoid process",
+   "kind": "b",
+   "box": [
+    -0.0109,
+    1.2209,
+    0.0959,
+    0.0109,
+    1.2436,
+    0.1113
+   ]
+  },
+  {
+   "pid": 736,
+   "name": "Zygomatic bone.l",
+   "kind": "b",
+   "box": [
+    0.0315,
+    1.5537,
+    0.0328,
+    0.0622,
+    1.6085,
+    0.0718
+   ]
+  },
+  {
+   "pid": 737,
+   "name": "Zygomatic bone.r",
+   "kind": "b",
+   "box": [
+    -0.0622,
+    1.5537,
+    0.0328,
+    -0.0315,
+    1.6085,
+    0.0718
+   ]
+  },
+  {
+   "pid": 738,
+   "name": "Zygomaticus major muscle.l",
+   "kind": "m",
+   "box": [
+    0.0261,
+    1.5243,
+    0.0503,
+    0.0555,
+    1.5787,
+    0.0759
+   ]
+  },
+  {
+   "pid": 739,
+   "name": "Zygomaticus major muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0555,
+    1.5243,
+    0.0503,
+    -0.0261,
+    1.5787,
+    0.0759
+   ]
+  },
+  {
+   "pid": 740,
+   "name": "Zygomaticus minor muscle.l",
+   "kind": "m",
+   "box": [
+    0.0127,
+    1.5467,
+    0.0604,
+    0.0503,
+    1.5773,
+    0.0846
+   ]
+  },
+  {
+   "pid": 741,
+   "name": "Zygomaticus minor muscle.r",
+   "kind": "m",
+   "box": [
+    -0.0503,
+    1.5467,
+    0.0604,
+    -0.0127,
+    1.5773,
+    0.0846
+   ]
+  }
+ ]
+}
