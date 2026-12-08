@@ -1,7 +1,7 @@
 {
     "name": "anatomy-yoga-model",
     "private": true,
-    "description": "The 3D body model of Anatomic Yoga Nidra: Z-Anatomy's muscles, bones and skin, merged and simplified (CC BY-SA 4.0).",
+    "description": "The 3D body model of Anatomic Yoga Nidra: Z-Anatomy's muscles, bones, skin and lungs, merged and simplified (CC BY-SA 4.0).",
     "license": "CC-BY-SA-4.0",
     "type": "module",
     "scripts": {

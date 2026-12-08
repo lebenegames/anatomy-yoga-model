@@ -1,0 +1,35 @@
+{
+ "source": "Z-Anatomy (CC BY-SA 4.0): the lobes of the lungs (8: Visceral systems, Lungs)",
+ "parts": [
+  {
+   "id": "l0000",
+   "name": "Inferior lobe of left lung",
+   "side": "l",
+   "tris": 2275
+  },
+  {
+   "id": "l0001",
+   "name": "Inferior lobe of right lung",
+   "side": "r",
+   "tris": 2074
+  },
+  {
+   "id": "l0002",
+   "name": "Middle lobe of right lung",
+   "side": "r",
+   "tris": 1818
+  },
+  {
+   "id": "l0003",
+   "name": "Superior lobe of left lung",
+   "side": "l",
+   "tris": 2265
+  },
+  {
+   "id": "l0004",
+   "name": "Superior lobe of right lung",
+   "side": "r",
+   "tris": 1910
+  }
+ ]
+}

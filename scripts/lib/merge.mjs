@@ -1,6 +1,7 @@
 // Builds the app's body model from the Z-Anatomy export: one mesh per part in, two meshes out (muscles and
 // bones), every vertex tagged with its part id (`_PID`), so the phone draws the body in two calls and lights a
-// band by changing a small texture, never the geometry; the skin over them is a third (skin.mjs). Two tiers: full as exported (about 750k triangles)
+// band by changing a small texture, never the geometry; the skin over them is a third (skin.mjs), the opening's
+// lungs a fourth (lungs.mjs). Two tiers: full as exported (about 750k triangles)
 // and lite (about 250k) for weak GPUs such as the Galaxy A12's.
 import { Document, NodeIO } from '@gltf-transform/core';
 import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
@@ -136,9 +137,9 @@ export function simplifyParts(parts) {
 
 /**
  * A document with the meshes `muscles` and `bones` (POSITION, NORMAL and `_PID`, unsigned short) and, given
- * one, `skin` (POSITION and NORMAL; see skin.mjs).
+ * them, `skin` and `lungs` (POSITION and NORMAL; see skin.mjs and lungs.mjs).
  */
-export function mergeParts(parts, skin) {
+export function mergeParts(parts, skin, lungs) {
     const doc = new Document();
     const buffer = doc.createBuffer();
     const scene = doc.createScene('body');
@@ -171,13 +172,17 @@ export function mergeParts(parts, skin) {
             .setIndices(doc.createAccessor().setType('SCALAR').setArray(index).setBuffer(buffer));
         scene.addChild(doc.createNode(name).setMesh(doc.createMesh(name).addPrimitive(prim)));
     }
-    if (skin) {
+    for (const [name, mesh] of [
+        ['skin', skin],
+        ['lungs', lungs],
+    ]) {
+        if (!mesh) continue;
         const prim = doc
             .createPrimitive()
-            .setAttribute('POSITION', doc.createAccessor().setType('VEC3').setArray(skin.position).setBuffer(buffer))
-            .setAttribute('NORMAL', doc.createAccessor().setType('VEC3').setArray(skin.normal).setBuffer(buffer))
-            .setIndices(doc.createAccessor().setType('SCALAR').setArray(skin.index).setBuffer(buffer));
-        scene.addChild(doc.createNode('skin').setMesh(doc.createMesh('skin').addPrimitive(prim)));
+            .setAttribute('POSITION', doc.createAccessor().setType('VEC3').setArray(mesh.position).setBuffer(buffer))
+            .setAttribute('NORMAL', doc.createAccessor().setType('VEC3').setArray(mesh.normal).setBuffer(buffer))
+            .setIndices(doc.createAccessor().setType('SCALAR').setArray(mesh.index).setBuffer(buffer));
+        scene.addChild(doc.createNode(name).setMesh(doc.createMesh(name).addPrimitive(prim)));
     }
     return doc;
 }
